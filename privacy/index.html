@@ -1,0 +1,2271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easy Stocker – Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0 auto;
+    max-width: 720px;
+    padding: 32px 20px 64px;
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Noto Sans", "Hiragino Sans", "Apple SD Gothic Neo", "PingFang SC",
+      "Microsoft YaHei", sans-serif;
+  }
+  h1 { font-size: 1.7em; line-height: 1.25; margin-bottom: 0.2em; }
+  h2 { font-size: 1.2em; margin-top: 2em; }
+  .meta { opacity: 0.7; margin-top: 0; }
+  .lang { margin: 1em 0 2em; line-height: 1.9; }
+  .lang a { white-space: nowrap; }
+  hr { margin: 3em 0; border: 0; border-top: 1px solid rgba(127, 127, 127, 0.4); }
+  li { margin: 0.3em 0; }
+  .top { font-size: 0.9em; }
+</style>
+<script>
+  // Bağlantıda dil yoksa tarayıcının dilindeki bölüme gider.
+  (function () {
+    if (location.hash) return;
+    var supported = ['en', 'tr', 'es', 'pt', 'de', 'fr', 'it', 'ru', 'id', 'ja', 'ko', 'zh'];
+    var languages = navigator.languages || [navigator.language || ''];
+    for (var i = 0; i < languages.length; i++) {
+      var code = String(languages[i]).slice(0, 2).toLowerCase();
+      if (supported.indexOf(code) >= 0) {
+        if (code !== supported[0]) location.replace('#' + code);
+        return;
+      }
+    }
+  })();
+</script>
+</head>
+<body>
+
+<nav class="lang" id="languages"><a href="#en" lang="en">English</a> · <a href="#tr" lang="tr">Türkçe</a> · <a href="#es" lang="es">Español</a> · <a href="#pt" lang="pt">Português</a> · <a href="#de" lang="de">Deutsch</a> · <a href="#fr" lang="fr">Français</a> · <a href="#it" lang="it">Italiano</a> · <a href="#ru" lang="ru">Русский</a> · <a href="#id" lang="id">Bahasa Indonesia</a> · <a href="#ja" lang="ja">日本語</a> · <a href="#ko" lang="ko">한국어</a> · <a href="#zh" lang="zh">简体中文</a></nav>
+
+<section id="en" lang="en">
+<h1>Easy Stocker Privacy Policy</h1>
+<p class="meta">Effective date: December 8, 2026</p>
+
+<p>This policy explains how Easy Stocker, a stock counting app for Android and
+iOS developed by Dimorleskant ("the developer", "we"), handles data. By using
+the app you accept this policy.</p>
+
+<h2>In short</h2>
+<ul>
+  <li>The app has no accounts, no ads, no analytics and no tracking.</li>
+  <li>The developer runs no servers and receives no data from the app. Your
+    counts, product cards, photos, settings and backups stay on your devices
+    and in the places you choose; we cannot see or access them.</li>
+  <li>The network is used only to connect your own phones directly over the
+    same Wi-Fi or hotspot. This connection is encrypted and goes through no
+    internet server.</li>
+  <li>On Android, Google ML Kit, which reads the codes, sends diagnostics and
+    usage metrics to Google. Google, Apple, the app stores and the services
+    you choose to use may process data under their own policies; this is
+    outside our control.</li>
+</ul>
+
+<h2>Data stored on your device</h2>
+<p>The following are stored only inside the app on your device: scanned
+barcodes and 2D codes (QR, DataMatrix), quantities, counts and their history,
+zones and shelves, counter names, expected lists, receiving and shipping
+records, supplier or customer names and document numbers taken from files you
+import, product cards, prices, product photos, settings and the backups the
+app makes. They are removed when you delete them in the app or uninstall it.
+Copies you have saved or shared elsewhere are not removed.</p>
+
+<h2>Personal data you enter</h2>
+<p>The app can hold names of people (for example counters or staff) and the
+names of suppliers or customers. You decide what you enter. If you enter
+other people's data, you are responsible for doing so lawfully under the
+laws that apply to you (for example the GDPR or Turkey's KVKK), including
+informing those people. The developer does not receive this data and does not
+process it on your behalf.</p>
+
+<h2>Camera, photos and photo library</h2>
+<ul>
+  <li>The camera is used to read codes, to count codes from a photo and to
+    take product photos.</li>
+  <li>Images are processed on your device. For "count by photo", the temporary
+    copy the app reads is deleted after reading; a photo you chose from your
+    gallery stays in your gallery.</li>
+  <li>Product photos are stored in the app's private folder. They are included
+    in backups as described below.</li>
+  <li>No image is sent to us.</li>
+</ul>
+
+<h2>Pairing phones over Wi-Fi</h2>
+<ul>
+  <li>Several phones can count together. The main phone shows a QR code that
+    contains only its local network addresses and a short-lived, single-use
+    invitation key.</li>
+  <li>Phones connect to each other directly, only inside the local network
+    (Wi-Fi or a phone's hotspot). Nothing goes through the internet or any
+    server, and the connection is not used for anything else.</li>
+  <li>The connection is end-to-end encrypted (X25519 key exchange,
+    ChaCha20-Poly1305). Each new phone must be approved on the main phone
+    after the same 4-digit code is shown on both screens.</li>
+  <li>Only the data needed for the shared count travels between phones: for
+    example scans, counter names, zones, and product cards and prices
+    depending on the permissions you give. When the main phone role is handed
+    over, a backup package with photos is sent over the same encrypted
+    connection.</li>
+  <li>Pairing keys are kept only on the paired phones. They are excluded from
+    all backups and phone-to-phone transfers and are deleted when the pairing
+    ends.</li>
+  <li>On iOS, the app asks for local network permission for this feature.
+    You decide which phones you pair; anyone you approve can see the data
+    shared with them.</li>
+</ul>
+
+<h2>Backups</h2>
+<ul>
+  <li>The app keeps backups in its own storage on your device.</li>
+  <li>If you choose a backup folder (for example an SD card, Google Drive,
+    iCloud Drive or another provider), backups and product photos are also
+    copied there. Copies in that folder are subject to that provider's terms
+    and privacy policy.</li>
+  <li>A backup you share carries its photos inside the file.</li>
+  <li>Backups and exported files are not encrypted. Keep them in safe places
+    and share them only with people you trust.</li>
+</ul>
+
+<h2>Operating system backups</h2>
+<p>If you have turned on Android's backup to your Google account, the app's
+data (counts, product cards, settings) may be included in it. The app's own
+backup files, product photos and pairing keys are left out of it. A
+phone-to-phone transfer moves everything except pairing keys. On iOS, iCloud
+or computer backups may include the app's data except pairing keys. These
+backups are made and kept by Google or Apple under their own policies.</p>
+
+<h2>Files you share or open</h2>
+<p>Count files, team files, Excel/CSV exports, PDFs, count sheets, labels and
+backups are shared only when you choose to, through the app or place you
+pick (for example WhatsApp, email, Google Drive, iCloud Drive or an SD card).
+These files do not reach us and are subject to the terms of those apps and
+services. Files you open in Easy Stocker (for example Excel/CSV, e-invoice or
+dispatch XML, PTS files or PDFs) are processed only on your device.</p>
+
+<p>When the "Encrypt count files" setting is on (it is on by default), count
+files and start files sent between phones are encrypted with a code shown in
+the app; without the code they cannot be read or changed unnoticed. Codes are
+kept only on your device and are not included in any backup. You pass the
+code on yourself; do not send it in the same chat as the file. Other files
+(Excel/CSV, PDFs, labels) and backups are not encrypted by this setting.</p>
+
+<h2>Printing</h2>
+<p>Labels and documents are printed through your device's print service
+(Android printing or AirPrint) and the printer you choose. The document is
+handled by that service and printer.</p>
+
+<h2>Handheld terminals and scanners</h2>
+<p>Codes from a connected Bluetooth or USB scanner or a terminal's built-in
+scanner are processed only on your device. On some terminals the app adjusts
+the scanner settings while the scan screen is open and restores them
+afterwards.</p>
+
+<h2>Google ML Kit (Android only)</h2>
+<p>The Android version uses Google ML Kit to read barcodes and 2D codes,
+including in photos. The codes themselves are read on your device. ML Kit
+sends Google the following diagnostics and usage information: device
+information (manufacturer, model, Android version), the app's package name
+and version, a per-installation identifier that is not intended to identify a
+person or device, performance metrics, error codes, and settings such as image
+format and size. Google states that this data is encrypted in transit with
+HTTPS and is not transferred to third parties. Details:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> and
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>The iOS version reads codes on the device with Apple's Vision framework and
+ZXing and sends no data.</p>
+
+<h2>App stores and operating systems</h2>
+<p>Google Play, the App Store, Android and iOS may collect information about
+your device and how you use it (for example downloads, crash reports or
+device data) under their own policies. We do not control this. Through the
+store consoles we may see aggregated statistics and the crash reports that
+the store provides, which do not contain your counts or files.</p>
+
+<h2>Security</h2>
+<p>The app keeps data on your device and encrypts the connection between
+paired phones. No method of storage or transmission is completely secure.
+You are responsible for the security of your devices (screen lock, updates),
+your Wi-Fi network, the phones you pair, and the files and backups you keep
+or share.</p>
+
+<h2>Your rights</h2>
+<p>Because the developer does not hold your data, you can see, export,
+correct and delete it yourself in the app or by uninstalling it. For data
+processed by Google, Apple or other services, contact them. You can also
+contact us with any question.</p>
+
+<h2>Children</h2>
+<p>The app is designed for business stock counting and is not directed at
+children.</p>
+
+<h2>Disclaimer and limitation of liability</h2>
+<ul>
+  <li>The app is provided "as is" and "as available", without warranties of
+    any kind, express or implied, including that it is error-free,
+    uninterrupted, fit for a particular purpose or that counts, prices,
+    reports and documents it produces are correct.</li>
+  <li>You are responsible for checking counts, quantities, prices, labels,
+    reports and documents, for meeting legal, tax and regulatory
+    requirements (for example inventory records, price labels and
+    pharmaceutical track-and-trace notifications), and for keeping your own
+    backups.</li>
+  <li>To the maximum extent permitted by applicable law, the developer is not
+    liable for any direct, indirect, incidental, special or consequential
+    damages, including loss of data, profits, revenue or stock, stock
+    differences, fines or business interruption, arising from the use of or
+    inability to use the app, from devices, networks, printers, scanners or
+    third-party services, from files you share or from the people and phones
+    you pair.</li>
+  <li>Nothing in this policy limits liability that cannot be limited under
+    applicable law. If any part of this section is found invalid, the rest
+    remains in effect.</li>
+</ul>
+
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be published on this page
+with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="tr" lang="tr">
+<h1>Easy Stocker Gizlilik Politikası</h1>
+<p class="meta">Yürürlük tarihi: 8 Aralık 2026</p>
+
+<p>Bu politika, Dimorleskant ("geliştirici", "biz") tarafından geliştirilen
+Easy Stocker stok sayım uygulamasının (Android ve iOS) verileri nasıl
+işlediğini anlatır. Uygulamayı kullanarak bu politikayı kabul etmiş
+olursun.</p>
+
+<h2>Kısaca</h2>
+<ul>
+  <li>Uygulamada hesap, reklam, analiz aracı ve izleme yoktur.</li>
+  <li>Geliştiricinin hiçbir sunucusu yoktur ve uygulamadan hiçbir veri
+    almaz. Sayımların, ürün kartların, fotoğrafların, ayarların ve
+    yedeklerin cihazlarında ve senin seçtiğin yerlerde durur; biz bunları
+    göremeyiz, bunlara erişemeyiz.</li>
+  <li>Ağ yalnızca kendi telefonlarını aynı Wi-Fi ya da erişim noktası
+    üzerinden doğrudan bağlamak için kullanılır. Bu bağlantı şifrelidir ve
+    hiçbir internet sunucusundan geçmez.</li>
+  <li>Android'de kodları okuyan Google ML Kit, Google'a teşhis ve kullanım
+    ölçümleri gönderir. Google, Apple, uygulama mağazaları ve kullanmayı
+    seçtiğin hizmetler verileri kendi politikalarına göre işleyebilir; bu
+    bizim denetimimizde değildir.</li>
+</ul>
+
+<h2>Cihazında saklanan veriler</h2>
+<p>Şunlar yalnızca cihazındaki uygulamanın içinde saklanır: okuttuğun barkod
+ve karekodlar (QR, DataMatrix), adetler, sayımlar ve geçmişleri, bölgeler ve
+raflar, sayan kişi adları, beklenen listeler, mal kabul ve sevkiyat
+kayıtları, içe aktardığın dosyalardan gelen tedarikçi ya da müşteri adları
+ve belge numaraları, ürün kartları, fiyatlar, ürün fotoğrafları, ayarlar ve
+uygulamanın aldığı yedekler. Bunlar uygulamanın içinden sildiğinde ya da
+uygulamayı kaldırdığında silinir. Başka bir yere kaydettiğin ya da
+paylaştığın kopyalar silinmez.</p>
+
+<h2>Girdiğin kişisel veriler</h2>
+<p>Uygulamada kişilerin adları (örneğin sayan kişiler ya da çalışanlar) ile
+tedarikçi ve müşteri adları bulunabilir. Neyi gireceğine sen karar
+verirsin. Başkalarının verilerini girersen, sana uygulanan yasalara (örneğin
+KVKK ya da GDPR) uygun davranmak ve bu kişileri bilgilendirmek senin
+sorumluluğundadır. Geliştirici bu verileri almaz ve senin adına
+işlemez.</p>
+
+<h2>Kamera, fotoğraflar ve galeri</h2>
+<ul>
+  <li>Kamera kod okumak, fotoğraftaki kodları saymak ve ürün fotoğrafı
+    çekmek için kullanılır.</li>
+  <li>Görüntüler cihazında işlenir. "Fotoğrafla say"da uygulamanın okuduğu
+    geçici kopya okunduktan sonra silinir; galeriden seçtiğin fotoğraf
+    galerinde kalır.</li>
+  <li>Ürün fotoğrafları uygulamanın kendine ait klasöründe saklanır ve
+    aşağıda anlatıldığı gibi yedeklere katılır.</li>
+  <li>Hiçbir görüntü bize gönderilmez.</li>
+</ul>
+
+<h2>Telefonları Wi-Fi ile eşleme</h2>
+<ul>
+  <li>Birden fazla telefon birlikte sayabilir. Ana telefon, yalnızca kendi
+    yerel ağ adreslerini ve kısa süreli, tek kullanımlık bir davet anahtarını
+    taşıyan bir QR kod gösterir.</li>
+  <li>Telefonlar birbirine doğrudan ve yalnızca yerel ağ içinde (Wi-Fi ya da
+    telefonun açtığı erişim noktası) bağlanır. Hiçbir şey internetten ya da
+    bir sunucudan geçmez; bağlantı başka bir amaçla kullanılmaz.</li>
+  <li>Bağlantı uçtan uca şifrelidir (X25519 anahtar değişimi,
+    ChaCha20-Poly1305). Her yeni telefon, iki ekranda aynı 4 haneli kod
+    göründükten sonra ana telefonda onaylanmalıdır.</li>
+  <li>Telefonlar arasında yalnızca ortak sayım için gereken veriler gider:
+    örneğin okutmalar, sayan kişi adları, bölgeler ve verdiğin izinlere göre
+    ürün kartları ve fiyatlar. Ana telefon başka telefona devredilirken
+    fotoğraflı bir yedek paketi aynı şifreli bağlantıyla gönderilir.</li>
+  <li>Eşleme anahtarları yalnızca eşleşen telefonlarda durur; hiçbir yedeğe
+    ve telefondan telefona aktarıma girmez, eşleme bitince silinir.</li>
+  <li>iOS'ta uygulama bu özellik için yerel ağ izni ister. Hangi telefonları
+    eşleyeceğine sen karar verirsin; onayladığın herkes onunla paylaşılan
+    verileri görebilir.</li>
+</ul>
+
+<h2>Yedekler</h2>
+<ul>
+  <li>Uygulama yedekleri cihazında, kendi alanında tutar.</li>
+  <li>Bir yedek klasörü seçersen (örneğin SD kart, Google Drive, iCloud Drive
+    ya da başka bir hizmet) yedekler ve ürün fotoğrafları oraya da
+    kopyalanır. O klasördeki kopyalar o hizmetin koşullarına ve gizlilik
+    politikasına tabidir.</li>
+  <li>Paylaştığın yedek, fotoğraflarını dosyanın içinde taşır.</li>
+  <li>Yedekler ve dışa aktarılan dosyalar şifreli değildir. Onları güvenli
+    yerlerde sakla ve yalnızca güvendiğin kişilerle paylaş.</li>
+</ul>
+
+<h2>İşletim sistemi yedekleri</h2>
+<p>Android'in Google hesabına yedeklemesini açtıysan uygulamanın verileri
+(sayımlar, ürün kartları, ayarlar) bu yedeğe girebilir. Uygulamanın kendi
+yedek dosyaları, ürün fotoğrafları ve eşleme anahtarları bu yedeğe girmez.
+Telefondan telefona aktarım, eşleme anahtarları dışında her şeyi taşır.
+iOS'ta iCloud ya da bilgisayar yedekleri, eşleme anahtarları dışında
+uygulamanın verilerini içerebilir. Bu yedekleri Google ya da Apple kendi
+politikalarına göre alır ve saklar.</p>
+
+<h2>Paylaştığın ya da açtığın dosyalar</h2>
+<p>Sayım dosyaları, ekip dosyaları, Excel/CSV çıktıları, PDF'ler, sayım
+tutanakları, etiketler ve yedekler yalnızca sen istediğinde, senin seçtiğin
+uygulama ya da yer üzerinden paylaşılır (örneğin WhatsApp, e-posta, Google
+Drive, iCloud Drive, SD kart). Bu dosyalar bize gelmez; o uygulamaların ve
+hizmetlerin koşullarına tabidir. Easy Stocker ile açtığın dosyalar (örneğin
+Excel/CSV, e-fatura ya da e-irsaliye XML'i, PTS dosyası, PDF) yalnızca
+cihazında işlenir.</p>
+
+<p>"Sayım dosyalarını şifrele" ayarı açıkken (varsayılan olarak açıktır)
+telefonlar arasında gönderilen sayım ve başlangıç dosyaları, uygulamada
+gösterilen bir kodla şifrelenir; kod olmadan okunamaz ve fark edilmeden
+değiştirilemez. Kodlar yalnızca cihazında saklanır ve hiçbir yedeğe girmez.
+Kodu karşı tarafa sen iletirsin; dosyayla aynı sohbette gönderme. Diğer
+dosyalar (Excel/CSV, PDF, etiketler) ve yedekler bu ayarla şifrelenmez.</p>
+
+<h2>Yazdırma</h2>
+<p>Etiketler ve belgeler cihazının yazdırma hizmeti (Android yazdırma ya da
+AirPrint) ve senin seçtiğin yazıcı üzerinden basılır. Belgeyi o hizmet ve
+yazıcı işler.</p>
+
+<h2>El terminali ve okuyucular</h2>
+<p>Bağlı Bluetooth ya da USB okuyucudan veya el terminalinin kendi
+tarayıcısından gelen kodlar yalnızca cihazında işlenir. Bazı terminallerde
+uygulama, tarama ekranı açıkken tarayıcı ayarlarını değiştirir ve ekrandan
+çıkınca geri alır.</p>
+
+<h2>Google ML Kit (yalnızca Android)</h2>
+<p>Android sürümü barkod ve karekodları, fotoğraftakiler dahil, Google ML Kit
+ile okur. Kodların kendisi cihazında okunur. ML Kit, Google'a şu teşhis ve
+kullanım bilgilerini gönderir: cihaz bilgisi (üretici, model, Android
+sürümü), uygulamanın paket adı ve sürümü, kişiyi ya da cihazı tanımak için
+olmayan kuruluma özgü bir kimlik, performans ölçümleri, hata kodları ile
+görüntü biçimi ve boyutu gibi ayarlar. Google bu bilgileri HTTPS ile şifreli
+gönderdiğini ve üçüncü taraflara aktarmadığını belirtir. Ayrıntılar:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit veri açıklaması</a> ve
+<a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.</p>
+<p>iOS sürümü kodları Apple'ın cihaz üzerinde çalışan Vision kütüphanesiyle ve
+ZXing ile okur; veri göndermez.</p>
+
+<h2>Uygulama mağazaları ve işletim sistemleri</h2>
+<p>Google Play, App Store, Android ve iOS, cihazın ve kullanımın hakkında
+bilgi (örneğin indirmeler, çökme raporları, cihaz verileri) kendi
+politikalarına göre toplayabilir. Bu bizim denetimimizde değildir. Mağaza
+panellerinden yalnızca mağazanın sunduğu toplu istatistikleri ve çökme
+raporlarını görebiliriz; bunlar sayımlarını ya da dosyalarını içermez.</p>
+
+<h2>Güvenlik</h2>
+<p>Uygulama verileri cihazında tutar ve eşleşen telefonlar arasındaki
+bağlantıyı şifreler. Hiçbir saklama ya da aktarım yöntemi tamamen güvenli
+değildir. Cihazlarının güvenliği (ekran kilidi, güncellemeler), Wi-Fi
+ağının, eşlediğin telefonların ve sakladığın ya da paylaştığın dosya ve
+yedeklerin güvenliği senin sorumluluğundadır.</p>
+
+<h2>Hakların</h2>
+<p>Geliştirici verilerini tutmadığı için onları uygulamanın içinde ya da
+uygulamayı kaldırarak kendin görebilir, dışa aktarabilir, düzeltebilir ve
+silebilirsin. Google, Apple ya da başka hizmetlerin işlediği veriler için
+onlara başvurmalısın. Her türlü sorun için bize de yazabilirsin.</p>
+
+<h2>Çocuklar</h2>
+<p>Uygulama işletmelerin stok sayımı için tasarlanmıştır, çocuklara yönelik
+değildir.</p>
+
+<h2>Sorumluluk reddi ve sorumluluğun sınırlandırılması</h2>
+<ul>
+  <li>Uygulama "olduğu gibi" ve "mevcut haliyle" sunulur; hatasız ya da
+    kesintisiz çalışacağına, belirli bir amaca uygun olduğuna ya da ürettiği
+    sayım, fiyat, rapor ve belgelerin doğru olduğuna dair açık ya da örtülü
+    hiçbir garanti verilmez.</li>
+  <li>Sayımları, adetleri, fiyatları, etiketleri, raporları ve belgeleri
+    kontrol etmek; yasal, vergisel ve mevzuattan doğan yükümlülükleri (örneğin
+    envanter kayıtları, fiyat etiketleri ve ilaç takip sistemi bildirimleri)
+    yerine getirmek ve kendi yedeklerini almak senin sorumluluğundadır.</li>
+  <li>Yürürlükteki yasaların izin verdiği en geniş ölçüde geliştirici;
+    uygulamanın kullanılmasından ya da kullanılamamasından, cihazlardan,
+    ağlardan, yazıcılardan, okuyuculardan ya da üçüncü taraf hizmetlerden,
+    paylaştığın dosyalardan veya eşlediğin kişi ve telefonlardan doğan veri,
+    kâr, gelir ya da stok kaybı, stok farkı, ceza veya iş kesintisi dahil
+    hiçbir doğrudan, dolaylı, arızi, özel ya da sonuç olarak ortaya çıkan
+    zarardan sorumlu değildir.</li>
+  <li>Bu politikadaki hiçbir hüküm, yürürlükteki yasalara göre
+    sınırlandırılamayan sorumluluğu sınırlamaz. Bu bölümün bir kısmı geçersiz
+    sayılırsa geri kalanı geçerliliğini korur.</li>
+</ul>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse güncel hali bu sayfada, yeni yürürlük tarihiyle
+yayınlanır.</p>
+
+<h2>İletişim</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="es" lang="es">
+<h1>Política de privacidad de Easy Stocker</h1>
+<p class="meta">Fecha de entrada en vigor: 8 de diciembre de 2026</p>
+
+<p>Esta política explica cómo trata los datos Easy Stocker, una app de
+recuento de existencias para Android e iOS desarrollada por Dimorleskant
+("el desarrollador", "nosotros"). Al usar la app aceptas esta política.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>La app no tiene cuentas, anuncios, herramientas de análisis ni
+    seguimiento.</li>
+  <li>El desarrollador no tiene servidores y no recibe ningún dato de la app.
+    Tus recuentos, productos, fotos, ajustes y copias de seguridad se quedan
+    en tus dispositivos y en los lugares que tú elijas; no podemos verlos ni
+    acceder a ellos.</li>
+  <li>La red solo se usa para conectar directamente tus propios teléfonos a
+    través de la misma red Wi-Fi o punto de acceso. Esta conexión está
+    cifrada y no pasa por ningún servidor de internet.</li>
+  <li>En Android, Google ML Kit, que lee los códigos, envía a Google datos de
+    diagnóstico y de uso. Google, Apple, las tiendas de aplicaciones y los
+    servicios que decidas usar pueden tratar datos según sus propias
+    políticas; eso queda fuera de nuestro control.</li>
+</ul>
+
+<h2>Datos guardados en tu dispositivo</h2>
+<p>Lo siguiente se guarda solo dentro de la app en tu dispositivo: los
+códigos de barras y códigos 2D (QR, DataMatrix) escaneados, las cantidades,
+los recuentos y su historial, las zonas y estanterías, los nombres de
+quienes cuentan, las listas esperadas, los registros de recepción y envío,
+los nombres de proveedores o clientes y los números de documento tomados de
+los archivos que importas, los productos, los precios, las fotos de
+productos, los ajustes y las copias de seguridad que hace la app. Se borran
+cuando los eliminas en la app o la desinstalas. Las copias que hayas
+guardado o compartido en otro lugar no se borran.</p>
+
+<h2>Datos personales que introduces</h2>
+<p>La app puede contener nombres de personas (por ejemplo, quienes cuentan o
+empleados) y nombres de proveedores o clientes. Tú decides qué introduces.
+Si introduces datos de otras personas, eres responsable de hacerlo conforme
+a las leyes que te apliquen (por ejemplo, el RGPD), incluido informar a esas
+personas. El desarrollador no recibe estos datos ni los trata por tu
+cuenta.</p>
+
+<h2>Cámara, fotos y galería</h2>
+<ul>
+  <li>La cámara se usa para leer códigos, contar los códigos de una foto y
+    hacer fotos de productos.</li>
+  <li>Las imágenes se procesan en tu dispositivo. En "contar por foto", la
+    copia temporal que lee la app se borra después de leerla; una foto que
+    elijas de tu galería sigue en tu galería.</li>
+  <li>Las fotos de productos se guardan en la carpeta privada de la app y se
+    incluyen en las copias de seguridad como se explica más abajo.</li>
+  <li>No se nos envía ninguna imagen.</li>
+</ul>
+
+<h2>Emparejar teléfonos por Wi-Fi</h2>
+<ul>
+  <li>Varios teléfonos pueden contar juntos. El teléfono principal muestra un
+    código QR que contiene solo sus direcciones de red local y una clave de
+    invitación de un solo uso y corta duración.</li>
+  <li>Los teléfonos se conectan entre sí directamente y solo dentro de la red
+    local (Wi-Fi o el punto de acceso de un teléfono). Nada pasa por internet
+    ni por ningún servidor, y la conexión no se usa para nada más.</li>
+  <li>La conexión está cifrada de extremo a extremo (intercambio de claves
+    X25519, ChaCha20-Poly1305). Cada teléfono nuevo debe aprobarse en el
+    teléfono principal después de que aparezca el mismo código de 4 dígitos
+    en ambas pantallas.</li>
+  <li>Entre los teléfonos solo viajan los datos necesarios para el recuento
+    compartido: por ejemplo, escaneos, nombres de quienes cuentan, zonas y,
+    según los permisos que des, productos y precios. Al traspasar el papel de
+    teléfono principal, se envía un paquete de copia de seguridad con fotos
+    por la misma conexión cifrada.</li>
+  <li>Las claves de emparejamiento se guardan solo en los teléfonos
+    emparejados. Quedan fuera de todas las copias de seguridad y
+    transferencias entre teléfonos y se borran cuando termina el
+    emparejamiento.</li>
+  <li>En iOS, la app pide permiso de red local para esta función. Tú decides
+    qué teléfonos emparejas; cualquiera que apruebes puede ver los datos que
+    se comparten con él.</li>
+</ul>
+
+<h2>Copias de seguridad</h2>
+<ul>
+  <li>La app guarda copias de seguridad en su propio espacio de tu
+    dispositivo.</li>
+  <li>Si eliges una carpeta de copias (por ejemplo, una tarjeta SD, Google
+    Drive, iCloud Drive u otro proveedor), las copias y las fotos de
+    productos también se copian allí. Las copias de esa carpeta están sujetas
+    a las condiciones y la política de privacidad de ese proveedor.</li>
+  <li>Una copia que compartes lleva sus fotos dentro del archivo.</li>
+  <li>Las copias de seguridad y los archivos exportados no están cifrados.
+    Guárdalos en lugares seguros y compártelos solo con personas de
+    confianza.</li>
+</ul>
+
+<h2>Copias de seguridad del sistema operativo</h2>
+<p>Si has activado la copia de seguridad de Android en tu cuenta de Google,
+los datos de la app (recuentos, productos, ajustes) pueden incluirse en ella.
+Los archivos de copia propios de la app, las fotos de productos y las claves
+de emparejamiento quedan fuera. Una transferencia entre teléfonos lo mueve
+todo excepto las claves de emparejamiento. En iOS, las copias de iCloud o del
+ordenador pueden incluir los datos de la app excepto las claves de
+emparejamiento. Estas copias las hacen y guardan Google o Apple según sus
+propias políticas.</p>
+
+<h2>Archivos que compartes o abres</h2>
+<p>Los archivos de recuento, archivos de equipo, exportaciones a Excel/CSV,
+PDF, actas de recuento, etiquetas y copias de seguridad solo se comparten
+cuando tú quieres, a través de la app o el lugar que elijas (por ejemplo,
+WhatsApp, correo electrónico, Google Drive, iCloud Drive o una tarjeta SD).
+Estos archivos no nos llegan y están sujetos a las condiciones de esas apps y
+servicios. Los archivos que abres en Easy Stocker (por ejemplo, Excel/CSV,
+XML de factura electrónica o albarán, archivos PTS o PDF) se procesan solo en
+tu dispositivo.</p>
+
+<p>Cuando el ajuste «Cifrar archivos de recuento» está activado (lo está por
+defecto), los archivos de recuento y de inicio que se envían entre teléfonos
+se cifran con un código que muestra la app; sin el código no se pueden leer ni
+modificar sin que se note. Los códigos se guardan solo en tu dispositivo y no
+se incluyen en ninguna copia de seguridad. El código lo pasas tú; no lo envíes
+en el mismo chat que el archivo. Los demás archivos (Excel/CSV, PDF,
+etiquetas) y las copias de seguridad no se cifran con este ajuste.</p>
+
+<h2>Impresión</h2>
+<p>Las etiquetas y documentos se imprimen a través del servicio de impresión
+de tu dispositivo (impresión de Android o AirPrint) y la impresora que
+elijas. El documento lo gestionan ese servicio y esa impresora.</p>
+
+<h2>Terminales portátiles y lectores</h2>
+<p>Los códigos de un lector Bluetooth o USB conectado o del lector integrado
+de un terminal se procesan solo en tu dispositivo. En algunos terminales, la
+app ajusta la configuración del lector mientras la pantalla de escaneo está
+abierta y la restablece después.</p>
+
+<h2>Google ML Kit (solo Android)</h2>
+<p>La versión de Android usa Google ML Kit para leer códigos de barras y
+códigos 2D, también en fotos. Los códigos se leen en tu dispositivo. ML Kit
+envía a Google estos datos de diagnóstico y uso: información del dispositivo
+(fabricante, modelo, versión de Android), el nombre del paquete y la versión
+de la app, un identificador por instalación que no está pensado para
+identificar a una persona o un dispositivo, métricas de rendimiento, códigos
+de error y ajustes como el formato y el tamaño de la imagen. Google indica que
+estos datos se cifran en tránsito con HTTPS y no se transfieren a terceros.
+Detalles:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">divulgación de datos de ML Kit</a> y
+<a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+<p>La versión de iOS lee los códigos en el dispositivo con el framework Vision
+de Apple y ZXing, y no envía ningún dato.</p>
+
+<h2>Tiendas de aplicaciones y sistemas operativos</h2>
+<p>Google Play, App Store, Android e iOS pueden recopilar información sobre
+tu dispositivo y su uso (por ejemplo, descargas, informes de fallos o datos
+del dispositivo) según sus propias políticas. No lo controlamos. En las
+consolas de las tiendas solo podemos ver las estadísticas agregadas y los
+informes de fallos que ofrece la tienda, que no contienen tus recuentos ni tus
+archivos.</p>
+
+<h2>Seguridad</h2>
+<p>La app guarda los datos en tu dispositivo y cifra la conexión entre los
+teléfonos emparejados. Ningún método de almacenamiento o transmisión es
+totalmente seguro. Eres responsable de la seguridad de tus dispositivos
+(bloqueo de pantalla, actualizaciones), de tu red Wi-Fi, de los teléfonos que
+emparejas y de los archivos y copias que guardas o compartes.</p>
+
+<h2>Tus derechos</h2>
+<p>Como el desarrollador no guarda tus datos, puedes verlos, exportarlos,
+corregirlos y borrarlos tú mismo en la app o desinstalándola. Para los datos
+que tratan Google, Apple u otros servicios, contacta con ellos. También
+puedes escribirnos con cualquier pregunta.</p>
+
+<h2>Menores</h2>
+<p>La app está pensada para el recuento de existencias en empresas y no está
+dirigida a menores.</p>
+
+<h2>Exención y limitación de responsabilidad</h2>
+<ul>
+  <li>La app se ofrece "tal cual" y "según disponibilidad", sin garantías de
+    ningún tipo, expresas o implícitas, incluidas las de que esté libre de
+    errores, funcione sin interrupciones, sea apta para un fin concreto o de
+    que los recuentos, precios, informes y documentos que genera sean
+    correctos.</li>
+  <li>Eres responsable de comprobar los recuentos, cantidades, precios,
+    etiquetas, informes y documentos, de cumplir las obligaciones legales,
+    fiscales y normativas (por ejemplo, registros de inventario, etiquetas de
+    precio y notificaciones de trazabilidad de medicamentos) y de hacer tus
+    propias copias de seguridad.</li>
+  <li>En la máxima medida permitida por la ley aplicable, el desarrollador no
+    es responsable de ningún daño directo, indirecto, incidental, especial o
+    consecuente, incluida la pérdida de datos, beneficios, ingresos o
+    existencias, diferencias de inventario, multas o interrupción del
+    negocio, derivado del uso o la imposibilidad de usar la app, de
+    dispositivos, redes, impresoras, lectores o servicios de terceros, de los
+    archivos que compartes o de las personas y teléfonos que
+    emparejas.</li>
+  <li>Nada en esta política limita una responsabilidad que no pueda
+    limitarse según la ley aplicable. Si alguna parte de este apartado se
+    considera inválida, el resto sigue vigente.</li>
+</ul>
+
+<h2>Cambios</h2>
+<p>Si esta política cambia, la versión actualizada se publicará en esta
+página con una nueva fecha de entrada en vigor.</p>
+
+<h2>Contacto</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="pt" lang="pt">
+<h1>Política de Privacidade do Easy Stocker</h1>
+<p class="meta">Data de vigência: 8 de dezembro de 2026</p>
+
+<p>Esta política explica como o Easy Stocker, um app de contagem de estoque
+para Android e iOS desenvolvido por Dimorleskant ("o desenvolvedor", "nós"),
+trata os dados. Ao usar o app, você aceita esta política.</p>
+
+<h2>Em resumo</h2>
+<ul>
+  <li>O app não tem contas, anúncios, ferramentas de análise nem
+    rastreamento.</li>
+  <li>O desenvolvedor não tem servidores e não recebe nenhum dado do app.
+    Suas contagens, produtos, fotos, configurações e backups ficam nos seus
+    aparelhos e nos lugares que você escolher; não podemos vê-los nem
+    acessá-los.</li>
+  <li>A rede é usada só para conectar diretamente os seus próprios celulares
+    pela mesma rede Wi-Fi ou ponto de acesso. Essa conexão é criptografada e
+    não passa por nenhum servidor na internet.</li>
+  <li>No Android, o Google ML Kit, que lê os códigos, envia ao Google dados de
+    diagnóstico e de uso. Google, Apple, as lojas de apps e os serviços que
+    você escolher usar podem tratar dados conforme suas próprias políticas;
+    isso está fora do nosso controle.</li>
+</ul>
+
+<h2>Dados guardados no seu aparelho</h2>
+<p>Os itens a seguir ficam guardados apenas dentro do app no seu aparelho:
+códigos de barras e códigos 2D (QR, DataMatrix) lidos, quantidades,
+contagens e seu histórico, zonas e prateleiras, nomes dos responsáveis pela
+contagem, listas esperadas, registros de recebimento e expedição, nomes de
+fornecedores ou clientes e números de documento vindos dos arquivos que você
+importa, produtos, preços, fotos de produtos, configurações e os backups
+feitos pelo app. Eles são removidos quando você os exclui no app ou
+desinstala o app. Cópias que você salvou ou compartilhou em outro lugar não
+são removidas.</p>
+
+<h2>Dados pessoais que você insere</h2>
+<p>O app pode conter nomes de pessoas (por exemplo, responsáveis pela
+contagem ou funcionários) e nomes de fornecedores ou clientes. Você decide o
+que insere. Se inserir dados de outras pessoas, você é responsável por fazer
+isso de acordo com as leis aplicáveis (por exemplo, a LGPD ou o GDPR),
+incluindo informar essas pessoas. O desenvolvedor não recebe esses dados e
+não os trata em seu nome.</p>
+
+<h2>Câmera, fotos e galeria</h2>
+<ul>
+  <li>A câmera é usada para ler códigos, contar os códigos de uma foto e
+    tirar fotos de produtos.</li>
+  <li>As imagens são processadas no seu aparelho. Em "contar por foto", a
+    cópia temporária lida pelo app é apagada após a leitura; uma foto que
+    você escolher da galeria continua na galeria.</li>
+  <li>As fotos de produtos ficam na pasta privada do app e entram nos backups
+    como descrito abaixo.</li>
+  <li>Nenhuma imagem é enviada para nós.</li>
+</ul>
+
+<h2>Parear celulares por Wi-Fi</h2>
+<ul>
+  <li>Vários celulares podem contar juntos. O celular principal mostra um QR
+    code que contém apenas seus endereços de rede local e uma chave de
+    convite de uso único e curta duração.</li>
+  <li>Os celulares se conectam diretamente, apenas dentro da rede local
+    (Wi-Fi ou o ponto de acesso de um celular). Nada passa pela internet nem
+    por servidor algum, e a conexão não é usada para mais nada.</li>
+  <li>A conexão tem criptografia de ponta a ponta (troca de chaves X25519,
+    ChaCha20-Poly1305). Cada celular novo precisa ser aprovado no celular
+    principal depois que o mesmo código de 4 dígitos aparece nas duas
+    telas.</li>
+  <li>Entre os celulares trafegam apenas os dados necessários para a contagem
+    compartilhada: por exemplo, leituras, nomes dos responsáveis, zonas e,
+    conforme as permissões que você der, produtos e preços. Ao transferir o
+    papel de celular principal, um pacote de backup com fotos é enviado pela
+    mesma conexão criptografada.</li>
+  <li>As chaves de pareamento ficam apenas nos celulares pareados. Elas ficam
+    fora de todos os backups e transferências entre celulares e são apagadas
+    quando o pareamento termina.</li>
+  <li>No iOS, o app pede permissão de rede local para este recurso. Você
+    decide quais celulares parear; qualquer pessoa que você aprovar pode ver
+    os dados compartilhados com ela.</li>
+</ul>
+
+<h2>Backups</h2>
+<ul>
+  <li>O app guarda backups no seu próprio espaço no aparelho.</li>
+  <li>Se você escolher uma pasta de backup (por exemplo, cartão SD, Google
+    Drive, iCloud Drive ou outro provedor), os backups e as fotos de produtos
+    também são copiados para lá. As cópias nessa pasta estão sujeitas aos
+    termos e à política de privacidade desse provedor.</li>
+  <li>Um backup que você compartilha leva as fotos dentro do arquivo.</li>
+  <li>Backups e arquivos exportados não são criptografados. Guarde-os em
+    lugares seguros e compartilhe-os só com pessoas de confiança.</li>
+</ul>
+
+<h2>Backups do sistema operacional</h2>
+<p>Se você ativou o backup do Android na sua conta Google, os dados do app
+(contagens, produtos, configurações) podem ser incluídos nele. Os arquivos de
+backup do próprio app, as fotos de produtos e as chaves de pareamento ficam de
+fora. Uma transferência entre celulares leva tudo, exceto as chaves de
+pareamento. No iOS, backups do iCloud ou do computador podem incluir os dados
+do app, exceto as chaves de pareamento. Esses backups são feitos e guardados
+pelo Google ou pela Apple conforme as políticas deles.</p>
+
+<h2>Arquivos que você compartilha ou abre</h2>
+<p>Arquivos de contagem, arquivos de equipe, exportações Excel/CSV, PDFs,
+folhas de contagem, etiquetas e backups só são compartilhados quando você
+quer, pelo app ou local que escolher (por exemplo, WhatsApp, e-mail, Google
+Drive, iCloud Drive ou cartão SD). Esses arquivos não chegam até nós e estão
+sujeitos aos termos desses apps e serviços. Os arquivos que você abre no Easy
+Stocker (por exemplo, Excel/CSV, XML de nota fiscal eletrônica ou de remessa,
+arquivos PTS ou PDFs) são processados apenas no seu aparelho.</p>
+
+<p>Quando a opção “Criptografar arquivos de contagem” está ativada (ela vem
+ativada), os arquivos de contagem e os arquivos iniciais enviados entre
+celulares são criptografados com um código mostrado no app; sem o código, não
+podem ser lidos nem alterados sem que se perceba. Os códigos ficam só no seu
+aparelho e não entram em nenhum backup. Você mesmo repassa o código; não o
+envie na mesma conversa que o arquivo. Os outros arquivos (Excel/CSV, PDFs,
+etiquetas) e os backups não são criptografados por esta opção.</p>
+
+<h2>Impressão</h2>
+<p>Etiquetas e documentos são impressos pelo serviço de impressão do aparelho
+(impressão do Android ou AirPrint) e pela impressora que você escolher. O
+documento é tratado por esse serviço e por essa impressora.</p>
+
+<h2>Coletores de dados e leitores</h2>
+<p>Os códigos de um leitor Bluetooth ou USB conectado ou do leitor integrado
+de um coletor de dados são processados apenas no seu aparelho. Em alguns
+coletores, o app ajusta as configurações do leitor enquanto a tela de
+leitura está aberta e as restaura depois.</p>
+
+<h2>Google ML Kit (somente Android)</h2>
+<p>A versão para Android usa o Google ML Kit para ler códigos de barras e
+códigos 2D, inclusive em fotos. Os códigos são lidos no seu aparelho. O ML
+Kit envia ao Google estes dados de diagnóstico e uso: informações do aparelho
+(fabricante, modelo, versão do Android), nome do pacote e versão do app, um
+identificador por instalação que não se destina a identificar uma pessoa ou
+aparelho, métricas de desempenho, códigos de erro e configurações como
+formato e tamanho da imagem. O Google afirma que esses dados são
+criptografados em trânsito com HTTPS e não são transferidos a terceiros.
+Detalhes:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">divulgação de dados do ML Kit</a> e
+<a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+<p>A versão para iOS lê os códigos no aparelho com o framework Vision da
+Apple e o ZXing e não envia nenhum dado.</p>
+
+<h2>Lojas de apps e sistemas operacionais</h2>
+<p>Google Play, App Store, Android e iOS podem coletar informações sobre o
+seu aparelho e o uso dele (por exemplo, downloads, relatórios de falhas ou
+dados do aparelho) conforme suas próprias políticas. Não controlamos isso.
+Nos painéis das lojas, só podemos ver as estatísticas agregadas e os
+relatórios de falhas fornecidos pela loja, que não contêm suas contagens nem
+seus arquivos.</p>
+
+<h2>Segurança</h2>
+<p>O app guarda os dados no seu aparelho e criptografa a conexão entre os
+celulares pareados. Nenhum método de armazenamento ou transmissão é
+totalmente seguro. Você é responsável pela segurança dos seus aparelhos
+(bloqueio de tela, atualizações), da sua rede Wi-Fi, dos celulares que pareia
+e dos arquivos e backups que guarda ou compartilha.</p>
+
+<h2>Seus direitos</h2>
+<p>Como o desenvolvedor não guarda seus dados, você mesmo pode vê-los,
+exportá-los, corrigi-los e apagá-los no app ou desinstalando-o. Para dados
+tratados pelo Google, pela Apple ou por outros serviços, entre em contato com
+eles. Você também pode nos escrever com qualquer dúvida.</p>
+
+<h2>Crianças</h2>
+<p>O app foi feito para contagem de estoque em empresas e não é direcionado
+a crianças.</p>
+
+<h2>Isenção e limitação de responsabilidade</h2>
+<ul>
+  <li>O app é fornecido "no estado em que se encontra" e "conforme
+    disponível", sem garantias de qualquer tipo, expressas ou implícitas,
+    inclusive de que seja livre de erros, funcione sem interrupções, seja
+    adequado a uma finalidade específica ou de que as contagens, preços,
+    relatórios e documentos que gera estejam corretos.</li>
+  <li>Você é responsável por conferir contagens, quantidades, preços,
+    etiquetas, relatórios e documentos, por cumprir as exigências legais,
+    fiscais e regulatórias (por exemplo, registros de inventário, etiquetas de
+    preço e notificações de rastreabilidade de medicamentos) e por fazer seus
+    próprios backups.</li>
+  <li>Na máxima extensão permitida pela lei aplicável, o desenvolvedor não se
+    responsabiliza por quaisquer danos diretos, indiretos, incidentais,
+    especiais ou consequenciais, incluindo perda de dados, lucros, receita ou
+    estoque, diferenças de estoque, multas ou interrupção dos negócios,
+    decorrentes do uso ou da impossibilidade de uso do app, de aparelhos,
+    redes, impressoras, leitores ou serviços de terceiros, dos arquivos que
+    você compartilha ou das pessoas e celulares que você pareia.</li>
+  <li>Nada nesta política limita uma responsabilidade que não possa ser
+    limitada pela lei aplicável. Se alguma parte desta seção for considerada
+    inválida, o restante continua em vigor.</li>
+</ul>
+
+<h2>Alterações</h2>
+<p>Se esta política mudar, a versão atualizada será publicada nesta página
+com uma nova data de vigência.</p>
+
+<h2>Contato</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="de" lang="de">
+<h1>Datenschutzerklärung für Easy Stocker</h1>
+<p class="meta">Gültig ab: 8. Dezember 2026</p>
+
+<p>Diese Erklärung beschreibt, wie Easy Stocker, eine von Dimorleskant („der
+Entwickler“, „wir“) entwickelte App zur Bestandszählung für Android und iOS,
+mit Daten umgeht. Mit der Nutzung der App akzeptieren Sie diese
+Erklärung.</p>
+
+<h2>Kurz gesagt</h2>
+<ul>
+  <li>Die App hat keine Konten, keine Werbung, keine Analysewerkzeuge und kein
+    Tracking.</li>
+  <li>Der Entwickler betreibt keine Server und erhält keine Daten aus der App.
+    Ihre Zählungen, Artikel, Fotos, Einstellungen und Sicherungen bleiben auf
+    Ihren Geräten und an den Orten, die Sie wählen; wir können sie weder
+    sehen noch darauf zugreifen.</li>
+  <li>Das Netzwerk wird nur verwendet, um Ihre eigenen Telefone direkt über
+    dasselbe WLAN oder denselben Hotspot zu verbinden. Diese Verbindung ist
+    verschlüsselt und läuft über keinen Internetserver.</li>
+  <li>Unter Android sendet Google ML Kit, das die Codes liest, Diagnose- und
+    Nutzungsdaten an Google. Google, Apple, die App-Stores und die Dienste,
+    die Sie nutzen, können Daten nach ihren eigenen Richtlinien verarbeiten;
+    darauf haben wir keinen Einfluss.</li>
+</ul>
+
+<h2>Auf Ihrem Gerät gespeicherte Daten</h2>
+<p>Folgendes wird nur innerhalb der App auf Ihrem Gerät gespeichert:
+gescannte Barcodes und 2D-Codes (QR, DataMatrix), Mengen, Zählungen und
+ihr Verlauf, Bereiche und Regale, Namen von Zählpersonen, Sollisten,
+Wareneingangs- und Versandvorgänge, Lieferanten- oder Kundennamen und
+Belegnummern aus Dateien, die Sie importieren, Artikel, Preise,
+Artikelfotos, Einstellungen und die von der App erstellten Sicherungen. Sie
+werden entfernt, wenn Sie sie in der App löschen oder die App
+deinstallieren. Kopien, die Sie an anderer Stelle gespeichert oder geteilt
+haben, bleiben erhalten.</p>
+
+<h2>Personenbezogene Daten, die Sie eingeben</h2>
+<p>Die App kann Namen von Personen (zum Beispiel Zählpersonen oder
+Mitarbeitende) sowie Namen von Lieferanten oder Kunden enthalten. Sie
+entscheiden, was Sie eingeben. Wenn Sie Daten anderer Personen eingeben, sind
+Sie dafür verantwortlich, dies im Einklang mit den für Sie geltenden Gesetzen
+(zum Beispiel der DSGVO) zu tun und diese Personen zu informieren. Der
+Entwickler erhält diese Daten nicht und verarbeitet sie nicht in Ihrem
+Auftrag.</p>
+
+<h2>Kamera, Fotos und Mediathek</h2>
+<ul>
+  <li>Die Kamera wird verwendet, um Codes zu lesen, Codes auf einem Foto zu
+    zählen und Artikelfotos aufzunehmen.</li>
+  <li>Bilder werden auf Ihrem Gerät verarbeitet. Beim „Zählen per Foto“ wird
+    die temporäre Kopie, die die App liest, nach dem Lesen gelöscht; ein Foto,
+    das Sie aus Ihrer Galerie wählen, bleibt in Ihrer Galerie.</li>
+  <li>Artikelfotos werden im privaten Ordner der App gespeichert und wie
+    unten beschrieben in Sicherungen aufgenommen.</li>
+  <li>Es werden keine Bilder an uns gesendet.</li>
+</ul>
+
+<h2>Telefone per WLAN koppeln</h2>
+<ul>
+  <li>Mehrere Telefone können gemeinsam zählen. Das Haupttelefon zeigt einen
+    QR-Code, der nur seine lokalen Netzwerkadressen und einen kurzlebigen,
+    einmal nutzbaren Einladungsschlüssel enthält.</li>
+  <li>Die Telefone verbinden sich direkt miteinander und nur innerhalb des
+    lokalen Netzwerks (WLAN oder Hotspot eines Telefons). Nichts läuft über
+    das Internet oder einen Server, und die Verbindung wird für nichts anderes
+    genutzt.</li>
+  <li>Die Verbindung ist Ende-zu-Ende-verschlüsselt (X25519-Schlüsseltausch,
+    ChaCha20-Poly1305). Jedes neue Telefon muss auf dem Haupttelefon
+    bestätigt werden, nachdem auf beiden Bildschirmen derselbe 4-stellige
+    Code angezeigt wurde.</li>
+  <li>Zwischen den Telefonen werden nur die für die gemeinsame Zählung
+    nötigen Daten übertragen: zum Beispiel Scans, Namen von Zählpersonen,
+    Bereiche sowie je nach erteilten Berechtigungen Artikel und Preise. Wird
+    die Rolle des Haupttelefons übergeben, wird ein Sicherungspaket mit Fotos
+    über dieselbe verschlüsselte Verbindung gesendet.</li>
+  <li>Kopplungsschlüssel liegen nur auf den gekoppelten Telefonen. Sie sind
+    von allen Sicherungen und Übertragungen zwischen Telefonen
+    ausgeschlossen und werden gelöscht, wenn die Kopplung endet.</li>
+  <li>Unter iOS fragt die App für diese Funktion nach der Berechtigung für das
+    lokale Netzwerk. Sie entscheiden, welche Telefone Sie koppeln; jede von
+    Ihnen bestätigte Person kann die mit ihr geteilten Daten sehen.</li>
+</ul>
+
+<h2>Sicherungen</h2>
+<ul>
+  <li>Die App speichert Sicherungen in ihrem eigenen Speicherbereich auf Ihrem
+    Gerät.</li>
+  <li>Wenn Sie einen Sicherungsordner wählen (zum Beispiel SD-Karte, Google
+    Drive, iCloud Drive oder einen anderen Anbieter), werden Sicherungen und
+    Artikelfotos auch dorthin kopiert. Kopien in diesem Ordner unterliegen
+    den Bedingungen und der Datenschutzerklärung dieses Anbieters.</li>
+  <li>Eine geteilte Sicherung enthält ihre Fotos in der Datei.</li>
+  <li>Sicherungen und exportierte Dateien sind nicht verschlüsselt. Bewahren
+    Sie sie sicher auf und teilen Sie sie nur mit Personen, denen Sie
+    vertrauen.</li>
+</ul>
+
+<h2>Sicherungen des Betriebssystems</h2>
+<p>Wenn Sie die Android-Sicherung in Ihrem Google-Konto aktiviert haben,
+können die Daten der App (Zählungen, Artikel, Einstellungen) darin enthalten
+sein. Die eigenen Sicherungsdateien der App, Artikelfotos und
+Kopplungsschlüssel sind davon ausgenommen. Eine Übertragung von Telefon zu
+Telefon überträgt alles außer den Kopplungsschlüsseln. Unter iOS können
+iCloud- oder Computer-Backups die Daten der App außer den
+Kopplungsschlüsseln enthalten. Diese Sicherungen erstellen und speichern
+Google bzw. Apple nach ihren eigenen Richtlinien.</p>
+
+<h2>Dateien, die Sie teilen oder öffnen</h2>
+<p>Zähldateien, Teamdateien, Excel/CSV-Exporte, PDFs, Zähllisten, Etiketten
+und Sicherungen werden nur geteilt, wenn Sie es möchten, über die App oder
+den Ort Ihrer Wahl (zum Beispiel WhatsApp, E-Mail, Google Drive, iCloud Drive
+oder SD-Karte). Diese Dateien erreichen uns nicht und unterliegen den
+Bedingungen dieser Apps und Dienste. Dateien, die Sie in Easy Stocker öffnen
+(zum Beispiel Excel/CSV, XML-E-Rechnungen oder Lieferscheine, PTS-Dateien oder
+PDFs), werden nur auf Ihrem Gerät verarbeitet.</p>
+
+<p>Ist die Einstellung „Zähldateien verschlüsseln“ eingeschaltet (Standard),
+werden Zähldateien und Startdateien, die zwischen Telefonen gesendet werden,
+mit einem in der App angezeigten Code verschlüsselt; ohne den Code können sie
+weder gelesen noch unbemerkt verändert werden. Die Codes werden nur auf Ihrem
+Gerät gespeichert und sind in keiner Sicherung enthalten. Den Code geben Sie
+selbst weiter; senden Sie ihn nicht im selben Chat wie die Datei. Andere
+Dateien (Excel/CSV, PDFs, Etiketten) und Sicherungen werden durch diese
+Einstellung nicht verschlüsselt.</p>
+
+<h2>Drucken</h2>
+<p>Etiketten und Dokumente werden über den Druckdienst Ihres Geräts
+(Android-Druck oder AirPrint) und den von Ihnen gewählten Drucker gedruckt.
+Das Dokument wird von diesem Dienst und Drucker verarbeitet.</p>
+
+<h2>Handterminals und Scanner</h2>
+<p>Codes von einem verbundenen Bluetooth- oder USB-Scanner oder dem
+eingebauten Scanner eines Terminals werden nur auf Ihrem Gerät verarbeitet.
+Auf manchen Terminals passt die App die Scannereinstellungen an, solange der
+Scan-Bildschirm geöffnet ist, und stellt sie danach wieder her.</p>
+
+<h2>Google ML Kit (nur Android)</h2>
+<p>Die Android-Version verwendet Google ML Kit, um Barcodes und 2D-Codes zu
+lesen, auch auf Fotos. Die Codes selbst werden auf Ihrem Gerät gelesen. ML
+Kit sendet folgende Diagnose- und Nutzungsdaten an Google: Geräteinformationen
+(Hersteller, Modell, Android-Version), Paketname und Version der App, eine
+Kennung pro Installation, die nicht dazu dient, eine Person oder ein Gerät zu
+identifizieren, Leistungsmesswerte, Fehlercodes sowie Einstellungen wie
+Bildformat und -größe. Google gibt an, dass diese Daten bei der Übertragung
+per HTTPS verschlüsselt und nicht an Dritte weitergegeben werden. Details:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit-Datenoffenlegung</a> und
+<a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+<p>Die iOS-Version liest Codes auf dem Gerät mit Apples Vision-Framework und
+ZXing und sendet keine Daten.</p>
+
+<h2>App-Stores und Betriebssysteme</h2>
+<p>Google Play, der App Store, Android und iOS können Informationen über Ihr
+Gerät und dessen Nutzung (zum Beispiel Downloads, Absturzberichte oder
+Gerätedaten) nach ihren eigenen Richtlinien erheben. Darauf haben wir keinen
+Einfluss. In den Store-Konsolen sehen wir nur die vom Store bereitgestellten
+zusammengefassten Statistiken und Absturzberichte; sie enthalten weder Ihre
+Zählungen noch Ihre Dateien.</p>
+
+<h2>Sicherheit</h2>
+<p>Die App speichert Daten auf Ihrem Gerät und verschlüsselt die Verbindung
+zwischen gekoppelten Telefonen. Keine Speicher- oder Übertragungsmethode ist
+vollständig sicher. Sie sind verantwortlich für die Sicherheit Ihrer Geräte
+(Bildschirmsperre, Updates), Ihres WLANs, der Telefone, die Sie koppeln, und
+der Dateien und Sicherungen, die Sie aufbewahren oder teilen.</p>
+
+<h2>Ihre Rechte</h2>
+<p>Da der Entwickler Ihre Daten nicht speichert, können Sie sie selbst in der
+App oder durch Deinstallieren einsehen, exportieren, berichtigen und löschen.
+Für Daten, die Google, Apple oder andere Dienste verarbeiten, wenden Sie sich
+bitte an diese. Bei Fragen können Sie uns jederzeit schreiben.</p>
+
+<h2>Kinder</h2>
+<p>Die App ist für die Bestandszählung in Unternehmen gedacht und richtet
+sich nicht an Kinder.</p>
+
+<h2>Haftungsausschluss und Haftungsbeschränkung</h2>
+<ul>
+  <li>Die App wird „wie besehen“ und „wie verfügbar“ bereitgestellt, ohne
+    ausdrückliche oder stillschweigende Gewährleistung jeglicher Art,
+    insbesondere nicht dafür, dass sie fehlerfrei oder ununterbrochen
+    funktioniert, für einen bestimmten Zweck geeignet ist oder dass die von
+    ihr erzeugten Zählungen, Preise, Berichte und Dokumente richtig
+    sind.</li>
+  <li>Sie sind dafür verantwortlich, Zählungen, Mengen, Preise, Etiketten,
+    Berichte und Dokumente zu prüfen, gesetzliche, steuerliche und
+    regulatorische Anforderungen (zum Beispiel Inventuraufzeichnungen,
+    Preisauszeichnung und Meldungen zur Arzneimittelverfolgung) zu erfüllen
+    und eigene Sicherungen anzulegen.</li>
+  <li>Soweit gesetzlich zulässig, haftet der Entwickler nicht für direkte,
+    indirekte, zufällige, besondere oder Folgeschäden, einschließlich
+    Verlust von Daten, Gewinn, Umsatz oder Ware, Bestandsdifferenzen,
+    Bußgeldern oder Betriebsunterbrechungen, die aus der Nutzung oder der
+    Unmöglichkeit der Nutzung der App, aus Geräten, Netzwerken, Druckern,
+    Scannern oder Diensten Dritter, aus von Ihnen geteilten Dateien oder aus
+    den Personen und Telefonen entstehen, die Sie koppeln.</li>
+  <li>Nichts in dieser Erklärung beschränkt eine Haftung, die nach geltendem
+    Recht nicht beschränkt werden kann, insbesondere bei Vorsatz, grober
+    Fahrlässigkeit oder Verletzung von Leben, Körper oder Gesundheit. Ist ein
+    Teil dieses Abschnitts unwirksam, bleibt der Rest wirksam.</li>
+</ul>
+
+<h2>Änderungen</h2>
+<p>Wenn sich diese Erklärung ändert, wird die aktualisierte Fassung mit neuem
+Gültigkeitsdatum auf dieser Seite veröffentlicht.</p>
+
+<h2>Kontakt</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité d’Easy Stocker</h1>
+<p class="meta">Date d’entrée en vigueur&#8239;: 8&nbsp;décembre 2026</p>
+
+<p>Cette politique explique comment Easy Stocker, une application de comptage
+de stock pour Android et iOS développée par Dimorleskant («&#8239;le
+développeur&#8239;», «&#8239;nous&#8239;»), traite les données. En utilisant
+l’application, vous acceptez cette politique.</p>
+
+<h2>En bref</h2>
+<ul>
+  <li>L’application n’a ni compte, ni publicité, ni outil d’analyse, ni
+    pistage.</li>
+  <li>Le développeur n’exploite aucun serveur et ne reçoit aucune donnée de
+    l’application. Vos comptages, articles, photos, réglages et sauvegardes
+    restent sur vos appareils et aux endroits que vous choisissez&#8239;; nous
+    ne pouvons ni les voir ni y accéder.</li>
+  <li>Le réseau sert uniquement à relier directement vos propres téléphones
+    sur le même Wi-Fi ou point d’accès. Cette connexion est chiffrée et ne
+    passe par aucun serveur internet.</li>
+  <li>Sur Android, Google ML Kit, qui lit les codes, envoie à Google des
+    données de diagnostic et d’utilisation. Google, Apple, les boutiques
+    d’applications et les services que vous choisissez d’utiliser peuvent
+    traiter des données selon leurs propres politiques&#8239;; cela échappe à
+    notre contrôle.</li>
+</ul>
+
+<h2>Données stockées sur votre appareil</h2>
+<p>Les éléments suivants sont stockés uniquement dans l’application sur votre
+appareil&#8239;: les codes-barres et codes 2D (QR, DataMatrix) scannés, les
+quantités, les comptages et leur historique, les zones et rayons, les noms
+des compteurs, les listes théoriques, les réceptions et expéditions, les noms
+de fournisseurs ou de clients et les numéros de documents issus des fichiers
+que vous importez, les articles, les prix, les photos d’articles, les réglages
+et les sauvegardes créées par l’application. Ils sont supprimés lorsque vous
+les effacez dans l’application ou la désinstallez. Les copies que vous avez
+enregistrées ou partagées ailleurs ne sont pas supprimées.</p>
+
+<h2>Données personnelles que vous saisissez</h2>
+<p>L’application peut contenir des noms de personnes (par exemple des
+compteurs ou des employés) et des noms de fournisseurs ou de clients. Vous
+décidez de ce que vous saisissez. Si vous saisissez des données concernant
+d’autres personnes, il vous appartient de le faire conformément aux lois qui
+vous sont applicables (par exemple le RGPD), y compris d’informer ces
+personnes. Le développeur ne reçoit pas ces données et ne les traite pas pour
+votre compte.</p>
+
+<h2>Appareil photo, photos et photothèque</h2>
+<ul>
+  <li>L’appareil photo sert à lire les codes, à compter les codes d’une
+    photo et à prendre des photos d’articles.</li>
+  <li>Les images sont traitées sur votre appareil. Pour «&#8239;compter par
+    photo&#8239;», la copie temporaire lue par l’application est supprimée
+    après lecture&#8239;; une photo choisie dans votre galerie reste dans votre
+    galerie.</li>
+  <li>Les photos d’articles sont stockées dans le dossier privé de
+    l’application et incluses dans les sauvegardes comme décrit
+    ci-dessous.</li>
+  <li>Aucune image ne nous est envoyée.</li>
+</ul>
+
+<h2>Associer des téléphones par Wi-Fi</h2>
+<ul>
+  <li>Plusieurs téléphones peuvent compter ensemble. Le téléphone principal
+    affiche un code QR qui contient uniquement ses adresses sur le réseau
+    local et une clé d’invitation à usage unique et de courte durée.</li>
+  <li>Les téléphones se connectent directement entre eux, uniquement sur le
+    réseau local (Wi-Fi ou point d’accès d’un téléphone). Rien ne passe par
+    internet ni par un serveur, et la connexion ne sert à rien d’autre.</li>
+  <li>La connexion est chiffrée de bout en bout (échange de clés X25519,
+    ChaCha20-Poly1305). Chaque nouveau téléphone doit être approuvé sur le
+    téléphone principal après l’affichage du même code à 4&nbsp;chiffres sur
+    les deux écrans.</li>
+  <li>Seules les données nécessaires au comptage partagé circulent entre les
+    téléphones&#8239;: par exemple les scans, les noms des compteurs, les
+    zones et, selon les autorisations que vous accordez, les articles et les
+    prix. Lors de la passation du rôle de téléphone principal, un paquet de
+    sauvegarde avec photos est envoyé par la même connexion chiffrée.</li>
+  <li>Les clés d’association restent uniquement sur les téléphones associés.
+    Elles sont exclues de toutes les sauvegardes et de tous les transferts
+    entre téléphones et sont supprimées à la fin de l’association.</li>
+  <li>Sur iOS, l’application demande l’autorisation d’accès au réseau local
+    pour cette fonction. Vous choisissez les téléphones que vous associez&#8239;;
+    toute personne que vous approuvez peut voir les données partagées avec
+    elle.</li>
+</ul>
+
+<h2>Sauvegardes</h2>
+<ul>
+  <li>L’application conserve des sauvegardes dans son propre espace sur votre
+    appareil.</li>
+  <li>Si vous choisissez un dossier de sauvegarde (par exemple une carte SD,
+    Google Drive, iCloud Drive ou un autre service), les sauvegardes et les
+    photos d’articles y sont aussi copiées. Les copies dans ce dossier sont
+    soumises aux conditions et à la politique de confidentialité de ce
+    service.</li>
+  <li>Une sauvegarde que vous partagez contient ses photos dans le
+    fichier.</li>
+  <li>Les sauvegardes et les fichiers exportés ne sont pas chiffrés.
+    Conservez-les en lieu sûr et ne les partagez qu’avec des personnes de
+    confiance.</li>
+</ul>
+
+<h2>Sauvegardes du système d’exploitation</h2>
+<p>Si vous avez activé la sauvegarde Android sur votre compte Google, les
+données de l’application (comptages, articles, réglages) peuvent y être
+incluses. Les fichiers de sauvegarde propres à l’application, les photos
+d’articles et les clés d’association en sont exclus. Un transfert de
+téléphone à téléphone déplace tout sauf les clés d’association. Sur iOS, les
+sauvegardes iCloud ou sur ordinateur peuvent inclure les données de
+l’application, sauf les clés d’association. Ces sauvegardes sont réalisées et
+conservées par Google ou Apple selon leurs propres politiques.</p>
+
+<h2>Fichiers que vous partagez ou ouvrez</h2>
+<p>Les fichiers de comptage, fichiers d’équipe, exports Excel/CSV, PDF,
+feuilles de comptage, étiquettes et sauvegardes ne sont partagés que si vous
+le décidez, via l’application ou l’emplacement de votre choix (par exemple
+WhatsApp, e-mail, Google Drive, iCloud Drive ou carte SD). Ces fichiers ne
+nous parviennent pas et sont soumis aux conditions de ces applications et
+services. Les fichiers que vous ouvrez dans Easy Stocker (par exemple
+Excel/CSV, XML de facture électronique ou de bon de livraison, fichiers PTS ou
+PDF) sont traités uniquement sur votre appareil.</p>
+
+<p>Lorsque le réglage «&#8239;Chiffrer les fichiers de comptage&#8239;» est
+activé (il l’est par défaut), les fichiers de comptage et les fichiers de
+démarrage envoyés entre téléphones sont chiffrés avec un code affiché dans
+l’application&#8239;; sans ce code, ils ne peuvent être ni lus ni modifiés sans
+que cela se voie. Les codes sont conservés uniquement sur votre appareil et ne
+figurent dans aucune sauvegarde. C’est vous qui transmettez le code&#8239;; ne
+l’envoyez pas dans la même conversation que le fichier. Les autres fichiers
+(Excel/CSV, PDF, étiquettes) et les sauvegardes ne sont pas chiffrés par ce
+réglage.</p>
+
+<h2>Impression</h2>
+<p>Les étiquettes et documents sont imprimés via le service d’impression de
+votre appareil (impression Android ou AirPrint) et l’imprimante que vous
+choisissez. Le document est traité par ce service et cette imprimante.</p>
+
+<h2>Terminaux portables et lecteurs</h2>
+<p>Les codes provenant d’un lecteur Bluetooth ou USB connecté ou du lecteur
+intégré d’un terminal sont traités uniquement sur votre appareil. Sur
+certains terminaux, l’application ajuste les réglages du lecteur pendant que
+l’écran de scan est ouvert, puis les rétablit.</p>
+
+<h2>Google ML Kit (Android uniquement)</h2>
+<p>La version Android utilise Google ML Kit pour lire les codes-barres et les
+codes 2D, y compris sur des photos. Les codes eux-mêmes sont lus sur votre
+appareil. ML Kit envoie à Google les données de diagnostic et d’utilisation
+suivantes&#8239;: informations sur l’appareil (fabricant, modèle, version
+d’Android), nom de package et version de l’application, un identifiant par
+installation qui n’est pas destiné à identifier une personne ou un appareil,
+mesures de performance, codes d’erreur et paramètres comme le format et la
+taille de l’image. Google indique que ces données sont chiffrées en transit
+via HTTPS et ne sont pas transférées à des tiers. Détails&#8239;:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">divulgation des données ML Kit</a> et
+<a href="https://policies.google.com/privacy">Règles de confidentialité de Google</a>.</p>
+<p>La version iOS lit les codes sur l’appareil avec le framework Vision
+d’Apple et ZXing, et n’envoie aucune donnée.</p>
+
+<h2>Boutiques d’applications et systèmes d’exploitation</h2>
+<p>Google Play, l’App Store, Android et iOS peuvent collecter des
+informations sur votre appareil et son utilisation (par exemple
+téléchargements, rapports de plantage ou données de l’appareil) selon leurs
+propres politiques. Nous ne le contrôlons pas. Dans les consoles des
+boutiques, nous ne voyons que les statistiques agrégées et les rapports de
+plantage fournis par la boutique&#8239;; ils ne contiennent ni vos comptages
+ni vos fichiers.</p>
+
+<h2>Sécurité</h2>
+<p>L’application conserve les données sur votre appareil et chiffre la
+connexion entre les téléphones associés. Aucune méthode de stockage ou de
+transmission n’est totalement sûre. Vous êtes responsable de la sécurité de
+vos appareils (verrouillage de l’écran, mises à jour), de votre réseau Wi-Fi,
+des téléphones que vous associez, ainsi que des fichiers et sauvegardes que
+vous conservez ou partagez.</p>
+
+<h2>Vos droits</h2>
+<p>Comme le développeur ne détient pas vos données, vous pouvez vous-même les
+consulter, les exporter, les corriger et les supprimer dans l’application ou
+en la désinstallant. Pour les données traitées par Google, Apple ou d’autres
+services, adressez-vous à eux. Vous pouvez aussi nous écrire pour toute
+question.</p>
+
+<h2>Enfants</h2>
+<p>L’application est conçue pour le comptage de stock en entreprise et ne
+s’adresse pas aux enfants.</p>
+
+<h2>Exclusion et limitation de responsabilité</h2>
+<ul>
+  <li>L’application est fournie «&#8239;en l’état&#8239;» et «&#8239;selon
+    disponibilité&#8239;», sans garantie d’aucune sorte, expresse ou implicite,
+    notamment quant à l’absence d’erreurs, au fonctionnement sans
+    interruption, à l’adéquation à un usage particulier ou à l’exactitude des
+    comptages, prix, rapports et documents qu’elle produit.</li>
+  <li>Il vous appartient de vérifier les comptages, quantités, prix,
+    étiquettes, rapports et documents, de respecter les obligations légales,
+    fiscales et réglementaires (par exemple registres d’inventaire, étiquetage
+    des prix et déclarations de traçabilité des médicaments) et de faire vos
+    propres sauvegardes.</li>
+  <li>Dans toute la mesure permise par la loi applicable, le développeur
+    n’est responsable d’aucun dommage direct, indirect, accessoire, spécial
+    ou consécutif, y compris la perte de données, de bénéfices, de revenus ou
+    de stock, les écarts de stock, les amendes ou l’interruption d’activité,
+    résultant de l’utilisation ou de l’impossibilité d’utiliser
+    l’application, d’appareils, de réseaux, d’imprimantes, de lecteurs ou de
+    services tiers, des fichiers que vous partagez ou des personnes et
+    téléphones que vous associez.</li>
+  <li>Rien dans cette politique ne limite une responsabilité qui ne peut être
+    limitée en vertu de la loi applicable. Si une partie de cette section est
+    jugée invalide, le reste demeure en vigueur.</li>
+</ul>
+
+<h2>Modifications</h2>
+<p>Si cette politique change, la version mise à jour sera publiée sur cette
+page avec une nouvelle date d’entrée en vigueur.</p>
+
+<h2>Contact</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="it" lang="it">
+<h1>Informativa sulla privacy di Easy Stocker</h1>
+<p class="meta">Data di entrata in vigore: 8 dicembre 2026</p>
+
+<p>Questa informativa spiega come Easy Stocker, un’app per il conteggio del
+magazzino per Android e iOS sviluppata da Dimorleskant ("lo sviluppatore",
+"noi"), tratta i dati. Usando l’app accetti questa informativa.</p>
+
+<h2>In breve</h2>
+<ul>
+  <li>L’app non ha account, pubblicità, strumenti di analisi né
+    tracciamento.</li>
+  <li>Lo sviluppatore non gestisce server e non riceve alcun dato dall’app.
+    I tuoi conteggi, prodotti, foto, impostazioni e backup restano sui tuoi
+    dispositivi e nei luoghi che scegli; non possiamo vederli né
+    accedervi.</li>
+  <li>La rete serve solo a collegare direttamente i tuoi telefoni sulla stessa
+    rete Wi-Fi o hotspot. Questa connessione è cifrata e non passa da alcun
+    server internet.</li>
+  <li>Su Android, Google ML Kit, che legge i codici, invia a Google dati
+    diagnostici e di utilizzo. Google, Apple, gli store di app e i servizi che
+    scegli di usare possono trattare dati secondo le proprie informative;
+    questo è fuori dal nostro controllo.</li>
+</ul>
+
+<h2>Dati salvati sul tuo dispositivo</h2>
+<p>Quanto segue è salvato solo nell’app sul tuo dispositivo: codici a barre e
+codici 2D (QR, DataMatrix) letti, quantità, conteggi e relativa cronologia,
+zone e scaffali, nomi degli operatori, liste previste, registrazioni di
+ricevimento e spedizione, nomi di fornitori o clienti e numeri di documento
+presi dai file che importi, prodotti, prezzi, foto dei prodotti, impostazioni
+e i backup creati dall’app. Vengono rimossi quando li elimini nell’app o
+disinstalli l’app. Le copie salvate o condivise altrove non vengono
+rimosse.</p>
+
+<h2>Dati personali che inserisci</h2>
+<p>L’app può contenere nomi di persone (ad esempio operatori o dipendenti) e
+nomi di fornitori o clienti. Decidi tu cosa inserire. Se inserisci dati di
+altre persone, sei responsabile di farlo nel rispetto delle leggi che ti si
+applicano (ad esempio il GDPR), incluso informare tali persone. Lo
+sviluppatore non riceve questi dati e non li tratta per tuo conto.</p>
+
+<h2>Fotocamera, foto e galleria</h2>
+<ul>
+  <li>La fotocamera serve a leggere i codici, a contare i codici in una foto e
+    a scattare foto dei prodotti.</li>
+  <li>Le immagini sono elaborate sul tuo dispositivo. Con "conta da foto", la
+    copia temporanea letta dall’app viene eliminata dopo la lettura; una foto
+    scelta dalla galleria resta nella galleria.</li>
+  <li>Le foto dei prodotti sono salvate nella cartella privata dell’app e
+    incluse nei backup come descritto sotto.</li>
+  <li>Nessuna immagine viene inviata a noi.</li>
+</ul>
+
+<h2>Associare telefoni via Wi-Fi</h2>
+<ul>
+  <li>Più telefoni possono contare insieme. Il telefono principale mostra un
+    codice QR che contiene solo i suoi indirizzi di rete locale e una chiave
+    d’invito monouso e di breve durata.</li>
+  <li>I telefoni si collegano direttamente tra loro, solo nella rete locale
+    (Wi-Fi o hotspot di un telefono). Nulla passa da internet o da un server e
+    la connessione non è usata per altro.</li>
+  <li>La connessione è cifrata end-to-end (scambio di chiavi X25519,
+    ChaCha20-Poly1305). Ogni nuovo telefono va approvato sul telefono
+    principale dopo che lo stesso codice di 4 cifre appare su entrambi gli
+    schermi.</li>
+  <li>Tra i telefoni viaggiano solo i dati necessari al conteggio condiviso:
+    ad esempio letture, nomi degli operatori, zone e, secondo i permessi che
+    concedi, prodotti e prezzi. Quando il ruolo di telefono principale viene
+    ceduto, un pacchetto di backup con foto è inviato sulla stessa connessione
+    cifrata.</li>
+  <li>Le chiavi di associazione restano solo sui telefoni associati. Sono
+    escluse da tutti i backup e trasferimenti tra telefoni e vengono
+    eliminate quando l’associazione termina.</li>
+  <li>Su iOS, l’app chiede il permesso di rete locale per questa funzione.
+    Decidi tu quali telefoni associare; chiunque approvi può vedere i dati
+    condivisi con lui.</li>
+</ul>
+
+<h2>Backup</h2>
+<ul>
+  <li>L’app conserva i backup nel proprio spazio sul tuo dispositivo.</li>
+  <li>Se scegli una cartella di backup (ad esempio scheda SD, Google Drive,
+    iCloud Drive o un altro servizio), backup e foto dei prodotti vengono
+    copiati anche lì. Le copie in quella cartella sono soggette ai termini e
+    all’informativa sulla privacy di quel servizio.</li>
+  <li>Un backup che condividi contiene le sue foto all’interno del file.</li>
+  <li>Backup e file esportati non sono cifrati. Conservali in luoghi sicuri e
+    condividili solo con persone di fiducia.</li>
+</ul>
+
+<h2>Backup del sistema operativo</h2>
+<p>Se hai attivato il backup di Android sul tuo account Google, i dati
+dell’app (conteggi, prodotti, impostazioni) possono esservi inclusi. I file
+di backup dell’app, le foto dei prodotti e le chiavi di associazione ne sono
+esclusi. Un trasferimento da telefono a telefono sposta tutto tranne le
+chiavi di associazione. Su iOS, i backup iCloud o sul computer possono
+includere i dati dell’app tranne le chiavi di associazione. Questi backup
+sono creati e conservati da Google o Apple secondo le loro informative.</p>
+
+<h2>File che condividi o apri</h2>
+<p>File di conteggio, file di squadra, esportazioni Excel/CSV, PDF, verbali
+di conteggio, etichette e backup vengono condivisi solo quando lo decidi tu,
+tramite l’app o il luogo che scegli (ad esempio WhatsApp, e-mail, Google
+Drive, iCloud Drive o scheda SD). Questi file non arrivano a noi e sono
+soggetti ai termini di quelle app e servizi. I file che apri in Easy Stocker
+(ad esempio Excel/CSV, XML di fattura elettronica o DDT, file PTS o PDF) sono
+elaborati solo sul tuo dispositivo.</p>
+
+<p>Quando l’impostazione «Cifra i file di conteggio» è attiva (lo è in modo
+predefinito), i file di conteggio e i file di avvio inviati tra telefoni sono
+cifrati con un codice mostrato nell’app; senza il codice non possono essere
+letti né modificati senza che ce ne si accorga. I codici restano solo sul tuo
+dispositivo e non entrano in nessun backup. Il codice lo comunichi tu; non
+inviarlo nella stessa chat del file. Gli altri file (Excel/CSV, PDF,
+etichette) e i backup non sono cifrati da questa impostazione.</p>
+
+<h2>Stampa</h2>
+<p>Etichette e documenti vengono stampati tramite il servizio di stampa del
+dispositivo (stampa Android o AirPrint) e la stampante che scegli. Il
+documento è gestito da quel servizio e da quella stampante.</p>
+
+<h2>Terminali portatili e lettori</h2>
+<p>I codici di un lettore Bluetooth o USB collegato o del lettore integrato di
+un terminale sono elaborati solo sul tuo dispositivo. Su alcuni terminali
+l’app modifica le impostazioni del lettore mentre la schermata di scansione è
+aperta e poi le ripristina.</p>
+
+<h2>Google ML Kit (solo Android)</h2>
+<p>La versione Android usa Google ML Kit per leggere codici a barre e codici
+2D, anche nelle foto. I codici sono letti sul tuo dispositivo. ML Kit invia a
+Google questi dati diagnostici e di utilizzo: informazioni sul dispositivo
+(produttore, modello, versione di Android), nome del pacchetto e versione
+dell’app, un identificatore per installazione non pensato per identificare
+una persona o un dispositivo, metriche di prestazione, codici di errore e
+impostazioni come formato e dimensione dell’immagine. Google dichiara che
+questi dati sono cifrati in transito con HTTPS e non sono trasferiti a terzi.
+Dettagli:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">informativa sui dati di ML Kit</a> e
+<a href="https://policies.google.com/privacy">Norme sulla privacy di Google</a>.</p>
+<p>La versione iOS legge i codici sul dispositivo con il framework Vision di
+Apple e ZXing e non invia alcun dato.</p>
+
+<h2>Store di app e sistemi operativi</h2>
+<p>Google Play, App Store, Android e iOS possono raccogliere informazioni sul
+tuo dispositivo e sul suo utilizzo (ad esempio download, rapporti sugli
+arresti anomali o dati del dispositivo) secondo le proprie informative. Non
+lo controlliamo. Nelle console degli store vediamo solo le statistiche
+aggregate e i rapporti sugli arresti anomali forniti dallo store, che non
+contengono i tuoi conteggi né i tuoi file.</p>
+
+<h2>Sicurezza</h2>
+<p>L’app conserva i dati sul tuo dispositivo e cifra la connessione tra i
+telefoni associati. Nessun metodo di archiviazione o trasmissione è del tutto
+sicuro. Sei responsabile della sicurezza dei tuoi dispositivi (blocco schermo,
+aggiornamenti), della tua rete Wi-Fi, dei telefoni che associ e dei file e
+backup che conservi o condividi.</p>
+
+<h2>I tuoi diritti</h2>
+<p>Poiché lo sviluppatore non conserva i tuoi dati, puoi visualizzarli,
+esportarli, correggerli ed eliminarli da solo nell’app o disinstallandola.
+Per i dati trattati da Google, Apple o altri servizi, rivolgiti a loro. Puoi
+anche scriverci per qualsiasi domanda.</p>
+
+<h2>Minori</h2>
+<p>L’app è pensata per il conteggio del magazzino nelle aziende e non è
+rivolta ai minori.</p>
+
+<h2>Esclusione e limitazione di responsabilità</h2>
+<ul>
+  <li>L’app è fornita "così com’è" e "come disponibile", senza garanzie di
+    alcun tipo, espresse o implicite, comprese quelle di assenza di errori,
+    funzionamento senza interruzioni, idoneità a uno scopo particolare o
+    correttezza dei conteggi, prezzi, rapporti e documenti che produce.</li>
+  <li>Sei responsabile di verificare conteggi, quantità, prezzi, etichette,
+    rapporti e documenti, di rispettare gli obblighi legali, fiscali e
+    normativi (ad esempio registri di inventario, etichette di prezzo e
+    notifiche di tracciabilità dei farmaci) e di fare i tuoi backup.</li>
+  <li>Nella misura massima consentita dalla legge applicabile, lo sviluppatore
+    non è responsabile di alcun danno diretto, indiretto, incidentale,
+    speciale o consequenziale, compresi perdita di dati, profitti, ricavi o
+    merce, differenze inventariali, sanzioni o interruzione dell’attività,
+    derivante dall’uso o dall’impossibilità di usare l’app, da dispositivi,
+    reti, stampanti, lettori o servizi di terzi, dai file che condividi o dalle
+    persone e dai telefoni che associ.</li>
+  <li>Nulla in questa informativa limita una responsabilità che non può
+    essere limitata secondo la legge applicabile. Se una parte di questa
+    sezione risulta invalida, il resto resta valido.</li>
+</ul>
+
+<h2>Modifiche</h2>
+<p>Se questa informativa cambia, la versione aggiornata sarà pubblicata su
+questa pagina con una nuova data di entrata in vigore.</p>
+
+<h2>Contatti</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="ru" lang="ru">
+<h1>Политика конфиденциальности Easy Stocker</h1>
+<p class="meta">Дата вступления в силу: 8 декабря 2026 г.</p>
+
+<p>Эта политика объясняет, как Easy Stocker — приложение для инвентаризации
+на Android и iOS, разработанное Dimorleskant («разработчик», «мы»), —
+обращается с данными. Используя приложение, вы принимаете эту политику.</p>
+
+<h2>Коротко</h2>
+<ul>
+  <li>В приложении нет учётных записей, рекламы, аналитики и
+    отслеживания.</li>
+  <li>У разработчика нет серверов, и он не получает никаких данных из
+    приложения. Ваши подсчёты, карточки товаров, фото, настройки и
+    резервные копии остаются на ваших устройствах и в выбранных вами местах;
+    мы не можем их видеть и не имеем к ним доступа.</li>
+  <li>Сеть используется только для прямого соединения ваших собственных
+    телефонов в одной сети Wi-Fi или через точку доступа. Это соединение
+    зашифровано и не проходит через интернет-серверы.</li>
+  <li>На Android Google ML Kit, который считывает коды, отправляет Google
+    диагностические данные и сведения об использовании. Google, Apple,
+    магазины приложений и сервисы, которыми вы решите пользоваться, могут
+    обрабатывать данные по своим правилам; это вне нашего контроля.</li>
+</ul>
+
+<h2>Данные на вашем устройстве</h2>
+<p>Следующее хранится только внутри приложения на вашем устройстве:
+отсканированные штрихкоды и 2D-коды (QR, DataMatrix), количества, подсчёты и
+их история, зоны и полки, имена сотрудников, учётные списки, записи приёмки
+и отгрузки, названия поставщиков или покупателей и номера документов из
+импортированных вами файлов, карточки товаров, цены, фото товаров, настройки
+и резервные копии, созданные приложением. Они удаляются, когда вы удаляете их
+в приложении или удаляете само приложение. Копии, которые вы сохранили или
+отправили в другое место, не удаляются.</p>
+
+<h2>Персональные данные, которые вы вводите</h2>
+<p>В приложении могут храниться имена людей (например, сотрудников, ведущих
+подсчёт) и названия поставщиков или покупателей. Вы сами решаете, что
+вводить. Если вы вводите данные других людей, вы отвечаете за то, чтобы
+делать это в соответствии с применимым к вам законодательством (например,
+152-ФЗ или GDPR), включая уведомление этих людей. Разработчик не получает
+эти данные и не обрабатывает их от вашего имени.</p>
+
+<h2>Камера, фото и галерея</h2>
+<ul>
+  <li>Камера используется для считывания кодов, подсчёта кодов на фото и
+    съёмки фото товаров.</li>
+  <li>Изображения обрабатываются на вашем устройстве. При «подсчёте по фото»
+    временная копия, которую читает приложение, удаляется после чтения;
+    фото, выбранное из галереи, остаётся в галерее.</li>
+  <li>Фото товаров хранятся в закрытой папке приложения и попадают в
+    резервные копии, как описано ниже.</li>
+  <li>Никакие изображения нам не отправляются.</li>
+</ul>
+
+<h2>Сопряжение телефонов по Wi-Fi</h2>
+<ul>
+  <li>Несколько телефонов могут считать вместе. Главный телефон показывает
+    QR-код, который содержит только его адреса в локальной сети и
+    одноразовый ключ приглашения с коротким сроком действия.</li>
+  <li>Телефоны соединяются друг с другом напрямую и только внутри локальной
+    сети (Wi-Fi или точка доступа телефона). Ничего не проходит через
+    интернет или серверы, и соединение не используется ни для чего
+    другого.</li>
+  <li>Соединение защищено сквозным шифрованием (обмен ключами X25519,
+    ChaCha20-Poly1305). Каждый новый телефон нужно подтвердить на главном
+    телефоне после того, как на обоих экранах появится одинаковый
+    4-значный код.</li>
+  <li>Между телефонами передаются только данные, нужные для общего подсчёта:
+    например, сканы, имена сотрудников, зоны и, в зависимости от выданных
+    вами прав, карточки товаров и цены. При передаче роли главного телефона
+    по тому же зашифрованному соединению отправляется пакет резервной копии
+    с фото.</li>
+  <li>Ключи сопряжения хранятся только на сопряжённых телефонах. Они
+    исключены из всех резервных копий и переносов между телефонами и
+    удаляются, когда сопряжение завершается.</li>
+  <li>На iOS приложение запрашивает доступ к локальной сети для этой
+    функции. Вы сами решаете, какие телефоны сопрягать; любой, кого вы
+    подтвердите, может видеть переданные ему данные.</li>
+</ul>
+
+<h2>Резервные копии</h2>
+<ul>
+  <li>Приложение хранит резервные копии в своём разделе на вашем
+    устройстве.</li>
+  <li>Если вы выберете папку для копий (например, SD-карту, Google Диск,
+    iCloud Drive или другой сервис), копии и фото товаров также
+    сохраняются туда. Копии в этой папке подпадают под условия и политику
+    конфиденциальности этого сервиса.</li>
+  <li>Отправленная вами резервная копия содержит фото внутри файла.</li>
+  <li>Резервные копии и экспортированные файлы не зашифрованы. Храните их в
+    надёжных местах и передавайте только тем, кому доверяете.</li>
+</ul>
+
+<h2>Резервные копии операционной системы</h2>
+<p>Если вы включили резервное копирование Android в аккаунт Google, данные
+приложения (подсчёты, карточки товаров, настройки) могут в него попасть.
+Собственные файлы резервных копий приложения, фото товаров и ключи
+сопряжения в него не входят. Перенос с телефона на телефон переносит всё,
+кроме ключей сопряжения. На iOS резервные копии iCloud или на компьютере
+могут содержать данные приложения, кроме ключей сопряжения. Эти копии
+создают и хранят Google или Apple по своим правилам.</p>
+
+<h2>Файлы, которые вы отправляете или открываете</h2>
+<p>Файлы подсчёта, файлы команды, выгрузки Excel/CSV, PDF, инвентаризационные
+описи, этикетки и резервные копии передаются только по вашему желанию, через
+выбранное вами приложение или место (например, WhatsApp, электронную почту,
+Google Диск, iCloud Drive или SD-карту). Эти файлы не попадают к нам и
+подпадают под условия этих приложений и сервисов. Файлы, которые вы
+открываете в Easy Stocker (например, Excel/CSV, XML электронных счетов или
+накладных, файлы PTS или PDF), обрабатываются только на вашем
+устройстве.</p>
+
+<p>Если включена настройка «Шифровать файлы подсчёта» (по умолчанию она
+включена), файлы подсчёта и стартовые файлы, которые передаются между
+телефонами, шифруются кодом, показанным в приложении; без кода их нельзя
+прочитать или незаметно изменить. Коды хранятся только на вашем устройстве и
+не попадают ни в одну резервную копию. Код вы передаёте сами; не отправляйте
+его в том же чате, что и файл. Другие файлы (Excel/CSV, PDF, этикетки) и
+резервные копии этой настройкой не шифруются.</p>
+
+<h2>Печать</h2>
+<p>Этикетки и документы печатаются через службу печати устройства (печать
+Android или AirPrint) и выбранный вами принтер. Документ обрабатывают эта
+служба и принтер.</p>
+
+<h2>ТСД и сканеры</h2>
+<p>Коды с подключённого Bluetooth- или USB-сканера или встроенного сканера
+ТСД обрабатываются только на вашем устройстве. На некоторых ТСД приложение
+меняет настройки сканера, пока открыт экран сканирования, и затем
+возвращает их.</p>
+
+<h2>Google ML Kit (только Android)</h2>
+<p>Версия для Android использует Google ML Kit для считывания штрихкодов и
+2D-кодов, в том числе на фото. Сами коды считываются на вашем устройстве.
+ML Kit отправляет Google следующие диагностические данные и сведения об
+использовании: информацию об устройстве (производитель, модель, версия
+Android), имя пакета и версию приложения, идентификатор установки, который
+не предназначен для идентификации человека или устройства, показатели
+производительности, коды ошибок и параметры, такие как формат и размер
+изображения. Google сообщает, что эти данные шифруются при передаче по HTTPS
+и не передаются третьим лицам. Подробнее:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">раскрытие данных ML Kit</a> и
+<a href="https://policies.google.com/privacy">Политика конфиденциальности Google</a>.</p>
+<p>Версия для iOS считывает коды на устройстве с помощью фреймворка Vision от
+Apple и ZXing и не отправляет никаких данных.</p>
+
+<h2>Магазины приложений и операционные системы</h2>
+<p>Google Play, App Store, Android и iOS могут собирать сведения о вашем
+устройстве и его использовании (например, загрузки, отчёты о сбоях или
+данные устройства) по своим правилам. Мы это не контролируем. В консолях
+магазинов мы видим только сводную статистику и отчёты о сбоях,
+предоставляемые магазином; в них нет ваших подсчётов и файлов.</p>
+
+<h2>Безопасность</h2>
+<p>Приложение хранит данные на вашем устройстве и шифрует соединение между
+сопряжёнными телефонами. Ни один способ хранения или передачи не является
+полностью безопасным. Вы отвечаете за безопасность своих устройств
+(блокировка экрана, обновления), своей сети Wi-Fi, сопрягаемых телефонов, а
+также файлов и резервных копий, которые храните или передаёте.</p>
+
+<h2>Ваши права</h2>
+<p>Поскольку разработчик не хранит ваши данные, вы можете сами просматривать,
+выгружать, исправлять и удалять их в приложении или удалив приложение. По
+поводу данных, которые обрабатывают Google, Apple или другие сервисы,
+обращайтесь к ним. С любыми вопросами вы также можете написать нам.</p>
+
+<h2>Дети</h2>
+<p>Приложение предназначено для инвентаризации в организациях и не
+ориентировано на детей.</p>
+
+<h2>Отказ от гарантий и ограничение ответственности</h2>
+<ul>
+  <li>Приложение предоставляется «как есть» и «по мере доступности», без
+    каких-либо явных или подразумеваемых гарантий, в том числе гарантий
+    безошибочной и бесперебойной работы, пригодности для определённой цели
+    или правильности подсчётов, цен, отчётов и документов, которые оно
+    формирует.</li>
+  <li>Вы отвечаете за проверку подсчётов, количеств, цен, этикеток, отчётов и
+    документов, за соблюдение правовых, налоговых и нормативных требований
+    (например, учёт инвентаризации, ценники и уведомления в системах
+    маркировки лекарств) и за создание собственных резервных копий.</li>
+  <li>В максимальной степени, допустимой применимым законодательством,
+    разработчик не несёт ответственности за какой-либо прямой, косвенный,
+    случайный, особый или последующий ущерб, включая потерю данных,
+    прибыли, выручки или товара, расхождения при инвентаризации, штрафы или
+    перерывы в работе, возникший в результате использования или
+    невозможности использования приложения, из-за устройств, сетей,
+    принтеров, сканеров или сторонних сервисов, отправленных вами файлов
+    либо людей и телефонов, с которыми вы выполнили сопряжение.</li>
+  <li>Ничто в этой политике не ограничивает ответственность, которую нельзя
+    ограничить по применимому законодательству. Если какая-либо часть этого
+    раздела будет признана недействительной, остальные положения сохраняют
+    силу.</li>
+</ul>
+
+<h2>Изменения</h2>
+<p>Если политика изменится, обновлённая версия будет опубликована на этой
+странице с новой датой вступления в силу.</p>
+
+<h2>Контакты</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="id" lang="id">
+<h1>Kebijakan Privasi Easy Stocker</h1>
+<p class="meta">Tanggal berlaku: 8 Desember 2026</p>
+
+<p>Kebijakan ini menjelaskan cara Easy Stocker, aplikasi stok opname untuk
+Android dan iOS yang dikembangkan oleh Dimorleskant ("pengembang", "kami"),
+menangani data. Dengan menggunakan aplikasi, Anda menyetujui kebijakan
+ini.</p>
+
+<h2>Singkatnya</h2>
+<ul>
+  <li>Aplikasi ini tidak punya akun, iklan, alat analitik, maupun
+    pelacakan.</li>
+  <li>Pengembang tidak menjalankan server dan tidak menerima data apa pun dari
+    aplikasi. Opname, produk, foto, pengaturan, dan cadangan Anda tetap ada
+    di perangkat Anda dan di tempat yang Anda pilih; kami tidak dapat
+    melihat maupun mengaksesnya.</li>
+  <li>Jaringan hanya digunakan untuk menghubungkan ponsel-ponsel Anda sendiri
+    secara langsung melalui Wi-Fi atau hotspot yang sama. Koneksi ini
+    terenkripsi dan tidak melewati server internet mana pun.</li>
+  <li>Di Android, Google ML Kit yang membaca kode mengirim data diagnostik
+    dan penggunaan ke Google. Google, Apple, toko aplikasi, dan layanan yang
+    Anda pilih dapat memproses data sesuai kebijakan mereka sendiri; hal ini
+    di luar kendali kami.</li>
+</ul>
+
+<h2>Data yang disimpan di perangkat Anda</h2>
+<p>Berikut ini hanya disimpan di dalam aplikasi pada perangkat Anda: barcode
+dan kode 2D (QR, DataMatrix) yang dipindai, jumlah, opname beserta
+riwayatnya, area dan rak, nama petugas, daftar stok sistem, catatan
+penerimaan dan pengiriman, nama pemasok atau pelanggan dan nomor dokumen dari
+file yang Anda impor, produk, harga, foto produk, pengaturan, serta cadangan
+yang dibuat aplikasi. Data tersebut terhapus saat Anda menghapusnya di
+aplikasi atau mencopot pemasangan aplikasi. Salinan yang sudah Anda simpan
+atau bagikan di tempat lain tidak ikut terhapus.</p>
+
+<h2>Data pribadi yang Anda masukkan</h2>
+<p>Aplikasi dapat berisi nama orang (misalnya petugas atau karyawan) serta
+nama pemasok atau pelanggan. Anda yang menentukan apa yang dimasukkan. Jika
+Anda memasukkan data orang lain, Anda bertanggung jawab melakukannya sesuai
+hukum yang berlaku bagi Anda (misalnya UU PDP atau GDPR), termasuk
+memberi tahu orang-orang tersebut. Pengembang tidak menerima data ini dan
+tidak memprosesnya atas nama Anda.</p>
+
+<h2>Kamera, foto, dan galeri</h2>
+<ul>
+  <li>Kamera digunakan untuk membaca kode, menghitung kode dari foto, dan
+    memotret produk.</li>
+  <li>Gambar diproses di perangkat Anda. Pada "hitung dari foto", salinan
+    sementara yang dibaca aplikasi dihapus setelah dibaca; foto yang Anda
+    pilih dari galeri tetap ada di galeri.</li>
+  <li>Foto produk disimpan di folder pribadi aplikasi dan ikut masuk ke
+    cadangan seperti dijelaskan di bawah.</li>
+  <li>Tidak ada gambar yang dikirim ke kami.</li>
+</ul>
+
+<h2>Memasangkan ponsel lewat Wi-Fi</h2>
+<ul>
+  <li>Beberapa ponsel dapat menghitung bersama. Ponsel utama menampilkan kode
+    QR yang hanya berisi alamat jaringan lokalnya dan kunci undangan sekali
+    pakai yang berlaku singkat.</li>
+  <li>Ponsel terhubung satu sama lain secara langsung dan hanya di dalam
+    jaringan lokal (Wi-Fi atau hotspot ponsel). Tidak ada yang melewati
+    internet atau server, dan koneksi tidak dipakai untuk hal lain.</li>
+  <li>Koneksi terenkripsi end-to-end (pertukaran kunci X25519,
+    ChaCha20-Poly1305). Setiap ponsel baru harus disetujui di ponsel utama
+    setelah kode 4 digit yang sama tampil di kedua layar.</li>
+  <li>Hanya data yang dibutuhkan untuk opname bersama yang dikirim antarponsel:
+    misalnya hasil pindai, nama petugas, area, serta produk dan harga sesuai
+    izin yang Anda berikan. Saat peran ponsel utama dialihkan, paket cadangan
+    beserta foto dikirim melalui koneksi terenkripsi yang sama.</li>
+  <li>Kunci pemasangan hanya disimpan di ponsel yang dipasangkan. Kunci ini
+    dikecualikan dari semua cadangan dan pemindahan antarponsel, dan dihapus
+    saat pemasangan berakhir.</li>
+  <li>Di iOS, aplikasi meminta izin jaringan lokal untuk fitur ini. Anda yang
+    menentukan ponsel mana yang dipasangkan; siapa pun yang Anda setujui dapat
+    melihat data yang dibagikan kepadanya.</li>
+</ul>
+
+<h2>Cadangan</h2>
+<ul>
+  <li>Aplikasi menyimpan cadangan di ruang penyimpanannya sendiri di perangkat
+    Anda.</li>
+  <li>Jika Anda memilih folder cadangan (misalnya kartu SD, Google Drive,
+    iCloud Drive, atau layanan lain), cadangan dan foto produk juga disalin
+    ke sana. Salinan di folder tersebut tunduk pada ketentuan dan kebijakan
+    privasi layanan itu.</li>
+  <li>Cadangan yang Anda bagikan membawa fotonya di dalam file.</li>
+  <li>Cadangan dan file yang diekspor tidak dienkripsi. Simpan di tempat yang
+    aman dan bagikan hanya kepada orang yang Anda percaya.</li>
+</ul>
+
+<h2>Cadangan sistem operasi</h2>
+<p>Jika Anda mengaktifkan cadangan Android ke akun Google, data aplikasi
+(opname, produk, pengaturan) dapat ikut tercadangkan. File cadangan milik
+aplikasi, foto produk, dan kunci pemasangan tidak ikut. Pemindahan dari
+ponsel ke ponsel membawa semuanya kecuali kunci pemasangan. Di iOS, cadangan
+iCloud atau komputer dapat berisi data aplikasi kecuali kunci pemasangan.
+Cadangan ini dibuat dan disimpan oleh Google atau Apple sesuai kebijakan
+mereka sendiri.</p>
+
+<h2>File yang Anda bagikan atau buka</h2>
+<p>File opname, file tim, ekspor Excel/CSV, PDF, berita acara, label, dan
+cadangan hanya dibagikan saat Anda menghendakinya, melalui aplikasi atau
+tempat yang Anda pilih (misalnya WhatsApp, email, Google Drive, iCloud Drive,
+atau kartu SD). File ini tidak sampai ke kami dan tunduk pada ketentuan
+aplikasi dan layanan tersebut. File yang Anda buka di Easy Stocker (misalnya
+Excel/CSV, XML faktur elektronik atau surat jalan, file PTS, atau PDF) hanya
+diproses di perangkat Anda.</p>
+
+<p>Saat pengaturan "Enkripsi file opname" aktif (aktif secara bawaan), file
+opname dan file awal yang dikirim antarponsel dienkripsi dengan kode yang
+ditampilkan di aplikasi; tanpa kode, file tidak bisa dibaca atau diubah tanpa
+ketahuan. Kode hanya disimpan di perangkat Anda dan tidak masuk ke cadangan
+mana pun. Anda sendiri yang menyampaikan kode; jangan kirim kode di obrolan
+yang sama dengan file. File lain (Excel/CSV, PDF, label) dan cadangan tidak
+dienkripsi oleh pengaturan ini.</p>
+
+<h2>Pencetakan</h2>
+<p>Label dan dokumen dicetak melalui layanan cetak perangkat (pencetakan
+Android atau AirPrint) dan printer yang Anda pilih. Dokumen ditangani oleh
+layanan dan printer tersebut.</p>
+
+<h2>Terminal genggam dan pemindai</h2>
+<p>Kode dari pemindai Bluetooth atau USB yang terhubung, atau dari pemindai
+bawaan terminal, hanya diproses di perangkat Anda. Pada sebagian terminal,
+aplikasi menyesuaikan pengaturan pemindai selama layar pindai terbuka lalu
+mengembalikannya.</p>
+
+<h2>Google ML Kit (hanya Android)</h2>
+<p>Versi Android memakai Google ML Kit untuk membaca barcode dan kode 2D,
+termasuk di dalam foto. Kode dibaca di perangkat Anda. ML Kit mengirim data
+diagnostik dan penggunaan berikut ke Google: informasi perangkat (produsen,
+model, versi Android), nama paket dan versi aplikasi, pengenal per instalasi
+yang tidak dimaksudkan untuk mengenali orang atau perangkat, metrik kinerja,
+kode galat, serta pengaturan seperti format dan ukuran gambar. Google
+menyatakan data ini dienkripsi saat dikirim dengan HTTPS dan tidak dialihkan
+ke pihak ketiga. Rincian:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">pengungkapan data ML Kit</a> dan
+<a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</p>
+<p>Versi iOS membaca kode di perangkat dengan framework Vision dari Apple dan
+ZXing, serta tidak mengirim data apa pun.</p>
+
+<h2>Toko aplikasi dan sistem operasi</h2>
+<p>Google Play, App Store, Android, dan iOS dapat mengumpulkan informasi
+tentang perangkat dan penggunaannya (misalnya unduhan, laporan error, atau
+data perangkat) sesuai kebijakan mereka sendiri. Kami tidak mengendalikan hal
+ini. Di konsol toko, kami hanya melihat statistik gabungan dan laporan error
+yang disediakan toko; isinya tidak mencakup opname maupun file Anda.</p>
+
+<h2>Keamanan</h2>
+<p>Aplikasi menyimpan data di perangkat Anda dan mengenkripsi koneksi antar
+ponsel yang dipasangkan. Tidak ada metode penyimpanan atau pengiriman yang
+sepenuhnya aman. Anda bertanggung jawab atas keamanan perangkat Anda (kunci
+layar, pembaruan), jaringan Wi-Fi Anda, ponsel yang Anda pasangkan, serta file
+dan cadangan yang Anda simpan atau bagikan.</p>
+
+<h2>Hak Anda</h2>
+<p>Karena pengembang tidak menyimpan data Anda, Anda sendiri dapat melihat,
+mengekspor, memperbaiki, dan menghapusnya di aplikasi atau dengan mencopot
+pemasangan aplikasi. Untuk data yang diproses Google, Apple, atau layanan
+lain, hubungi mereka. Anda juga dapat menghubungi kami untuk pertanyaan
+apa pun.</p>
+
+<h2>Anak-anak</h2>
+<p>Aplikasi ini dirancang untuk stok opname usaha dan tidak ditujukan untuk
+anak-anak.</p>
+
+<h2>Penafian dan pembatasan tanggung jawab</h2>
+<ul>
+  <li>Aplikasi disediakan "sebagaimana adanya" dan "sebagaimana tersedia",
+    tanpa jaminan apa pun, tersurat maupun tersirat, termasuk bahwa aplikasi
+    bebas kesalahan, berjalan tanpa gangguan, sesuai untuk tujuan tertentu,
+    atau bahwa opname, harga, laporan, dan dokumen yang dihasilkannya
+    benar.</li>
+  <li>Anda bertanggung jawab memeriksa opname, jumlah, harga, label, laporan,
+    dan dokumen; memenuhi kewajiban hukum, pajak, dan peraturan (misalnya
+    catatan persediaan, label harga, dan pelaporan pelacakan obat); serta
+    membuat cadangan sendiri.</li>
+  <li>Sejauh diizinkan oleh hukum yang berlaku, pengembang tidak bertanggung
+    jawab atas kerugian langsung, tidak langsung, insidental, khusus, atau
+    konsekuensial apa pun, termasuk hilangnya data, laba, pendapatan, atau
+    barang, selisih stok, denda, atau terhentinya usaha, yang timbul dari
+    penggunaan atau ketidakmampuan menggunakan aplikasi, dari perangkat,
+    jaringan, printer, pemindai, atau layanan pihak ketiga, dari file yang
+    Anda bagikan, atau dari orang dan ponsel yang Anda pasangkan.</li>
+  <li>Tidak ada isi kebijakan ini yang membatasi tanggung jawab yang menurut
+    hukum yang berlaku tidak dapat dibatasi. Jika sebagian bagian ini
+    dinyatakan tidak sah, sisanya tetap berlaku.</li>
+</ul>
+
+<h2>Perubahan</h2>
+<p>Jika kebijakan ini berubah, versi terbarunya akan dipublikasikan di
+halaman ini dengan tanggal berlaku yang baru.</p>
+
+<h2>Kontak</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="ja" lang="ja">
+<h1>Easy Stocker プライバシーポリシー</h1>
+<p class="meta">施行日：2026年12月8日</p>
+
+<p>本ポリシーは、Dimorleskant（以下「開発者」または「当方」）が開発した
+Android および iOS 向け在庫棚卸しアプリ Easy Stocker におけるデータの取り扱いを説明するものです。アプリを使用することで、本ポリシーに同意したものとみなされます。</p>
+
+<h2>概要</h2>
+<ul>
+  <li>アプリにはアカウント、広告、分析ツール、トラッキングはありません。</li>
+  <li>開発者はサーバーを運用しておらず、アプリから一切のデータを受け取りません。棚卸し、商品、写真、設定、バックアップはお使いの端末と、ご自身が選んだ場所にのみ保存され、当方が閲覧・アクセスすることはできません。</li>
+  <li>ネットワークは、同じ Wi-Fi またはテザリング上でご自身の端末同士を直接つなぐためだけに使います。この接続は暗号化され、インターネット上のサーバーを経由しません。</li>
+  <li>Android では、コードの読み取りに使う Google ML Kit が診断情報と利用状況を Google に送信します。Google、Apple、アプリストア、およびご自身が利用を選んだサービスは、それぞれのポリシーに従ってデータを処理することがあり、これは当方の管理外です。</li>
+</ul>
+
+<h2>端末に保存されるデータ</h2>
+<p>次のデータは、端末内のアプリの中にのみ保存されます：読み取ったバーコードと2次元コード（QR、DataMatrix）、数量、棚卸しとその履歴、エリアと棚、担当者名、帳簿リスト、入荷・出荷の記録、取り込んだファイルに含まれる仕入先・得意先名と伝票番号、商品、価格、商品写真、設定、アプリが作成したバックアップ。アプリ内で削除するか、アプリをアンインストールすると削除されます。ご自身が別の場所に保存・共有したコピーは削除されません。</p>
+
+<h2>入力する個人データ</h2>
+<p>アプリには人の名前（担当者や従業員など）や仕入先・得意先名が含まれることがあります。何を入力するかはご自身が決めます。他人のデータを入力する場合は、適用される法令（個人情報保護法や GDPR など）に従って取り扱い、本人へ通知するなどの責任はご自身にあります。開発者はこれらのデータを受け取らず、ご自身に代わって処理することもありません。</p>
+
+<h2>カメラ、写真、フォトライブラリ</h2>
+<ul>
+  <li>カメラは、コードの読み取り、写真内のコードの集計、商品写真の撮影に使います。</li>
+  <li>画像は端末内で処理されます。「写真で数える」では、アプリが読み取る一時コピーは読み取り後に削除されます。ギャラリーから選んだ写真はギャラリーに残ります。</li>
+  <li>商品写真はアプリ専用のフォルダに保存され、下記のとおりバックアップに含まれます。</li>
+  <li>画像が当方に送信されることはありません。</li>
+</ul>
+
+<h2>Wi-Fi による端末のペアリング</h2>
+<ul>
+  <li>複数の端末で一緒に棚卸しできます。メイン端末は、自身のローカルネットワークのアドレスと、短時間のみ有効な使い捨ての招待キーだけを含む QR コードを表示します。</li>
+  <li>端末同士はローカルネットワーク（Wi-Fi または端末のテザリング）内でのみ直接接続します。インターネットやサーバーを経由することはなく、接続がほかの目的に使われることもありません。</li>
+  <li>接続はエンドツーエンドで暗号化されます（X25519 鍵交換、
+    ChaCha20-Poly1305）。新しい端末は、両方の画面に同じ4桁のコードが表示されたあと、メイン端末で承認する必要があります。</li>
+  <li>端末間で送られるのは共同棚卸しに必要なデータだけです。たとえば読み取り結果、担当者名、エリア、および付与した権限に応じた商品と価格です。メイン端末の役割を引き継ぐときは、写真を含むバックアップパッケージが同じ暗号化接続で送られます。</li>
+  <li>ペアリングの鍵はペアリングした端末にのみ保存されます。すべてのバックアップと端末間の移行から除外され、ペアリング終了時に削除されます。</li>
+  <li>iOS では、この機能のためにローカルネットワークへのアクセス許可を求めます。どの端末とペアリングするかはご自身が決めます。承認した相手は、その相手と共有されたデータを見ることができます。</li>
+</ul>
+
+<h2>バックアップ</h2>
+<ul>
+  <li>アプリは端末内の専用領域にバックアップを保存します。</li>
+  <li>バックアップフォルダ（SD カード、Google ドライブ、iCloud Drive、その他のサービスなど）を選んだ場合、バックアップと商品写真はそこにもコピーされます。そのフォルダ内のコピーには、そのサービスの規約とプライバシーポリシーが適用されます。</li>
+  <li>共有したバックアップには、写真がファイル内に含まれます。</li>
+  <li>バックアップとエクスポートしたファイルは暗号化されていません。安全な場所に保管し、信頼できる相手とだけ共有してください。</li>
+</ul>
+
+<h2>OS のバックアップ</h2>
+<p>Android の Google アカウントへのバックアップを有効にしている場合、アプリのデータ（棚卸し、商品、設定）が含まれることがあります。アプリ自身のバックアップファイル、商品写真、ペアリングの鍵は含まれません。端末間の移行では、ペアリングの鍵を除くすべてが移ります。iOS では、iCloud またはコンピュータへのバックアップに、ペアリングの鍵を除くアプリのデータが含まれることがあります。これらのバックアップは Google または Apple がそれぞれのポリシーに従って作成・保管します。</p>
+
+<h2>共有または開くファイル</h2>
+<p>棚卸しファイル、チームファイル、Excel/CSV 出力、PDF、棚卸表、ラベル、バックアップは、ご自身が望んだときにのみ、選んだアプリや場所（WhatsApp、メール、Google ドライブ、iCloud Drive、SD カードなど）を通じて共有されます。これらのファイルが当方に届くことはなく、各アプリ・サービスの規約が適用されます。Easy Stocker で開くファイル（Excel/CSV、電子請求書や納品書の
+XML、PTS ファイル、PDF など）は端末内でのみ処理されます。</p>
+
+<p>「棚卸しファイルを暗号化」設定がオン（初期設定はオン）のとき、端末間で送る棚卸しファイルと開始ファイルは、アプリに表示されるコードで暗号化されます。コードがなければ内容を読むことも、気づかれずに書き換えることもできません。コードはご自身の端末にのみ保存され、どのバックアップにも含まれません。コードはご自身で相手に伝えてください。ファイルと同じチャットでは送らないでください。その他のファイル（Excel/CSV、PDF、ラベル）とバックアップは、この設定では暗号化されません。</p>
+
+<h2>印刷</h2>
+<p>ラベルや書類は、端末の印刷サービス（Android の印刷機能または
+AirPrint）と、ご自身が選んだプリンタで印刷されます。書類はそのサービスとプリンタによって処理されます。</p>
+
+<h2>ハンディターミナルとスキャナ</h2>
+<p>接続した Bluetooth・USB スキャナや、ハンディターミナル内蔵のスキャナからのコードは端末内でのみ処理されます。一部のターミナルでは、読み取り画面を開いている間だけアプリがスキャナの設定を調整し、閉じると元に戻します。</p>
+
+<h2>Google ML Kit（Android のみ）</h2>
+<p>Android 版は、写真内を含むバーコードと2次元コードの読み取りに Google
+ML Kit を使います。コード自体は端末内で読み取られます。ML Kit は次の診断情報と利用状況を Google に送信します：端末情報（メーカー、機種、Android
+バージョン）、アプリのパッケージ名とバージョン、人や端末を識別することを目的としないインストールごとの識別子、パフォーマンス指標、エラーコード、画像の形式やサイズなどの設定。Google は、このデータは HTTPS で暗号化して送信され、第三者に提供されないとしています。詳細：
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit のデータ開示</a>、
+<a href="https://policies.google.com/privacy">Google プライバシーポリシー</a>。</p>
+<p>iOS 版は Apple の Vision フレームワークと ZXing を使って端末内でコードを読み取り、データを一切送信しません。</p>
+
+<h2>アプリストアと OS</h2>
+<p>Google Play、App Store、Android、iOS は、それぞれのポリシーに従って、端末や利用状況に関する情報（ダウンロード、クラッシュレポート、端末データなど）を収集することがあります。これは当方の管理外です。当方がストアの管理画面で見られるのは、ストアが提供する集計統計とクラッシュレポートのみで、棚卸しやファイルは含まれません。</p>
+
+<h2>セキュリティ</h2>
+<p>アプリはデータを端末内に保存し、ペアリングした端末間の接続を暗号化します。完全に安全な保存・送信方法はありません。端末（画面ロック、アップデート）、Wi-Fi ネットワーク、ペアリングする端末、保管・共有するファイルとバックアップの安全性はご自身の責任となります。</p>
+
+<h2>お客様の権利</h2>
+<p>開発者はお客様のデータを保有していないため、アプリ内で、またはアプリをアンインストールすることで、ご自身でデータの閲覧、エクスポート、訂正、削除ができます。Google、Apple、その他のサービスが処理するデータについては、各社にお問い合わせください。ご質問は当方にもお寄せいただけます。</p>
+
+<h2>子ども</h2>
+<p>アプリは事業者の在庫棚卸し向けに設計されており、子どもを対象としていません。</p>
+
+<h2>免責および責任の制限</h2>
+<ul>
+  <li>アプリは「現状有姿」かつ「提供可能な範囲」で提供され、誤りがないこと、中断なく動作すること、特定の目的に適合すること、または作成する棚卸し・価格・レポート・書類が正確であることを含め、明示・黙示を問わずいかなる保証も行いません。</li>
+  <li>棚卸し、数量、価格、ラベル、レポート、書類の確認、法令・税務・規制上の義務（棚卸記録、価格表示、医薬品トレーサビリティの報告など）の遵守、ご自身でのバックアップの作成は、お客様の責任となります。</li>
+  <li>適用法で認められる最大限の範囲において、開発者は、アプリの使用または使用不能、端末・ネットワーク・プリンタ・スキャナ・第三者サービス、共有したファイル、ペアリングした人や端末に起因する、データ・利益・収益・在庫の損失、在庫差異、罰金、業務の中断を含む、直接的・間接的・付随的・特別・結果的損害について一切責任を負いません。</li>
+  <li>本ポリシーのいかなる規定も、適用法上制限できない責任を制限するものではありません。本項の一部が無効とされた場合でも、残りの部分は引き続き有効です。</li>
+</ul>
+
+<h2>変更</h2>
+<p>本ポリシーを変更した場合は、新しい施行日とともに本ページで更新版を公開します。</p>
+
+<h2>お問い合わせ</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="ko" lang="ko">
+<h1>Easy Stocker 개인정보 처리방침</h1>
+<p class="meta">시행일: 2026년 12월 8일</p>
+
+<p>본 방침은 Dimorleskant(이하 "개발자" 또는 "당사")가 개발한 Android 및
+iOS용 재고 실사 앱 Easy Stocker가 데이터를 어떻게 처리하는지 설명합니다.
+앱을 사용하면 본 방침에 동의한 것으로 봅니다.</p>
+
+<h2>요약</h2>
+<ul>
+  <li>앱에는 계정, 광고, 분석 도구, 추적 기능이 없습니다.</li>
+  <li>개발자는 서버를 운영하지 않으며 앱에서 어떤 데이터도 받지 않습니다.
+    실사, 상품, 사진, 설정, 백업은 사용자의 기기와 사용자가 선택한 곳에만
+    있으며, 당사는 이를 보거나 접근할 수 없습니다.</li>
+  <li>네트워크는 같은 Wi-Fi나 핫스팟에서 사용자의 휴대폰끼리 직접 연결하는
+    데에만 사용됩니다. 이 연결은 암호화되며 어떤 인터넷 서버도 거치지
+    않습니다.</li>
+  <li>Android에서는 코드를 읽는 Google ML Kit가 진단 및 사용 정보를
+    Google에 보냅니다. Google, Apple, 앱 스토어, 사용자가 선택한 서비스는
+    각자의 정책에 따라 데이터를 처리할 수 있으며, 이는 당사가 관여할 수
+    없습니다.</li>
+</ul>
+
+<h2>기기에 저장되는 데이터</h2>
+<p>다음 데이터는 사용자 기기의 앱 안에만 저장됩니다: 읽은 바코드와 2D
+코드(QR, DataMatrix), 수량, 실사와 그 기록, 구역과 선반, 담당자 이름, 장부
+목록, 입고 및 출고 기록, 가져온 파일에서 읽은 공급처·고객 이름과 문서
+번호, 상품, 가격, 상품 사진, 설정, 앱이 만든 백업. 앱에서 삭제하거나 앱을
+제거하면 함께 삭제됩니다. 사용자가 다른 곳에 저장하거나 공유한 사본은
+삭제되지 않습니다.</p>
+
+<h2>사용자가 입력하는 개인정보</h2>
+<p>앱에는 사람의 이름(예: 담당자나 직원)과 공급처·고객 이름이 담길 수
+있습니다. 무엇을 입력할지는 사용자가 정합니다. 다른 사람의 정보를 입력하는
+경우, 사용자에게 적용되는 법령(예: 개인정보 보호법, GDPR)에 따라 처리하고
+해당 사람에게 알리는 책임은 사용자에게 있습니다. 개발자는 이 데이터를 받지
+않으며 사용자를 대신해 처리하지도 않습니다.</p>
+
+<h2>카메라, 사진, 사진 보관함</h2>
+<ul>
+  <li>카메라는 코드 읽기, 사진 속 코드 세기, 상품 사진 촬영에 사용됩니다.</li>
+  <li>이미지는 기기에서 처리됩니다. "사진으로 세기"에서 앱이 읽는 임시
+    사본은 읽은 뒤 삭제되며, 갤러리에서 고른 사진은 갤러리에 그대로
+    남습니다.</li>
+  <li>상품 사진은 앱 전용 폴더에 저장되며, 아래 설명처럼 백업에
+    포함됩니다.</li>
+  <li>어떤 이미지도 당사로 전송되지 않습니다.</li>
+</ul>
+
+<h2>Wi-Fi로 휴대폰 페어링</h2>
+<ul>
+  <li>여러 휴대폰이 함께 실사할 수 있습니다. 메인 휴대폰은 자신의 로컬
+    네트워크 주소와 짧은 시간만 유효한 일회용 초대 키만 담긴 QR 코드를
+    보여 줍니다.</li>
+  <li>휴대폰끼리는 로컬 네트워크(Wi-Fi 또는 휴대폰 핫스팟) 안에서만 직접
+    연결됩니다. 인터넷이나 서버를 거치지 않으며, 연결은 다른 용도로
+    쓰이지 않습니다.</li>
+  <li>연결은 종단 간 암호화됩니다(X25519 키 교환, ChaCha20-Poly1305). 새
+    휴대폰은 두 화면에 같은 4자리 코드가 표시된 뒤 메인 휴대폰에서
+    승인해야 합니다.</li>
+  <li>휴대폰 사이에는 공동 실사에 필요한 데이터만 오갑니다. 예를 들어 읽은
+    코드, 담당자 이름, 구역, 그리고 부여한 권한에 따라 상품과 가격입니다.
+    메인 휴대폰 역할을 넘길 때는 사진이 포함된 백업 패키지가 같은 암호화
+    연결로 전송됩니다.</li>
+  <li>페어링 키는 페어링된 휴대폰에만 저장됩니다. 모든 백업과 휴대폰 간
+    이전에서 제외되며, 페어링이 끝나면 삭제됩니다.</li>
+  <li>iOS에서는 이 기능을 위해 로컬 네트워크 접근 권한을 요청합니다. 어떤
+    휴대폰과 페어링할지는 사용자가 정하며, 사용자가 승인한 사람은 그와
+    공유된 데이터를 볼 수 있습니다.</li>
+</ul>
+
+<h2>백업</h2>
+<ul>
+  <li>앱은 기기 안의 자체 저장 공간에 백업을 보관합니다.</li>
+  <li>백업 폴더(예: SD 카드, Google 드라이브, iCloud Drive 또는 다른
+    서비스)를 선택하면 백업과 상품 사진이 그곳에도 복사됩니다. 그 폴더의
+    사본에는 해당 서비스의 약관과 개인정보 처리방침이 적용됩니다.</li>
+  <li>공유한 백업에는 사진이 파일 안에 함께 들어 있습니다.</li>
+  <li>백업과 내보낸 파일은 암호화되어 있지 않습니다. 안전한 곳에 보관하고
+    믿을 수 있는 사람과만 공유하세요.</li>
+</ul>
+
+<h2>운영체제 백업</h2>
+<p>Android의 Google 계정 백업을 켜 둔 경우, 앱 데이터(실사, 상품, 설정)가
+여기에 포함될 수 있습니다. 앱 자체의 백업 파일, 상품 사진, 페어링 키는
+포함되지 않습니다. 휴대폰 간 이전은 페어링 키를 제외한 모든 것을
+옮깁니다. iOS에서는 iCloud 또는 컴퓨터 백업에 페어링 키를 제외한 앱
+데이터가 포함될 수 있습니다. 이러한 백업은 Google 또는 Apple이 각자의
+정책에 따라 만들고 보관합니다.</p>
+
+<h2>공유하거나 여는 파일</h2>
+<p>실사 파일, 팀 파일, Excel/CSV 내보내기, PDF, 실사표, 라벨, 백업은
+사용자가 원할 때에만 사용자가 고른 앱이나 장소(예: WhatsApp, 이메일, Google
+드라이브, iCloud Drive, SD 카드)를 통해 공유됩니다. 이 파일들은 당사에
+전달되지 않으며 해당 앱과 서비스의 약관이 적용됩니다. Easy Stocker에서 여는
+파일(예: Excel/CSV, 전자세금계산서나 거래명세서 XML, PTS 파일, PDF)은 기기
+안에서만 처리됩니다.</p>
+
+<p>"실사 파일 암호화" 설정이 켜져 있으면(기본값은 켜짐) 휴대폰 간에 보내는
+실사 파일과 시작 파일은 앱에 표시되는 코드로 암호화됩니다. 코드 없이는
+내용을 읽을 수 없고, 몰래 바꿀 수도 없습니다. 코드는 사용자의 기기에만
+저장되며 어떤 백업에도 포함되지 않습니다. 코드는 사용자가 직접 전달하며,
+파일과 같은 채팅으로 보내지 마세요. 그 밖의 파일(Excel/CSV, PDF, 라벨)과
+백업은 이 설정으로 암호화되지 않습니다.</p>
+
+<h2>인쇄</h2>
+<p>라벨과 문서는 기기의 인쇄 서비스(Android 인쇄 또는 AirPrint)와 사용자가
+고른 프린터를 통해 인쇄됩니다. 문서는 해당 서비스와 프린터가
+처리합니다.</p>
+
+<h2>핸디 터미널과 스캐너</h2>
+<p>연결된 Bluetooth·USB 스캐너나 핸디 터미널 내장 스캐너에서 들어온 코드는
+기기 안에서만 처리됩니다. 일부 터미널에서는 스캔 화면이 열려 있는 동안 앱이
+스캐너 설정을 조정하고, 화면을 닫으면 원래대로 되돌립니다.</p>
+
+<h2>Google ML Kit (Android만 해당)</h2>
+<p>Android 버전은 사진 속 코드를 포함해 바코드와 2D 코드를 읽기 위해 Google
+ML Kit를 사용합니다. 코드 자체는 기기에서 읽힙니다. ML Kit는 다음 진단 및
+사용 정보를 Google에 보냅니다: 기기 정보(제조사, 모델, Android 버전), 앱의
+패키지 이름과 버전, 사람이나 기기를 식별하기 위한 것이 아닌 설치별 식별자,
+성능 지표, 오류 코드, 이미지 형식과 크기 같은 설정. Google은 이 데이터가
+HTTPS로 암호화되어 전송되며 제3자에게 제공되지 않는다고 밝히고 있습니다.
+자세한 내용:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 데이터 공개</a>,
+<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>.</p>
+<p>iOS 버전은 Apple의 Vision 프레임워크와 ZXing으로 기기에서 코드를 읽으며
+어떤 데이터도 보내지 않습니다.</p>
+
+<h2>앱 스토어와 운영체제</h2>
+<p>Google Play, App Store, Android, iOS는 각자의 정책에 따라 기기와 사용에
+관한 정보(예: 다운로드, 비정상 종료 보고서, 기기 데이터)를 수집할 수
+있습니다. 이는 당사가 관여할 수 없습니다. 당사는 스토어 관리 화면에서
+스토어가 제공하는 집계 통계와 비정상 종료 보고서만 볼 수 있으며, 여기에는
+사용자의 실사나 파일이 포함되지 않습니다.</p>
+
+<h2>보안</h2>
+<p>앱은 데이터를 기기에 보관하고 페어링된 휴대폰 사이의 연결을 암호화합니다.
+완전히 안전한 저장·전송 방법은 없습니다. 기기(화면 잠금, 업데이트),
+Wi-Fi 네트워크, 페어링하는 휴대폰, 보관하거나 공유하는 파일과 백업의 보안은
+사용자의 책임입니다.</p>
+
+<h2>사용자의 권리</h2>
+<p>개발자는 사용자의 데이터를 보관하지 않으므로, 사용자는 앱 안에서 또는 앱을
+제거하여 직접 데이터를 열람, 내보내기, 수정, 삭제할 수 있습니다. Google,
+Apple 또는 다른 서비스가 처리하는 데이터는 해당 회사에 문의하세요. 궁금한
+점은 언제든 당사에 문의할 수 있습니다.</p>
+
+<h2>아동</h2>
+<p>앱은 사업장의 재고 실사를 위해 만들어졌으며 아동을 대상으로 하지
+않습니다.</p>
+
+<h2>면책 및 책임의 제한</h2>
+<ul>
+  <li>앱은 "있는 그대로" 및 "제공 가능한 범위에서" 제공되며, 오류가 없거나
+    중단 없이 작동하거나 특정 목적에 적합하다는 점, 또는 앱이 만드는 실사,
+    가격, 보고서, 문서가 정확하다는 점을 포함해 명시적이든 묵시적이든 어떠한
+    보증도 하지 않습니다.</li>
+  <li>실사, 수량, 가격, 라벨, 보고서, 문서를 확인하고, 법률·세무·규제상
+    의무(예: 재고 기록, 가격 표시, 의약품 이력 추적 보고)를 지키며, 직접
+    백업을 만드는 것은 사용자의 책임입니다.</li>
+  <li>관련 법령이 허용하는 최대한의 범위에서, 개발자는 앱의 사용 또는 사용
+    불능, 기기·네트워크·프린터·스캐너·제3자 서비스, 사용자가 공유한 파일,
+    사용자가 페어링한 사람과 휴대폰으로 인해 발생하는 데이터·이익·매출·재고의
+    손실, 재고 차이, 벌금, 영업 중단을 포함한 직접·간접·부수적·특별·결과적
+    손해에 대해 책임을 지지 않습니다.</li>
+  <li>본 방침의 어떤 내용도 관련 법령상 제한할 수 없는 책임을 제한하지
+    않습니다. 이 조항의 일부가 무효로 판단되더라도 나머지는 계속
+    유효합니다.</li>
+</ul>
+
+<h2>변경</h2>
+<p>본 방침이 바뀌면 새 시행일과 함께 이 페이지에 최신 내용을 게시합니다.</p>
+
+<h2>문의</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="zh" lang="zh">
+<h1>Easy Stocker 隐私政策</h1>
+<p class="meta">生效日期：2026年12月8日</p>
+
+<p>本政策说明由 Dimorleskant（以下简称“开发者”或“我们”）开发的 Android 和
+iOS 库存盘点应用 Easy Stocker 如何处理数据。使用本应用即表示您接受本政策。</p>
+
+<h2>概要</h2>
+<ul>
+  <li>应用没有账户、广告、分析工具，也不进行跟踪。</li>
+  <li>开发者不运营任何服务器，也不从应用接收任何数据。您的盘点、商品、照片、设置和备份保存在您的设备和您选择的位置，我们无法查看或访问。</li>
+  <li>网络仅用于在同一 Wi-Fi 或热点下直接连接您自己的手机。该连接经过加密，不经过任何互联网服务器。</li>
+  <li>在 Android 上，用于识别编码的 Google ML Kit 会向 Google 发送诊断和使用数据。Google、Apple、应用商店以及您选择使用的服务可能按照各自的政策处理数据，这不在我们的控制范围内。</li>
+</ul>
+
+<h2>保存在您设备上的数据</h2>
+<p>以下数据只保存在您设备上的应用内：扫描的条码和二维码（QR、
+DataMatrix）、数量、盘点及其记录、区域和货架、盘点人姓名、账面清单、收货和发货记录、从您导入的文件中读取的供应商或客户名称及单据编号、商品、价格、商品照片、设置以及应用创建的备份。在应用内删除或卸载应用后，这些数据即被删除。您已保存或分享到其他位置的副本不会被删除。</p>
+
+<h2>您输入的个人数据</h2>
+<p>应用中可能包含人员姓名（例如盘点人或员工）以及供应商或客户名称。输入什么由您决定。如果您输入他人的数据，您有责任依照适用于您的法律（例如《个人信息保护法》或 GDPR）进行处理，包括告知相关人员。开发者不会收到这些数据，也不会代表您处理这些数据。</p>
+
+<h2>相机、照片和相册</h2>
+<ul>
+  <li>相机用于识别编码、统计照片中的编码以及拍摄商品照片。</li>
+  <li>图像在您的设备上处理。使用“拍照计数”时，应用读取的临时副本在读取后即被删除；您从相册中选择的照片仍保留在相册中。</li>
+  <li>商品照片保存在应用的私有文件夹中，并按下文所述包含在备份中。</li>
+  <li>任何图像都不会发送给我们。</li>
+</ul>
+
+<h2>通过 Wi-Fi 配对手机</h2>
+<ul>
+  <li>多部手机可以一起盘点。主手机会显示一个二维码，其中只包含它的局域网地址和一个短时有效、一次性使用的邀请密钥。</li>
+  <li>手机之间只在局域网（Wi-Fi 或手机热点）内直接连接，不经过互联网或任何服务器，该连接也不用于其他用途。</li>
+  <li>连接采用端到端加密（X25519 密钥交换、ChaCha20-Poly1305）。每部新手机都必须在两个屏幕显示相同的 4 位代码后，在主手机上获得批准。</li>
+  <li>手机之间只传输共同盘点所需的数据，例如扫描结果、盘点人姓名、区域，以及根据您授予的权限传输的商品和价格。移交主手机角色时，包含照片的备份包会通过同一加密连接发送。</li>
+  <li>配对密钥只保存在已配对的手机上，不包含在任何备份和手机间迁移中，并在配对结束时删除。</li>
+  <li>在 iOS 上，应用会为此功能请求本地网络权限。与哪些手机配对由您决定；您批准的任何人都可以看到与其共享的数据。</li>
+</ul>
+
+<h2>备份</h2>
+<ul>
+  <li>应用将备份保存在您设备上的自有存储空间中。</li>
+  <li>如果您选择了备份文件夹（例如 SD 卡、Google 云端硬盘、iCloud Drive
+    或其他服务），备份和商品照片也会复制到那里。该文件夹中的副本受该服务的条款和隐私政策约束。</li>
+  <li>您分享的备份会在文件内包含其照片。</li>
+  <li>备份和导出的文件未加密。请妥善保管，只与您信任的人分享。</li>
+</ul>
+
+<h2>操作系统备份</h2>
+<p>如果您开启了 Android 到 Google 账户的备份，应用数据（盘点、商品、设置）可能会包含在其中。应用自身的备份文件、商品照片和配对密钥不包含在内。手机间迁移会转移除配对密钥以外的所有内容。在 iOS 上，iCloud 或电脑备份可能包含除配对密钥以外的应用数据。这些备份由 Google 或 Apple 按照各自的政策创建和保存。</p>
+
+<h2>您分享或打开的文件</h2>
+<p>盘点文件、团队文件、Excel/CSV 导出、PDF、盘点表、标签和备份只会在您需要时，通过您选择的应用或位置（例如 WhatsApp、电子邮件、Google 云端硬盘、
+iCloud Drive 或 SD 卡）分享。这些文件不会到达我们这里，并受这些应用和服务的条款约束。您在 Easy Stocker 中打开的文件（例如 Excel/CSV、电子发票或发货单
+XML、PTS 文件或 PDF）只在您的设备上处理。</p>
+
+<p>“加密盘点文件”设置开启时（默认开启），手机之间发送的盘点文件和启动文件会用应用中显示的代码加密；没有代码，既无法读取，也无法在不被发现的情况下修改。代码只保存在您的设备上，不会进入任何备份。代码由您自己转告对方；请不要在发送文件的同一聊天中发送代码。其他文件（Excel/CSV、PDF、标签）和备份不受此设置加密。</p>
+
+<h2>打印</h2>
+<p>标签和文档通过设备的打印服务（Android 打印或 AirPrint）以及您选择的打印机打印。文档由该服务和打印机处理。</p>
+
+<h2>手持终端和扫描器</h2>
+<p>来自已连接的蓝牙或 USB 扫描器、或手持终端内置扫描头的编码只在您的设备上处理。在部分终端上，应用会在扫描界面打开期间调整扫描器设置，并在退出后恢复。</p>
+
+<h2>Google ML Kit（仅限 Android）</h2>
+<p>Android 版本使用 Google ML Kit 识别条码和二维码，包括照片中的编码。编码本身在您的设备上识别。ML Kit 会向 Google 发送以下诊断和使用信息：设备信息（制造商、型号、Android 版本）、应用的包名和版本、不用于识别个人或设备的按安装生成的标识符、性能指标、错误代码，以及图像格式和尺寸等设置。Google
+表示，这些数据在传输过程中通过 HTTPS 加密，且不会转让给第三方。详情：
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 数据披露</a>和
+<a href="https://policies.google.com/privacy">Google 隐私权政策</a>。</p>
+<p>iOS 版本在设备上使用 Apple 的 Vision 框架和 ZXing 识别编码，不发送任何数据。</p>
+
+<h2>应用商店和操作系统</h2>
+<p>Google Play、App Store、Android 和 iOS 可能会按照各自的政策收集有关您的设备及其使用情况的信息（例如下载、崩溃报告或设备数据）。这不在我们的控制范围内。我们在应用商店后台只能看到商店提供的汇总统计和崩溃报告，其中不包含您的盘点或文件。</p>
+
+<h2>安全</h2>
+<p>应用将数据保存在您的设备上，并对已配对手机之间的连接进行加密。没有任何存储或传输方式是绝对安全的。您需要对设备（屏幕锁定、系统更新）、Wi-Fi
+网络、您配对的手机以及您保存或分享的文件和备份的安全负责。</p>
+
+<h2>您的权利</h2>
+<p>由于开发者不保存您的数据，您可以在应用内或通过卸载应用，自行查看、导出、更正和删除数据。对于由 Google、Apple 或其他服务处理的数据，请联系相应公司。如有任何问题，也可以联系我们。</p>
+
+<h2>儿童</h2>
+<p>本应用专为企业库存盘点设计，不面向儿童。</p>
+
+<h2>免责声明和责任限制</h2>
+<ul>
+  <li>本应用按“现状”和“现有”基础提供，不作任何明示或默示的保证，包括但不限于无错误、不间断运行、适合特定用途，或其生成的盘点、价格、报告和文档准确无误。</li>
+  <li>您有责任核对盘点、数量、价格、标签、报告和文档，遵守法律、税务和监管要求（例如库存记录、价格标签和药品追溯上报），并自行做好备份。</li>
+  <li>在适用法律允许的最大范围内，对于因使用或无法使用本应用，因设备、网络、打印机、扫描器或第三方服务，因您分享的文件，或因您配对的人员和手机而产生的任何直接、间接、附带、特殊或后果性损失，包括数据、利润、收入或库存损失、库存差异、罚款或业务中断，开发者概不负责。</li>
+  <li>本政策中的任何内容均不限制依适用法律不能限制的责任。如本节任何部分被认定无效，其余部分仍然有效。</li>
+</ul>
+
+<h2>变更</h2>
+<p>如本政策发生变更，更新后的版本将连同新的生效日期发布在本页面。</p>
+
+<h2>联系方式</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<p class="top"><a href="#languages">↑ Languages</a></p>
+
+</body>
+</html>

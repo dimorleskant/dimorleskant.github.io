@@ -45,7 +45,7 @@
 
 <section id="en" lang="en">
 <h1>Easy Stocker Privacy Policy</h1>
-<p class="meta">Effective date: December 8, 2026</p>
+<p class="meta">Effective date: December 23, 2026</p>
 
 <p>This policy explains how Easy Stocker, a stock counting app for Android and
 iOS developed by Dimorleskant ("the developer", "we"), handles data. By using
@@ -60,6 +60,9 @@ the app you accept this policy.</p>
   <li>The network is used only to connect your own phones directly over the
     same Wi-Fi or hotspot. This connection is encrypted and goes through no
     internet server.</li>
+  <li>Pro is bought through the App Store or Google Play. The app only asks
+    the store on your phone whether the purchase is valid; we never see your
+    payment details.</li>
   <li>On Android, Google ML Kit, which reads the codes, sends diagnostics and
     usage metrics to Google. Google, Apple, the app stores and the services
     you choose to use may process data under their own policies; this is
@@ -98,25 +101,30 @@ process it on your behalf.</p>
 <h2>Pairing phones over Wi-Fi</h2>
 <ul>
   <li>Several phones can count together. The main phone shows a QR code that
-    contains only its local network addresses and a short-lived, single-use
-    invitation key.</li>
+    contains only its local network addresses, its public key and a
+    short-lived, single-use invitation key.</li>
   <li>Phones connect to each other directly, only inside the local network
     (Wi-Fi or a phone's hotspot). Nothing goes through the internet or any
     server, and the connection is not used for anything else.</li>
   <li>The connection is end-to-end encrypted (X25519 key exchange,
     ChaCha20-Poly1305). Each new phone must be approved on the main phone
-    after the same 4-digit code is shown on both screens.</li>
-  <li>Only the data needed for the shared count travels between phones: for
-    example scans, counter names, zones, and product cards and prices
-    depending on the permissions you give. When the main phone role is handed
-    over, a backup package with photos is sent over the same encrypted
-    connection.</li>
-  <li>Pairing keys are kept only on the paired phones. They are excluded from
-    all backups and phone-to-phone transfers and are deleted when the pairing
-    ends.</li>
-  <li>On iOS, the app asks for local network permission for this feature.
-    You decide which phones you pair; anyone you approve can see the data
-    shared with them.</li>
+    after the same 6-digit code is shown on both screens.</li>
+  <li>Phones stay paired after a count ends, until you remove a phone or end
+    the pairing. They connect only while the app is open. The app never
+    searches the network on its own; if you tap "Find the main phone", it
+    tries the addresses of the Wi-Fi network you are on once.</li>
+  <li>Only the data needed to work together travels between phones: for
+    example scans, counter names, zones, product cards and prices and, if you
+    use stock tracking, stock quantities and stock entries, depending on the
+    permissions you give. When the main phone role is handed over, a backup
+    package with photos is sent over the same encrypted connection.</li>
+  <li>Pairing keys are kept only on the paired phones, encrypted with the
+    phone's secure key storage (Android Keystore, iOS Keychain). They are
+    excluded from all backups and phone-to-phone transfers and are deleted
+    when the pairing ends.</li>
+  <li>On iOS, the app asks for local network permission for this feature. You
+    decide which phones you pair; anyone you approve can see the data shared
+    with them.</li>
 </ul>
 
 <h2>Backups</h2>
@@ -159,6 +167,13 @@ code on yourself; do not send it in the same chat as the file. Other files
 (Android printing or AirPrint) and the printer you choose. The document is
 handled by that service and printer.</p>
 
+<h2>Reminders</h2>
+<p>The app can remind you of your counts, of products that expire soon and of low
+stock. Reminders stay off until you turn them on; the app then asks for
+permission to show notifications. Your own device sets up and shows them:
+nothing goes through a notification server or to us. The notifications say
+only how many products there are, never their names.</p>
+
 <h2>Handheld terminals and scanners</h2>
 <p>Codes from a connected Bluetooth or USB scanner or a terminal's built-in
 scanner are processed only on your device. On some terminals the app adjusts
@@ -185,6 +200,17 @@ your device and how you use it (for example downloads, crash reports or
 device data) under their own policies. We do not control this. Through the
 store consoles we may see aggregated statistics and the crash reports that
 the store provides, which do not contain your counts or files.</p>
+
+<h2>Pro purchases</h2>
+<p>Easy Stocker Pro and Pro Team are bought, paid for and managed through the App
+Store or Google Play. We never receive your card or payment details.</p>
+<p>To know which features to open, the app asks the store on your phone for the
+valid Pro purchases of the store account. Only the product, the end date and
+the time of the last check are kept on that phone; they are not sent to us, to
+other phones or into the app’s own backups.</p>
+<p>In the store consoles we also see sales records, such as the product, date,
+country, amount and order number. They are kept by the store under its own
+policy and contain nothing from inside the app.</p>
 
 <h2>Security</h2>
 <p>The app keeps data on your device and encrypts the connection between
@@ -238,7 +264,7 @@ with a new effective date.</p>
 
 <section id="tr" lang="tr">
 <h1>Easy Stocker Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 8 Aralık 2026</p>
+<p class="meta">Yürürlük tarihi: 23 Aralık 2026</p>
 
 <p>Bu politika, Dimorleskant ("geliştirici", "biz") tarafından geliştirilen
 Easy Stocker stok sayım uygulamasının (Android ve iOS) verileri nasıl
@@ -255,6 +281,9 @@ olursun.</p>
   <li>Ağ yalnızca kendi telefonlarını aynı Wi-Fi ya da erişim noktası
     üzerinden doğrudan bağlamak için kullanılır. Bu bağlantı şifrelidir ve
     hiçbir internet sunucusundan geçmez.</li>
+  <li>Pro, App Store ya da Google Play üzerinden alınır. Uygulama yalnızca
+    telefonundaki mağazaya satın almanın geçerli olup olmadığını sorar;
+    ödeme bilgilerini hiç görmeyiz.</li>
   <li>Android'de kodları okuyan Google ML Kit, Google'a teşhis ve kullanım
     ölçümleri gönderir. Google, Apple, uygulama mağazaları ve kullanmayı
     seçtiğin hizmetler verileri kendi politikalarına göre işleyebilir; bu
@@ -294,20 +323,28 @@ işlemez.</p>
 <h2>Telefonları Wi-Fi ile eşleme</h2>
 <ul>
   <li>Birden fazla telefon birlikte sayabilir. Ana telefon, yalnızca kendi
-    yerel ağ adreslerini ve kısa süreli, tek kullanımlık bir davet anahtarını
-    taşıyan bir QR kod gösterir.</li>
+    yerel ağ adreslerini, açık anahtarını ve kısa süreli, tek kullanımlık bir
+    davet anahtarını taşıyan bir QR kod gösterir.</li>
   <li>Telefonlar birbirine doğrudan ve yalnızca yerel ağ içinde (Wi-Fi ya da
     telefonun açtığı erişim noktası) bağlanır. Hiçbir şey internetten ya da
     bir sunucudan geçmez; bağlantı başka bir amaçla kullanılmaz.</li>
   <li>Bağlantı uçtan uca şifrelidir (X25519 anahtar değişimi,
-    ChaCha20-Poly1305). Her yeni telefon, iki ekranda aynı 4 haneli kod
+    ChaCha20-Poly1305). Her yeni telefon, iki ekranda aynı 6 haneli kod
     göründükten sonra ana telefonda onaylanmalıdır.</li>
-  <li>Telefonlar arasında yalnızca ortak sayım için gereken veriler gider:
-    örneğin okutmalar, sayan kişi adları, bölgeler ve verdiğin izinlere göre
-    ürün kartları ve fiyatlar. Ana telefon başka telefona devredilirken
-    fotoğraflı bir yedek paketi aynı şifreli bağlantıyla gönderilir.</li>
-  <li>Eşleme anahtarları yalnızca eşleşen telefonlarda durur; hiçbir yedeğe
-    ve telefondan telefona aktarıma girmez, eşleme bitince silinir.</li>
+  <li>Telefonlar sayım bitince de eşli kalır; sen telefonu çıkarınca ya da
+    eşlemeyi bitirince bağ sona erer. Yalnızca uygulama açıkken bağlanırlar.
+    Uygulama ağda kendiliğinden arama yapmaz; "Ana telefonu ara"ya dokunursan
+    bağlı olduğun Wi-Fi ağının adreslerini bir kez dener.</li>
+  <li>Telefonlar arasında yalnızca birlikte çalışmak için gereken veriler
+    gider: örneğin okutmalar, sayan kişi adları, bölgeler, verdiğin izinlere
+    göre ürün kartları ve fiyatlar, stok takibini kullanıyorsan stok
+    miktarları ile stok giriş ve çıkışları. Ana telefon başka telefona
+    devredilirken fotoğraflı bir yedek paketi aynı şifreli bağlantıyla
+    gönderilir.</li>
+  <li>Eşleme anahtarları yalnızca eşleşen telefonlarda, telefonun güvenli
+    anahtar deposuyla (Android Keystore, iOS Keychain) şifrelenmiş olarak
+    durur; hiçbir yedeğe ve telefondan telefona aktarıma girmez, eşleme
+    bitince silinir.</li>
   <li>iOS'ta uygulama bu özellik için yerel ağ izni ister. Hangi telefonları
     eşleyeceğine sen karar verirsin; onayladığın herkes onunla paylaşılan
     verileri görebilir.</li>
@@ -355,6 +392,13 @@ dosyalar (Excel/CSV, PDF, etiketler) ve yedekler bu ayarla şifrelenmez.</p>
 AirPrint) ve senin seçtiğin yazıcı üzerinden basılır. Belgeyi o hizmet ve
 yazıcı işler.</p>
 
+<h2>Hatırlatmalar</h2>
+<p>Uygulama sayımlarını, son kullanma tarihi yaklaşan ürünleri ve azalan stokları
+hatırlatabilir. Hatırlatmalar sen açana kadar kapalıdır; açtığında uygulama
+bildirim gösterme izni ister. Bildirimleri kendi cihazın kurar ve gösterir:
+hiçbir şey bir bildirim sunucusundan geçmez, bize de gelmez. Bildirimde
+yalnızca kaç ürün olduğu yazar, ürün adı yazmaz.</p>
+
 <h2>El terminali ve okuyucular</h2>
 <p>Bağlı Bluetooth ya da USB okuyucudan veya el terminalinin kendi
 tarayıcısından gelen kodlar yalnızca cihazında işlenir. Bazı terminallerde
@@ -380,6 +424,17 @@ bilgi (örneğin indirmeler, çökme raporları, cihaz verileri) kendi
 politikalarına göre toplayabilir. Bu bizim denetimimizde değildir. Mağaza
 panellerinden yalnızca mağazanın sunduğu toplu istatistikleri ve çökme
 raporlarını görebiliriz; bunlar sayımlarını ya da dosyalarını içermez.</p>
+
+<h2>Pro satın almaları</h2>
+<p>Easy Stocker Pro ve Pro Ekip, App Store ya da Google Play üzerinden alınır,
+ödenir ve yönetilir. Kart ve ödeme bilgilerin bize hiç gelmez.</p>
+<p>Uygulama hangi özellikleri açacağını bilmek için telefonundaki mağazaya,
+mağaza hesabının geçerli Pro satın almalarını sorar. O telefonda yalnızca
+ürün, bitiş tarihi ve son denetimin zamanı saklanır; bunlar bize, başka
+telefonlara ya da uygulamanın yedeklerine gitmez.</p>
+<p>Mağazaların yönetim ekranlarında satış kayıtlarını da görürüz: ürün, tarih,
+ülke, tutar ve sipariş numarası gibi. Bunları mağaza kendi politikasına göre
+tutar; uygulamanın içinden hiçbir şey taşımazlar.</p>
 
 <h2>Güvenlik</h2>
 <p>Uygulama verileri cihazında tutar ve eşleşen telefonlar arasındaki
@@ -432,7 +487,7 @@ yayınlanır.</p>
 
 <section id="es" lang="es">
 <h1>Política de privacidad de Easy Stocker</h1>
-<p class="meta">Fecha de entrada en vigor: 8 de diciembre de 2026</p>
+<p class="meta">Fecha de entrada en vigor: 23 de diciembre de 2026</p>
 
 <p>Esta política explica cómo trata los datos Easy Stocker, una app de
 recuento de existencias para Android e iOS desarrollada por Dimorleskant
@@ -449,6 +504,9 @@ recuento de existencias para Android e iOS desarrollada por Dimorleskant
   <li>La red solo se usa para conectar directamente tus propios teléfonos a
     través de la misma red Wi-Fi o punto de acceso. Esta conexión está
     cifrada y no pasa por ningún servidor de internet.</li>
+  <li>Pro se compra en App Store o Google Play. La app solo pregunta a la
+    tienda de tu teléfono si la compra es válida; nunca vemos tus datos de
+    pago.</li>
   <li>En Android, Google ML Kit, que lee los códigos, envía a Google datos de
     diagnóstico y de uso. Google, Apple, las tiendas de aplicaciones y los
     servicios que decidas usar pueden tratar datos según sus propias
@@ -489,23 +547,30 @@ cuenta.</p>
 <h2>Emparejar teléfonos por Wi-Fi</h2>
 <ul>
   <li>Varios teléfonos pueden contar juntos. El teléfono principal muestra un
-    código QR que contiene solo sus direcciones de red local y una clave de
-    invitación de un solo uso y corta duración.</li>
+    código QR que contiene solo sus direcciones de red local, su clave pública
+    y una clave de invitación de un solo uso y corta duración.</li>
   <li>Los teléfonos se conectan entre sí directamente y solo dentro de la red
     local (Wi-Fi o el punto de acceso de un teléfono). Nada pasa por internet
     ni por ningún servidor, y la conexión no se usa para nada más.</li>
   <li>La conexión está cifrada de extremo a extremo (intercambio de claves
     X25519, ChaCha20-Poly1305). Cada teléfono nuevo debe aprobarse en el
-    teléfono principal después de que aparezca el mismo código de 4 dígitos
-    en ambas pantallas.</li>
-  <li>Entre los teléfonos solo viajan los datos necesarios para el recuento
-    compartido: por ejemplo, escaneos, nombres de quienes cuentan, zonas y,
-    según los permisos que des, productos y precios. Al traspasar el papel de
+    teléfono principal después de que aparezca el mismo código de 6 dígitos en
+    ambas pantallas.</li>
+  <li>Los teléfonos siguen emparejados al terminar un recuento, hasta que
+    quites un teléfono o termines el emparejamiento. Solo se conectan con la
+    app abierta. La app nunca busca en la red por su cuenta; si tocas «Buscar
+    el teléfono principal», prueba una vez las direcciones de la red Wi-Fi en
+    la que estás.</li>
+  <li>Entre los teléfonos solo viajan los datos necesarios para trabajar
+    juntos: por ejemplo, escaneos, nombres de quienes cuentan, zonas y, según
+    los permisos que des, productos y precios; si usas el control de stock,
+    también cantidades, entradas y salidas de stock. Al traspasar el papel de
     teléfono principal, se envía un paquete de copia de seguridad con fotos
     por la misma conexión cifrada.</li>
   <li>Las claves de emparejamiento se guardan solo en los teléfonos
-    emparejados. Quedan fuera de todas las copias de seguridad y
-    transferencias entre teléfonos y se borran cuando termina el
+    emparejados, cifradas con el almacén seguro de claves del teléfono
+    (Android Keystore, Llavero de iOS). Quedan fuera de todas las copias de
+    seguridad y transferencias entre teléfonos y se borran cuando termina el
     emparejamiento.</li>
   <li>En iOS, la app pide permiso de red local para esta función. Tú decides
     qué teléfonos emparejas; cualquiera que apruebes puede ver los datos que
@@ -559,6 +624,14 @@ etiquetas) y las copias de seguridad no se cifran con este ajuste.</p>
 de tu dispositivo (impresión de Android o AirPrint) y la impresora que
 elijas. El documento lo gestionan ese servicio y esa impresora.</p>
 
+<h2>Recordatorios</h2>
+<p>La app puede recordarte tus recuentos, los productos próximos a vencer y el
+stock bajo. Los recordatorios están desactivados hasta que los activas;
+entonces la app pide permiso para mostrar notificaciones. Los programa y los
+muestra tu propio dispositivo: nada pasa por un servidor de notificaciones ni
+llega a nosotros. Las notificaciones solo indican cuántos productos hay, nunca
+sus nombres.</p>
+
 <h2>Terminales portátiles y lectores</h2>
 <p>Los códigos de un lector Bluetooth o USB conectado o del lector integrado
 de un terminal se procesan solo en tu dispositivo. En algunos terminales, la
@@ -587,6 +660,18 @@ del dispositivo) según sus propias políticas. No lo controlamos. En las
 consolas de las tiendas solo podemos ver las estadísticas agregadas y los
 informes de fallos que ofrece la tienda, que no contienen tus recuentos ni tus
 archivos.</p>
+
+<h2>Compras de Pro</h2>
+<p>Easy Stocker Pro y Pro Equipo se compran, se pagan y se gestionan en App Store
+o Google Play. Nunca recibimos los datos de tu tarjeta ni de tus pagos.</p>
+<p>Para saber qué funciones abrir, la app pregunta a la tienda de tu teléfono por
+las compras de Pro válidas de la cuenta de la tienda. En ese teléfono solo se
+guardan el producto, la fecha de fin y la hora de la última comprobación; no
+se envían a nosotros, ni a otros teléfonos, ni a las copias de seguridad de la
+app.</p>
+<p>En las consolas de las tiendas también vemos registros de ventas, como el
+producto, la fecha, el país, el importe y el número de pedido. Los guarda la
+tienda según su propia política y no contienen nada del interior de la app.</p>
 
 <h2>Seguridad</h2>
 <p>La app guarda los datos en tu dispositivo y cifra la conexión entre los
@@ -642,7 +727,7 @@ página con una nueva fecha de entrada en vigor.</p>
 
 <section id="pt" lang="pt">
 <h1>Política de Privacidade do Easy Stocker</h1>
-<p class="meta">Data de vigência: 8 de dezembro de 2026</p>
+<p class="meta">Data de vigência: 23 de dezembro de 2026</p>
 
 <p>Esta política explica como o Easy Stocker, um app de contagem de estoque
 para Android e iOS desenvolvido por Dimorleskant ("o desenvolvedor", "nós"),
@@ -659,6 +744,9 @@ trata os dados. Ao usar o app, você aceita esta política.</p>
   <li>A rede é usada só para conectar diretamente os seus próprios celulares
     pela mesma rede Wi-Fi ou ponto de acesso. Essa conexão é criptografada e
     não passa por nenhum servidor na internet.</li>
+  <li>O Pro é comprado pela App Store ou pelo Google Play. O app só pergunta à
+    loja do seu celular se a compra é válida; nunca vemos seus dados de
+    pagamento.</li>
   <li>No Android, o Google ML Kit, que lê os códigos, envia ao Google dados de
     diagnóstico e de uso. Google, Apple, as lojas de apps e os serviços que
     você escolher usar podem tratar dados conforme suas próprias políticas;
@@ -699,23 +787,31 @@ não os trata em seu nome.</p>
 <h2>Parear celulares por Wi-Fi</h2>
 <ul>
   <li>Vários celulares podem contar juntos. O celular principal mostra um QR
-    code que contém apenas seus endereços de rede local e uma chave de
-    convite de uso único e curta duração.</li>
-  <li>Os celulares se conectam diretamente, apenas dentro da rede local
-    (Wi-Fi ou o ponto de acesso de um celular). Nada passa pela internet nem
-    por servidor algum, e a conexão não é usada para mais nada.</li>
+    code que contém apenas seus endereços de rede local, sua chave pública e
+    uma chave de convite de uso único e curta duração.</li>
+  <li>Os celulares se conectam diretamente, apenas dentro da rede local (Wi-Fi
+    ou o ponto de acesso de um celular). Nada passa pela internet nem por
+    servidor algum, e a conexão não é usada para mais nada.</li>
   <li>A conexão tem criptografia de ponta a ponta (troca de chaves X25519,
     ChaCha20-Poly1305). Cada celular novo precisa ser aprovado no celular
-    principal depois que o mesmo código de 4 dígitos aparece nas duas
+    principal depois que o mesmo código de 6 dígitos aparece nas duas
     telas.</li>
-  <li>Entre os celulares trafegam apenas os dados necessários para a contagem
-    compartilhada: por exemplo, leituras, nomes dos responsáveis, zonas e,
-    conforme as permissões que você der, produtos e preços. Ao transferir o
-    papel de celular principal, um pacote de backup com fotos é enviado pela
-    mesma conexão criptografada.</li>
-  <li>As chaves de pareamento ficam apenas nos celulares pareados. Elas ficam
-    fora de todos os backups e transferências entre celulares e são apagadas
-    quando o pareamento termina.</li>
+  <li>Os celulares continuam pareados depois que a contagem termina, até você
+    remover um celular ou encerrar o pareamento. Eles só se conectam com o app
+    aberto. O app nunca procura na rede por conta própria; se você tocar em
+    “Procurar o celular principal”, ele tenta uma vez os endereços da rede
+    Wi-Fi em que você está.</li>
+  <li>Entre os celulares trafegam apenas os dados necessários para trabalhar
+    em conjunto: por exemplo, leituras, nomes dos responsáveis, zonas e,
+    conforme as permissões que você der, produtos e preços; se você usa o
+    controle de estoque, também quantidades, entradas e saídas de estoque. Ao
+    transferir o papel de celular principal, um pacote de backup com fotos é
+    enviado pela mesma conexão criptografada.</li>
+  <li>As chaves de pareamento ficam apenas nos celulares pareados,
+    criptografadas com o armazenamento seguro de chaves do celular (Android
+    Keystore, Keychain do iOS). Elas ficam fora de todos os backups e
+    transferências entre celulares e são apagadas quando o pareamento
+    termina.</li>
   <li>No iOS, o app pede permissão de rede local para este recurso. Você
     decide quais celulares parear; qualquer pessoa que você aprovar pode ver
     os dados compartilhados com ela.</li>
@@ -764,6 +860,13 @@ etiquetas) e os backups não são criptografados por esta opção.</p>
 (impressão do Android ou AirPrint) e pela impressora que você escolher. O
 documento é tratado por esse serviço e por essa impressora.</p>
 
+<h2>Lembretes</h2>
+<p>O app pode lembrar você das contagens, dos produtos que vencem em breve e do
+estoque baixo. Os lembretes ficam desativados até você ativá-los; o app então
+pede permissão para mostrar notificações. O seu próprio dispositivo os
+programa e mostra: nada passa por um servidor de notificações nem chega até
+nós. As notificações dizem apenas quantos produtos há, nunca os nomes.</p>
+
 <h2>Coletores de dados e leitores</h2>
 <p>Os códigos de um leitor Bluetooth ou USB conectado ou do leitor integrado
 de um coletor de dados são processados apenas no seu aparelho. Em alguns
@@ -792,6 +895,18 @@ dados do aparelho) conforme suas próprias políticas. Não controlamos isso.
 Nos painéis das lojas, só podemos ver as estatísticas agregadas e os
 relatórios de falhas fornecidos pela loja, que não contêm suas contagens nem
 seus arquivos.</p>
+
+<h2>Compras do Pro</h2>
+<p>O Easy Stocker Pro e o Pro Equipe são comprados, pagos e gerenciados pela App
+Store ou pelo Google Play. Nunca recebemos os dados do seu cartão nem do
+pagamento.</p>
+<p>Para saber quais recursos abrir, o app pergunta à loja do seu celular quais
+compras do Pro da conta da loja são válidas. Nesse celular ficam guardados
+apenas o produto, a data de término e a hora da última verificação; nada disso
+é enviado a nós, a outros celulares nem aos backups do app.</p>
+<p>Nos consoles das lojas também vemos registros de vendas, como produto, data,
+país, valor e número do pedido. Eles são mantidos pela loja segundo a política
+dela e não contêm nada de dentro do app.</p>
 
 <h2>Segurança</h2>
 <p>O app guarda os dados no seu aparelho e criptografa a conexão entre os
@@ -846,7 +961,7 @@ com uma nova data de vigência.</p>
 
 <section id="de" lang="de">
 <h1>Datenschutzerklärung für Easy Stocker</h1>
-<p class="meta">Gültig ab: 8. Dezember 2026</p>
+<p class="meta">Gültig ab: 23. Dezember 2026</p>
 
 <p>Diese Erklärung beschreibt, wie Easy Stocker, eine von Dimorleskant („der
 Entwickler“, „wir“) entwickelte App zur Bestandszählung für Android und iOS,
@@ -864,6 +979,9 @@ Erklärung.</p>
   <li>Das Netzwerk wird nur verwendet, um Ihre eigenen Telefone direkt über
     dasselbe WLAN oder denselben Hotspot zu verbinden. Diese Verbindung ist
     verschlüsselt und läuft über keinen Internetserver.</li>
+  <li>Pro wird über den App Store oder Google Play gekauft. Die App fragt nur
+    den Store auf Ihrem Telefon, ob der Kauf gültig ist; Ihre Zahlungsdaten
+    sehen wir nie.</li>
   <li>Unter Android sendet Google ML Kit, das die Codes liest, Diagnose- und
     Nutzungsdaten an Google. Google, Apple, die App-Stores und die Dienste,
     die Sie nutzen, können Daten nach ihren eigenen Richtlinien verarbeiten;
@@ -905,24 +1023,33 @@ Auftrag.</p>
 <h2>Telefone per WLAN koppeln</h2>
 <ul>
   <li>Mehrere Telefone können gemeinsam zählen. Das Haupttelefon zeigt einen
-    QR-Code, der nur seine lokalen Netzwerkadressen und einen kurzlebigen,
-    einmal nutzbaren Einladungsschlüssel enthält.</li>
+    QR-Code, der nur seine lokalen Netzwerkadressen, seinen öffentlichen
+    Schlüssel und einen kurzlebigen, einmal nutzbaren Einladungsschlüssel
+    enthält.</li>
   <li>Die Telefone verbinden sich direkt miteinander und nur innerhalb des
     lokalen Netzwerks (WLAN oder Hotspot eines Telefons). Nichts läuft über
     das Internet oder einen Server, und die Verbindung wird für nichts anderes
     genutzt.</li>
   <li>Die Verbindung ist Ende-zu-Ende-verschlüsselt (X25519-Schlüsseltausch,
-    ChaCha20-Poly1305). Jedes neue Telefon muss auf dem Haupttelefon
-    bestätigt werden, nachdem auf beiden Bildschirmen derselbe 4-stellige
-    Code angezeigt wurde.</li>
-  <li>Zwischen den Telefonen werden nur die für die gemeinsame Zählung
-    nötigen Daten übertragen: zum Beispiel Scans, Namen von Zählpersonen,
-    Bereiche sowie je nach erteilten Berechtigungen Artikel und Preise. Wird
-    die Rolle des Haupttelefons übergeben, wird ein Sicherungspaket mit Fotos
-    über dieselbe verschlüsselte Verbindung gesendet.</li>
-  <li>Kopplungsschlüssel liegen nur auf den gekoppelten Telefonen. Sie sind
-    von allen Sicherungen und Übertragungen zwischen Telefonen
-    ausgeschlossen und werden gelöscht, wenn die Kopplung endet.</li>
+    ChaCha20-Poly1305). Jedes neue Telefon muss auf dem Haupttelefon bestätigt
+    werden, nachdem auf beiden Bildschirmen derselbe 6-stellige Code angezeigt
+    wurde.</li>
+  <li>Die Telefone bleiben nach einer Zählung gekoppelt, bis Sie ein Telefon
+    entfernen oder die Kopplung beenden. Sie verbinden sich nur bei geöffneter
+    App. Die App durchsucht das Netzwerk nie von selbst; wenn Sie auf
+    „Haupttelefon suchen“ tippen, probiert sie einmal die Adressen des WLANs,
+    in dem Sie sich befinden.</li>
+  <li>Zwischen den Telefonen werden nur die für die Zusammenarbeit nötigen
+    Daten übertragen: zum Beispiel Scans, Namen von Zählpersonen, Bereiche
+    sowie je nach erteilten Berechtigungen Artikel und Preise und, wenn Sie
+    die Bestandsführung nutzen, Bestände, Zugänge und Abgänge. Wird die Rolle
+    des Haupttelefons übergeben, wird ein Sicherungspaket mit Fotos über
+    dieselbe verschlüsselte Verbindung gesendet.</li>
+  <li>Kopplungsschlüssel liegen nur auf den gekoppelten Telefonen,
+    verschlüsselt mit dem sicheren Schlüsselspeicher des Telefons (Android
+    Keystore, iOS-Schlüsselbund). Sie sind von allen Sicherungen und
+    Übertragungen zwischen Telefonen ausgeschlossen und werden gelöscht, wenn
+    die Kopplung endet.</li>
   <li>Unter iOS fragt die App für diese Funktion nach der Berechtigung für das
     lokale Netzwerk. Sie entscheiden, welche Telefone Sie koppeln; jede von
     Ihnen bestätigte Person kann die mit ihr geteilten Daten sehen.</li>
@@ -975,6 +1102,14 @@ Einstellung nicht verschlüsselt.</p>
 (Android-Druck oder AirPrint) und den von Ihnen gewählten Drucker gedruckt.
 Das Dokument wird von diesem Dienst und Drucker verarbeitet.</p>
 
+<h2>Erinnerungen</h2>
+<p>Die App kann Sie an Zählungen, an bald ablaufende Artikel und an knappen
+Bestand erinnern. Erinnerungen sind aus, bis Sie sie einschalten; dann bittet
+die App um die Erlaubnis, Mitteilungen anzuzeigen. Ihr eigenes Gerät stellt
+sie und zeigt sie an: Nichts läuft über einen Mitteilungsserver und nichts
+gelangt zu uns. In den Mitteilungen steht nur die Zahl der Artikel, nie ihr
+Name.</p>
+
 <h2>Handterminals und Scanner</h2>
 <p>Codes von einem verbundenen Bluetooth- oder USB-Scanner oder dem
 eingebauten Scanner eines Terminals werden nur auf Ihrem Gerät verarbeitet.
@@ -1002,6 +1137,19 @@ Gerätedaten) nach ihren eigenen Richtlinien erheben. Darauf haben wir keinen
 Einfluss. In den Store-Konsolen sehen wir nur die vom Store bereitgestellten
 zusammengefassten Statistiken und Absturzberichte; sie enthalten weder Ihre
 Zählungen noch Ihre Dateien.</p>
+
+<h2>Pro-Käufe</h2>
+<p>Easy Stocker Pro und Pro Team werden über den App Store oder Google Play
+gekauft, bezahlt und verwaltet. Ihre Karten- und Zahlungsdaten erhalten wir
+nie.</p>
+<p>Um zu wissen, welche Funktionen geöffnet werden, fragt die App den Store auf
+Ihrem Telefon nach den gültigen Pro-Käufen des Store-Kontos. Auf diesem
+Telefon werden nur das Produkt, das Enddatum und der Zeitpunkt der letzten
+Prüfung gespeichert; sie gehen weder an uns noch an andere Telefone noch in
+die Sicherungen der App.</p>
+<p>In den Konsolen der Stores sehen wir außerdem Verkaufsdaten wie Produkt,
+Datum, Land, Betrag und Bestellnummer. Der Store speichert sie nach seiner
+eigenen Richtlinie; sie enthalten nichts aus dem Inneren der App.</p>
 
 <h2>Sicherheit</h2>
 <p>Die App speichert Daten auf Ihrem Gerät und verschlüsselt die Verbindung
@@ -1058,7 +1206,7 @@ Gültigkeitsdatum auf dieser Seite veröffentlicht.</p>
 
 <section id="fr" lang="fr">
 <h1>Politique de confidentialité d’Easy Stocker</h1>
-<p class="meta">Date d’entrée en vigueur&#8239;: 8&nbsp;décembre 2026</p>
+<p class="meta">Date d’entrée en vigueur&#8239;: 23&nbsp;décembre 2026</p>
 
 <p>Cette politique explique comment Easy Stocker, une application de comptage
 de stock pour Android et iOS développée par Dimorleskant («&#8239;le
@@ -1076,6 +1224,9 @@ l’application, vous acceptez cette politique.</p>
   <li>Le réseau sert uniquement à relier directement vos propres téléphones
     sur le même Wi-Fi ou point d’accès. Cette connexion est chiffrée et ne
     passe par aucun serveur internet.</li>
+  <li>Pro s’achète via l’App Store ou Google Play. L’application demande
+    seulement à la boutique de votre téléphone si l’achat est valide&#8239;; nous
+    ne voyons jamais vos données de paiement.</li>
   <li>Sur Android, Google ML Kit, qui lit les codes, envoie à Google des
     données de diagnostic et d’utilisation. Google, Apple, les boutiques
     d’applications et les services que vous choisissez d’utiliser peuvent
@@ -1121,26 +1272,37 @@ votre compte.</p>
 <ul>
   <li>Plusieurs téléphones peuvent compter ensemble. Le téléphone principal
     affiche un code QR qui contient uniquement ses adresses sur le réseau
-    local et une clé d’invitation à usage unique et de courte durée.</li>
+    local, sa clé publique et une clé d’invitation à usage unique et de courte
+    durée.</li>
   <li>Les téléphones se connectent directement entre eux, uniquement sur le
     réseau local (Wi-Fi ou point d’accès d’un téléphone). Rien ne passe par
     internet ni par un serveur, et la connexion ne sert à rien d’autre.</li>
   <li>La connexion est chiffrée de bout en bout (échange de clés X25519,
     ChaCha20-Poly1305). Chaque nouveau téléphone doit être approuvé sur le
-    téléphone principal après l’affichage du même code à 4&nbsp;chiffres sur
+    téléphone principal après l’affichage du même code à 6&nbsp;chiffres sur
     les deux écrans.</li>
-  <li>Seules les données nécessaires au comptage partagé circulent entre les
+  <li>Les téléphones restent associés après la fin d’un comptage, jusqu’à ce
+    que vous retiriez un téléphone ou mettiez fin à l’association. Ils ne se
+    connectent que lorsque l’application est ouverte. L’application ne cherche
+    jamais d’elle-même sur le réseau&#8239;; si vous touchez «&nbsp;Rechercher
+    le téléphone principal&nbsp;», elle essaie une fois les adresses du réseau
+    Wi-Fi sur lequel vous êtes.</li>
+  <li>Seules les données nécessaires au travail commun circulent entre les
     téléphones&#8239;: par exemple les scans, les noms des compteurs, les
     zones et, selon les autorisations que vous accordez, les articles et les
-    prix. Lors de la passation du rôle de téléphone principal, un paquet de
-    sauvegarde avec photos est envoyé par la même connexion chiffrée.</li>
-  <li>Les clés d’association restent uniquement sur les téléphones associés.
-    Elles sont exclues de toutes les sauvegardes et de tous les transferts
-    entre téléphones et sont supprimées à la fin de l’association.</li>
+    prix&#8239;; si vous utilisez le suivi du stock, aussi les quantités,
+    entrées et sorties de stock. Lors de la passation du rôle de téléphone
+    principal, un paquet de sauvegarde avec photos est envoyé par la même
+    connexion chiffrée.</li>
+  <li>Les clés d’association restent uniquement sur les téléphones associés,
+    chiffrées avec le stockage sécurisé des clés du téléphone (Android
+    Keystore, trousseau iOS). Elles sont exclues de toutes les sauvegardes et
+    de tous les transferts entre téléphones et sont supprimées à la fin de
+    l’association.</li>
   <li>Sur iOS, l’application demande l’autorisation d’accès au réseau local
-    pour cette fonction. Vous choisissez les téléphones que vous associez&#8239;;
-    toute personne que vous approuvez peut voir les données partagées avec
-    elle.</li>
+    pour cette fonction. Vous choisissez les téléphones que vous
+    associez&#8239;; toute personne que vous approuvez peut voir les données
+    partagées avec elle.</li>
 </ul>
 
 <h2>Sauvegardes</h2>
@@ -1194,6 +1356,14 @@ réglage.</p>
 votre appareil (impression Android ou AirPrint) et l’imprimante que vous
 choisissez. Le document est traité par ce service et cette imprimante.</p>
 
+<h2>Rappels</h2>
+<p>L’application peut vous rappeler vos comptages, les articles bientôt périmés
+et les stocks bas. Les rappels restent désactivés tant que vous ne les activez
+pas&#8239;; l’application demande alors l’autorisation d’afficher des
+notifications. Votre propre appareil les programme et les affiche&#8239;: rien
+ne passe par un serveur de notifications ni ne nous parvient. Les
+notifications indiquent seulement le nombre d’articles, jamais leur nom.</p>
+
 <h2>Terminaux portables et lecteurs</h2>
 <p>Les codes provenant d’un lecteur Bluetooth ou USB connecté ou du lecteur
 intégré d’un terminal sont traités uniquement sur votre appareil. Sur
@@ -1223,6 +1393,20 @@ propres politiques. Nous ne le contrôlons pas. Dans les consoles des
 boutiques, nous ne voyons que les statistiques agrégées et les rapports de
 plantage fournis par la boutique&#8239;; ils ne contiennent ni vos comptages
 ni vos fichiers.</p>
+
+<h2>Achats Pro</h2>
+<p>Easy Stocker Pro et Pro Équipe s’achètent, se paient et se gèrent via l’App
+Store ou Google Play. Nous ne recevons jamais vos données de carte ou de
+paiement.</p>
+<p>Pour savoir quelles fonctions ouvrir, l’application demande à la boutique de
+votre téléphone les achats Pro valides du compte de la boutique. Seuls le
+produit, la date de fin et l’heure de la dernière vérification sont conservés
+sur ce téléphone&#8239;; ils ne sont envoyés ni à nous, ni à d’autres téléphones, ni
+dans les sauvegardes de l’application.</p>
+<p>Dans les consoles des boutiques, nous voyons aussi des données de vente comme
+le produit, la date, le pays, le montant et le numéro de commande. La boutique
+les conserve selon sa propre politique&#8239;; elles ne contiennent rien de
+l’intérieur de l’application.</p>
 
 <h2>Sécurité</h2>
 <p>L’application conserve les données sur votre appareil et chiffre la
@@ -1280,7 +1464,7 @@ page avec une nouvelle date d’entrée en vigueur.</p>
 
 <section id="it" lang="it">
 <h1>Informativa sulla privacy di Easy Stocker</h1>
-<p class="meta">Data di entrata in vigore: 8 dicembre 2026</p>
+<p class="meta">Data di entrata in vigore: 23 dicembre 2026</p>
 
 <p>Questa informativa spiega come Easy Stocker, un’app per il conteggio del
 magazzino per Android e iOS sviluppata da Dimorleskant ("lo sviluppatore",
@@ -1297,6 +1481,9 @@ magazzino per Android e iOS sviluppata da Dimorleskant ("lo sviluppatore",
   <li>La rete serve solo a collegare direttamente i tuoi telefoni sulla stessa
     rete Wi-Fi o hotspot. Questa connessione è cifrata e non passa da alcun
     server internet.</li>
+  <li>Pro si acquista tramite App Store o Google Play. L’app chiede solo allo
+    store del telefono se l’acquisto è valido; non vediamo mai i tuoi dati
+    di pagamento.</li>
   <li>Su Android, Google ML Kit, che legge i codici, invia a Google dati
     diagnostici e di utilizzo. Google, Apple, gli store di app e i servizi che
     scegli di usare possono trattare dati secondo le proprie informative;
@@ -1335,23 +1522,30 @@ sviluppatore non riceve questi dati e non li tratta per tuo conto.</p>
 <h2>Associare telefoni via Wi-Fi</h2>
 <ul>
   <li>Più telefoni possono contare insieme. Il telefono principale mostra un
-    codice QR che contiene solo i suoi indirizzi di rete locale e una chiave
-    d’invito monouso e di breve durata.</li>
+    codice QR che contiene solo i suoi indirizzi di rete locale, la sua chiave
+    pubblica e una chiave d’invito monouso e di breve durata.</li>
   <li>I telefoni si collegano direttamente tra loro, solo nella rete locale
     (Wi-Fi o hotspot di un telefono). Nulla passa da internet o da un server e
     la connessione non è usata per altro.</li>
   <li>La connessione è cifrata end-to-end (scambio di chiavi X25519,
     ChaCha20-Poly1305). Ogni nuovo telefono va approvato sul telefono
-    principale dopo che lo stesso codice di 4 cifre appare su entrambi gli
+    principale dopo che lo stesso codice di 6 cifre appare su entrambi gli
     schermi.</li>
-  <li>Tra i telefoni viaggiano solo i dati necessari al conteggio condiviso:
-    ad esempio letture, nomi degli operatori, zone e, secondo i permessi che
-    concedi, prodotti e prezzi. Quando il ruolo di telefono principale viene
-    ceduto, un pacchetto di backup con foto è inviato sulla stessa connessione
+  <li>I telefoni restano associati anche a fine conteggio, finché non rimuovi
+    un telefono o termini l’associazione. Si connettono solo con l’app aperta.
+    L’app non cerca mai da sola nella rete; se tocchi «Cerca il telefono
+    principale», prova una volta gli indirizzi della rete Wi-Fi in cui ti
+    trovi.</li>
+  <li>Tra i telefoni viaggiano solo i dati necessari per lavorare insieme: ad
+    esempio letture, nomi degli operatori, zone e, secondo i permessi che
+    concedi, prodotti e prezzi; se usi la gestione giacenze, anche giacenze,
+    carichi e scarichi. Quando il ruolo di telefono principale viene ceduto,
+    un pacchetto di backup con foto è inviato sulla stessa connessione
     cifrata.</li>
-  <li>Le chiavi di associazione restano solo sui telefoni associati. Sono
-    escluse da tutti i backup e trasferimenti tra telefoni e vengono
-    eliminate quando l’associazione termina.</li>
+  <li>Le chiavi di associazione restano solo sui telefoni associati, cifrate
+    con l’archivio sicuro delle chiavi del telefono (Android Keystore,
+    Portachiavi iOS). Sono escluse da tutti i backup e trasferimenti tra
+    telefoni e vengono eliminate quando l’associazione termina.</li>
   <li>Su iOS, l’app chiede il permesso di rete locale per questa funzione.
     Decidi tu quali telefoni associare; chiunque approvi può vedere i dati
     condivisi con lui.</li>
@@ -1400,6 +1594,13 @@ etichette) e i backup non sono cifrati da questa impostazione.</p>
 dispositivo (stampa Android o AirPrint) e la stampante che scegli. Il
 documento è gestito da quel servizio e da quella stampante.</p>
 
+<h2>Promemoria</h2>
+<p>L’app può ricordarti i conteggi, i prodotti in scadenza e le scorte in
+esaurimento. I promemoria restano disattivati finché non li attivi; a quel
+punto l’app chiede il permesso di mostrare notifiche. Li imposta e li mostra
+il tuo dispositivo: nulla passa da un server di notifiche né arriva a noi. Le
+notifiche indicano solo quanti prodotti ci sono, mai i loro nomi.</p>
+
 <h2>Terminali portatili e lettori</h2>
 <p>I codici di un lettore Bluetooth o USB collegato o del lettore integrato di
 un terminale sono elaborati solo sul tuo dispositivo. Su alcuni terminali
@@ -1428,6 +1629,18 @@ arresti anomali o dati del dispositivo) secondo le proprie informative. Non
 lo controlliamo. Nelle console degli store vediamo solo le statistiche
 aggregate e i rapporti sugli arresti anomali forniti dallo store, che non
 contengono i tuoi conteggi né i tuoi file.</p>
+
+<h2>Acquisti Pro</h2>
+<p>Easy Stocker Pro e Pro Team si acquistano, si pagano e si gestiscono tramite
+App Store o Google Play. Non riceviamo mai i dati della tua carta o del
+pagamento.</p>
+<p>Per sapere quali funzioni aprire, l’app chiede allo store del telefono gli
+acquisti Pro validi dell’account dello store. Su quel telefono restano solo il
+prodotto, la data di fine e l’ora dell’ultimo controllo; non vengono inviati a
+noi, ad altri telefoni o nei backup dell’app.</p>
+<p>Nelle console degli store vediamo anche i dati di vendita, come prodotto,
+data, paese, importo e numero d’ordine. Lo store li conserva secondo la
+propria politica e non contengono nulla dell’interno dell’app.</p>
 
 <h2>Sicurezza</h2>
 <p>L’app conserva i dati sul tuo dispositivo e cifra la connessione tra i
@@ -1480,7 +1693,7 @@ questa pagina con una nuova data di entrata in vigore.</p>
 
 <section id="ru" lang="ru">
 <h1>Политика конфиденциальности Easy Stocker</h1>
-<p class="meta">Дата вступления в силу: 8 декабря 2026 г.</p>
+<p class="meta">Дата вступления в силу: 23 декабря 2026 г.</p>
 
 <p>Эта политика объясняет, как Easy Stocker — приложение для инвентаризации
 на Android и iOS, разработанное Dimorleskant («разработчик», «мы»), —
@@ -1497,6 +1710,9 @@ questa pagina con una nuova data di entrata in vigore.</p>
   <li>Сеть используется только для прямого соединения ваших собственных
     телефонов в одной сети Wi-Fi или через точку доступа. Это соединение
     зашифровано и не проходит через интернет-серверы.</li>
+  <li>Pro покупается через App Store или Google Play. Приложение только
+    спрашивает у магазина на вашем телефоне, действительна ли покупка; ваши
+    платёжные данные мы никогда не видим.</li>
   <li>На Android Google ML Kit, который считывает коды, отправляет Google
     диагностические данные и сведения об использовании. Google, Apple,
     магазины приложений и сервисы, которыми вы решите пользоваться, могут
@@ -1536,27 +1752,32 @@ questa pagina con una nuova data di entrata in vigore.</p>
 <h2>Сопряжение телефонов по Wi-Fi</h2>
 <ul>
   <li>Несколько телефонов могут считать вместе. Главный телефон показывает
-    QR-код, который содержит только его адреса в локальной сети и
-    одноразовый ключ приглашения с коротким сроком действия.</li>
+    QR-код, который содержит только его адреса в локальной сети, его открытый
+    ключ и одноразовый ключ приглашения с коротким сроком действия.</li>
   <li>Телефоны соединяются друг с другом напрямую и только внутри локальной
-    сети (Wi-Fi или точка доступа телефона). Ничего не проходит через
-    интернет или серверы, и соединение не используется ни для чего
-    другого.</li>
+    сети (Wi-Fi или точка доступа телефона). Ничего не проходит через интернет
+    или серверы, и соединение не используется ни для чего другого.</li>
   <li>Соединение защищено сквозным шифрованием (обмен ключами X25519,
     ChaCha20-Poly1305). Каждый новый телефон нужно подтвердить на главном
-    телефоне после того, как на обоих экранах появится одинаковый
-    4-значный код.</li>
-  <li>Между телефонами передаются только данные, нужные для общего подсчёта:
-    например, сканы, имена сотрудников, зоны и, в зависимости от выданных
-    вами прав, карточки товаров и цены. При передаче роли главного телефона
-    по тому же зашифрованному соединению отправляется пакет резервной копии
-    с фото.</li>
-  <li>Ключи сопряжения хранятся только на сопряжённых телефонах. Они
-    исключены из всех резервных копий и переносов между телефонами и
-    удаляются, когда сопряжение завершается.</li>
-  <li>На iOS приложение запрашивает доступ к локальной сети для этой
-    функции. Вы сами решаете, какие телефоны сопрягать; любой, кого вы
-    подтвердите, может видеть переданные ему данные.</li>
+    телефоне после того, как на обоих экранах появится одинаковый 6-значный
+    код.</li>
+  <li>Телефоны остаются сопряжёнными и после завершения подсчёта, пока вы не
+    уберёте телефон или не завершите сопряжение. Они соединяются, только пока
+    приложение открыто. Приложение никогда не ищет в сети само; если нажать
+    «Найти главный телефон», оно один раз проверит адреса сети Wi-Fi, в
+    которой вы находитесь.</li>
+  <li>Между телефонами передаются только данные, нужные для совместной работы:
+    например, сканы, имена сотрудников, зоны и, в зависимости от выданных вами
+    прав, карточки товаров и цены, а при включённом учёте остатков — остатки,
+    приход и расход. При передаче роли главного телефона по тому же
+    зашифрованному соединению отправляется пакет резервной копии с фото.</li>
+  <li>Ключи сопряжения хранятся только на сопряжённых телефонах и зашифрованы
+    с помощью защищённого хранилища ключей телефона (Android Keystore, связка
+    ключей iOS). Они исключены из всех резервных копий и переносов между
+    телефонами и удаляются, когда сопряжение завершается.</li>
+  <li>На iOS приложение запрашивает доступ к локальной сети для этой функции.
+    Вы сами решаете, какие телефоны сопрягать; любой, кого вы подтвердите,
+    может видеть переданные ему данные.</li>
 </ul>
 
 <h2>Резервные копии</h2>
@@ -1604,6 +1825,14 @@ Google Диск, iCloud Drive или SD-карту). Эти файлы не по
 Android или AirPrint) и выбранный вами принтер. Документ обрабатывают эта
 служба и принтер.</p>
 
+<h2>Напоминания</h2>
+<p>Приложение может напоминать о подсчётах, о товарах с истекающим сроком
+годности и о товарах на исходе. Напоминания выключены, пока вы их не включите;
+тогда приложение попросит разрешение показывать уведомления. Их создаёт и
+показывает само ваше устройство: ничего не проходит через сервер уведомлений и
+не попадает к нам. В уведомлении указано только количество товаров, но не их
+названия.</p>
+
 <h2>ТСД и сканеры</h2>
 <p>Коды с подключённого Bluetooth- или USB-сканера или встроенного сканера
 ТСД обрабатываются только на вашем устройстве. На некоторых ТСД приложение
@@ -1631,6 +1860,17 @@ Apple и ZXing и не отправляет никаких данных.</p>
 данные устройства) по своим правилам. Мы это не контролируем. В консолях
 магазинов мы видим только сводную статистику и отчёты о сбоях,
 предоставляемые магазином; в них нет ваших подсчётов и файлов.</p>
+
+<h2>Покупки Pro</h2>
+<p>Easy Stocker Pro и Pro Команда покупаются, оплачиваются и управляются через
+App Store или Google Play. Данные вашей карты и платежа к нам не поступают.</p>
+<p>Чтобы знать, какие функции открыть, приложение запрашивает у магазина на вашем
+телефоне действующие покупки Pro этой учётной записи магазина. На телефоне
+хранятся только продукт, дата окончания и время последней проверки; они не
+передаются нам, на другие телефоны и в резервные копии приложения.</p>
+<p>В консолях магазинов мы также видим записи о продажах: продукт, дату, страну,
+сумму и номер заказа. Магазин хранит их по своим правилам; в них нет ничего из
+самого приложения.</p>
 
 <h2>Безопасность</h2>
 <p>Приложение хранит данные на вашем устройстве и шифрует соединение между
@@ -1686,7 +1926,7 @@ Apple и ZXing и не отправляет никаких данных.</p>
 
 <section id="id" lang="id">
 <h1>Kebijakan Privasi Easy Stocker</h1>
-<p class="meta">Tanggal berlaku: 8 Desember 2026</p>
+<p class="meta">Tanggal berlaku: 23 Desember 2026</p>
 
 <p>Kebijakan ini menjelaskan cara Easy Stocker, aplikasi stok opname untuk
 Android dan iOS yang dikembangkan oleh Dimorleskant ("pengembang", "kami"),
@@ -1704,6 +1944,9 @@ ini.</p>
   <li>Jaringan hanya digunakan untuk menghubungkan ponsel-ponsel Anda sendiri
     secara langsung melalui Wi-Fi atau hotspot yang sama. Koneksi ini
     terenkripsi dan tidak melewati server internet mana pun.</li>
+  <li>Pro dibeli melalui App Store atau Google Play. Aplikasi hanya menanyakan
+    kepada toko di ponsel Anda apakah pembelian itu berlaku; kami tidak
+    pernah melihat data pembayaran Anda.</li>
   <li>Di Android, Google ML Kit yang membaca kode mengirim data diagnostik
     dan penggunaan ke Google. Google, Apple, toko aplikasi, dan layanan yang
     Anda pilih dapat memproses data sesuai kebijakan mereka sendiri; hal ini
@@ -1743,21 +1986,29 @@ tidak memprosesnya atas nama Anda.</p>
 <h2>Memasangkan ponsel lewat Wi-Fi</h2>
 <ul>
   <li>Beberapa ponsel dapat menghitung bersama. Ponsel utama menampilkan kode
-    QR yang hanya berisi alamat jaringan lokalnya dan kunci undangan sekali
-    pakai yang berlaku singkat.</li>
+    QR yang hanya berisi alamat jaringan lokalnya, kunci publiknya, dan kunci
+    undangan sekali pakai yang berlaku singkat.</li>
   <li>Ponsel terhubung satu sama lain secara langsung dan hanya di dalam
     jaringan lokal (Wi-Fi atau hotspot ponsel). Tidak ada yang melewati
     internet atau server, dan koneksi tidak dipakai untuk hal lain.</li>
   <li>Koneksi terenkripsi end-to-end (pertukaran kunci X25519,
     ChaCha20-Poly1305). Setiap ponsel baru harus disetujui di ponsel utama
-    setelah kode 4 digit yang sama tampil di kedua layar.</li>
-  <li>Hanya data yang dibutuhkan untuk opname bersama yang dikirim antarponsel:
-    misalnya hasil pindai, nama petugas, area, serta produk dan harga sesuai
-    izin yang Anda berikan. Saat peran ponsel utama dialihkan, paket cadangan
-    beserta foto dikirim melalui koneksi terenkripsi yang sama.</li>
-  <li>Kunci pemasangan hanya disimpan di ponsel yang dipasangkan. Kunci ini
-    dikecualikan dari semua cadangan dan pemindahan antarponsel, dan dihapus
-    saat pemasangan berakhir.</li>
+    setelah kode 6 digit yang sama tampil di kedua layar.</li>
+  <li>Ponsel tetap terpasang setelah opname selesai, sampai Anda mengeluarkan
+    ponsel atau mengakhiri pemasangan. Ponsel hanya terhubung saat aplikasi
+    terbuka. Aplikasi tidak pernah mencari di jaringan dengan sendirinya; jika
+    Anda mengetuk "Cari ponsel utama", aplikasi mencoba alamat di jaringan
+    Wi-Fi yang Anda pakai satu kali.</li>
+  <li>Hanya data yang dibutuhkan untuk bekerja bersama yang dikirim
+    antarponsel: misalnya hasil pindai, nama petugas, area, serta produk dan
+    harga sesuai izin yang Anda berikan; jika pelacakan stok dipakai, juga
+    jumlah stok serta stok masuk dan keluar. Saat peran ponsel utama
+    dialihkan, paket cadangan beserta foto dikirim melalui koneksi terenkripsi
+    yang sama.</li>
+  <li>Kunci pemasangan hanya disimpan di ponsel yang dipasangkan, terenkripsi
+    dengan penyimpanan kunci aman ponsel (Android Keystore, Keychain iOS).
+    Kunci ini dikecualikan dari semua cadangan dan pemindahan antarponsel, dan
+    dihapus saat pemasangan berakhir.</li>
   <li>Di iOS, aplikasi meminta izin jaringan lokal untuk fitur ini. Anda yang
     menentukan ponsel mana yang dipasangkan; siapa pun yang Anda setujui dapat
     melihat data yang dibagikan kepadanya.</li>
@@ -1807,6 +2058,14 @@ dienkripsi oleh pengaturan ini.</p>
 Android atau AirPrint) dan printer yang Anda pilih. Dokumen ditangani oleh
 layanan dan printer tersebut.</p>
 
+<h2>Pengingat</h2>
+<p>Aplikasi dapat mengingatkan Anda tentang opname, produk yang segera
+kedaluwarsa, dan stok yang menipis. Pengingat nonaktif sampai Anda
+mengaktifkannya; saat itu aplikasi meminta izin untuk menampilkan notifikasi.
+Perangkat Anda sendiri yang mengatur dan menampilkannya: tidak ada yang
+melewati server notifikasi atau sampai kepada kami. Notifikasi hanya
+menyebutkan jumlah produk, tidak pernah namanya.</p>
+
 <h2>Terminal genggam dan pemindai</h2>
 <p>Kode dari pemindai Bluetooth atau USB yang terhubung, atau dari pemindai
 bawaan terminal, hanya diproses di perangkat Anda. Pada sebagian terminal,
@@ -1833,6 +2092,17 @@ tentang perangkat dan penggunaannya (misalnya unduhan, laporan error, atau
 data perangkat) sesuai kebijakan mereka sendiri. Kami tidak mengendalikan hal
 ini. Di konsol toko, kami hanya melihat statistik gabungan dan laporan error
 yang disediakan toko; isinya tidak mencakup opname maupun file Anda.</p>
+
+<h2>Pembelian Pro</h2>
+<p>Easy Stocker Pro dan Pro Tim dibeli, dibayar, dan dikelola melalui App Store
+atau Google Play. Kami tidak pernah menerima data kartu atau pembayaran Anda.</p>
+<p>Untuk mengetahui fitur mana yang dibuka, aplikasi menanyakan kepada toko di
+ponsel Anda pembelian Pro yang berlaku pada akun toko. Di ponsel itu hanya
+disimpan produk, tanggal berakhir, dan waktu pemeriksaan terakhir; semua itu
+tidak dikirim kepada kami, ke ponsel lain, atau ke cadangan aplikasi.</p>
+<p>Di konsol toko kami juga melihat catatan penjualan, seperti produk, tanggal,
+negara, jumlah, dan nomor pesanan. Catatan itu disimpan oleh toko menurut
+kebijakannya sendiri dan tidak memuat apa pun dari dalam aplikasi.</p>
 
 <h2>Keamanan</h2>
 <p>Aplikasi menyimpan data di perangkat Anda dan mengenkripsi koneksi antar
@@ -1887,7 +2157,7 @@ halaman ini dengan tanggal berlaku yang baru.</p>
 
 <section id="ja" lang="ja">
 <h1>Easy Stocker プライバシーポリシー</h1>
-<p class="meta">施行日：2026年12月8日</p>
+<p class="meta">施行日：2026年12月23日</p>
 
 <p>本ポリシーは、Dimorleskant（以下「開発者」または「当方」）が開発した
 Android および iOS 向け在庫棚卸しアプリ Easy Stocker におけるデータの取り扱いを説明するものです。アプリを使用することで、本ポリシーに同意したものとみなされます。</p>
@@ -1897,6 +2167,7 @@ Android および iOS 向け在庫棚卸しアプリ Easy Stocker における�
   <li>アプリにはアカウント、広告、分析ツール、トラッキングはありません。</li>
   <li>開発者はサーバーを運用しておらず、アプリから一切のデータを受け取りません。棚卸し、商品、写真、設定、バックアップはお使いの端末と、ご自身が選んだ場所にのみ保存され、当方が閲覧・アクセスすることはできません。</li>
   <li>ネットワークは、同じ Wi-Fi またはテザリング上でご自身の端末同士を直接つなぐためだけに使います。この接続は暗号化され、インターネット上のサーバーを経由しません。</li>
+  <li>Pro は App Store または Google Play で購入します。アプリは端末のストアに購入が有効かどうかを問い合わせるだけで、当方がお支払い情報を見ることはありません。</li>
   <li>Android では、コードの読み取りに使う Google ML Kit が診断情報と利用状況を Google に送信します。Google、Apple、アプリストア、およびご自身が利用を選んだサービスは、それぞれのポリシーに従ってデータを処理することがあり、これは当方の管理外です。</li>
 </ul>
 
@@ -1916,12 +2187,12 @@ Android および iOS 向け在庫棚卸しアプリ Easy Stocker における�
 
 <h2>Wi-Fi による端末のペアリング</h2>
 <ul>
-  <li>複数の端末で一緒に棚卸しできます。メイン端末は、自身のローカルネットワークのアドレスと、短時間のみ有効な使い捨ての招待キーだけを含む QR コードを表示します。</li>
+  <li>複数の端末で一緒に棚卸しできます。メイン端末は、自身のローカルネットワークのアドレス、公開鍵、短時間のみ有効な使い捨ての招待キーだけを含む QR コードを表示します。</li>
   <li>端末同士はローカルネットワーク（Wi-Fi または端末のテザリング）内でのみ直接接続します。インターネットやサーバーを経由することはなく、接続がほかの目的に使われることもありません。</li>
-  <li>接続はエンドツーエンドで暗号化されます（X25519 鍵交換、
-    ChaCha20-Poly1305）。新しい端末は、両方の画面に同じ4桁のコードが表示されたあと、メイン端末で承認する必要があります。</li>
-  <li>端末間で送られるのは共同棚卸しに必要なデータだけです。たとえば読み取り結果、担当者名、エリア、および付与した権限に応じた商品と価格です。メイン端末の役割を引き継ぐときは、写真を含むバックアップパッケージが同じ暗号化接続で送られます。</li>
-  <li>ペアリングの鍵はペアリングした端末にのみ保存されます。すべてのバックアップと端末間の移行から除外され、ペアリング終了時に削除されます。</li>
+  <li>接続はエンドツーエンドで暗号化されます（X25519 鍵交換、 ChaCha20-Poly1305）。新しい端末は、両方の画面に同じ6桁のコードが表示されたあと、メイン端末で承認する必要があります。</li>
+  <li>棚卸しが終わっても、端末を外すかペアリングを終了するまで端末はペアリングされたままです。接続するのはアプリを開いている間だけです。アプリが自動でネットワークを検索することはありません。「メイン端末を探す」をタップすると、接続中の Wi-Fi ネットワークのアドレスを一度だけ試します。</li>
+  <li>端末間で送られるのは共同作業に必要なデータだけです。たとえば読み取り結果、担当者名、エリア、付与した権限に応じた商品と価格、在庫管理を使う場合は在庫数と入庫・出庫です。メイン端末の役割を引き継ぐときは、写真を含むバックアップパッケージが同じ暗号化接続で送られます。</li>
+  <li>ペアリングの鍵はペアリングした端末にのみ、端末の安全な鍵保管領域（Android Keystore、iOS キーチェーン）で暗号化して保存されます。すべてのバックアップと端末間の移行から除外され、ペアリング終了時に削除されます。</li>
   <li>iOS では、この機能のためにローカルネットワークへのアクセス許可を求めます。どの端末とペアリングするかはご自身が決めます。承認した相手は、その相手と共有されたデータを見ることができます。</li>
 </ul>
 
@@ -1946,6 +2217,9 @@ XML、PTS ファイル、PDF など）は端末内でのみ処理されます。
 <p>ラベルや書類は、端末の印刷サービス（Android の印刷機能または
 AirPrint）と、ご自身が選んだプリンタで印刷されます。書類はそのサービスとプリンタによって処理されます。</p>
 
+<h2>リマインダー</h2>
+<p>アプリは、棚卸しの予定、期限間近の商品、在庫不足をお知らせできます。リマインダーはお客様がオンにするまでオフのままで、オンにしたときに通知の許可をお願いします。設定も表示もお使いの端末だけで行われ、通知サーバーを経由せず、当方にも届きません。通知に表示されるのは商品の数だけで、商品名は表示されません。</p>
+
 <h2>ハンディターミナルとスキャナ</h2>
 <p>接続した Bluetooth・USB スキャナや、ハンディターミナル内蔵のスキャナからのコードは端末内でのみ処理されます。一部のターミナルでは、読み取り画面を開いている間だけアプリがスキャナの設定を調整し、閉じると元に戻します。</p>
 
@@ -1959,6 +2233,11 @@ ML Kit を使います。コード自体は端末内で読み取られます。M
 
 <h2>アプリストアと OS</h2>
 <p>Google Play、App Store、Android、iOS は、それぞれのポリシーに従って、端末や利用状況に関する情報（ダウンロード、クラッシュレポート、端末データなど）を収集することがあります。これは当方の管理外です。当方がストアの管理画面で見られるのは、ストアが提供する集計統計とクラッシュレポートのみで、棚卸しやファイルは含まれません。</p>
+
+<h2>Pro の購入</h2>
+<p>Easy Stocker Pro と Pro チームの購入、支払い、管理は App Store または Google Play で行われます。カードや支払いの情報が当方に届くことはありません。</p>
+<p>どの機能を開くかを判断するため、アプリは端末のストアに、そのストアアカウントで有効な Pro の購入を問い合わせます。端末に保存されるのは製品、終了日、最後に確認した日時のみで、当方や他の端末、アプリのバックアップに送られることはありません。</p>
+<p>ストアの管理画面では、製品、日付、国、金額、注文番号などの販売記録も見ることができます。これらはストアが自らのポリシーに従って保管するもので、アプリ内の情報は含まれません。</p>
 
 <h2>セキュリティ</h2>
 <p>アプリはデータを端末内に保存し、ペアリングした端末間の接続を暗号化します。完全に安全な保存・送信方法はありません。端末（画面ロック、アップデート）、Wi-Fi ネットワーク、ペアリングする端末、保管・共有するファイルとバックアップの安全性はご自身の責任となります。</p>
@@ -1988,7 +2267,7 @@ ML Kit を使います。コード自体は端末内で読み取られます。M
 
 <section id="ko" lang="ko">
 <h1>Easy Stocker 개인정보 처리방침</h1>
-<p class="meta">시행일: 2026년 12월 8일</p>
+<p class="meta">시행일: 2026년 12월 23일</p>
 
 <p>본 방침은 Dimorleskant(이하 "개발자" 또는 "당사")가 개발한 Android 및
 iOS용 재고 실사 앱 Easy Stocker가 데이터를 어떻게 처리하는지 설명합니다.
@@ -2003,6 +2282,8 @@ iOS용 재고 실사 앱 Easy Stocker가 데이터를 어떻게 처리하는지 
   <li>네트워크는 같은 Wi-Fi나 핫스팟에서 사용자의 휴대폰끼리 직접 연결하는
     데에만 사용됩니다. 이 연결은 암호화되며 어떤 인터넷 서버도 거치지
     않습니다.</li>
+  <li>Pro는 App Store 또는 Google Play에서 구매합니다. 앱은 휴대폰의 스토어에 구매가 유효한지만 확인하며, 당사는
+    결제 정보를 볼 수 없습니다.</li>
   <li>Android에서는 코드를 읽는 Google ML Kit가 진단 및 사용 정보를
     Google에 보냅니다. Google, Apple, 앱 스토어, 사용자가 선택한 서비스는
     각자의 정책에 따라 데이터를 처리할 수 있으며, 이는 당사가 관여할 수
@@ -2037,24 +2318,22 @@ iOS용 재고 실사 앱 Easy Stocker가 데이터를 어떻게 처리하는지 
 
 <h2>Wi-Fi로 휴대폰 페어링</h2>
 <ul>
-  <li>여러 휴대폰이 함께 실사할 수 있습니다. 메인 휴대폰은 자신의 로컬
-    네트워크 주소와 짧은 시간만 유효한 일회용 초대 키만 담긴 QR 코드를
-    보여 줍니다.</li>
-  <li>휴대폰끼리는 로컬 네트워크(Wi-Fi 또는 휴대폰 핫스팟) 안에서만 직접
-    연결됩니다. 인터넷이나 서버를 거치지 않으며, 연결은 다른 용도로
-    쓰이지 않습니다.</li>
-  <li>연결은 종단 간 암호화됩니다(X25519 키 교환, ChaCha20-Poly1305). 새
-    휴대폰은 두 화면에 같은 4자리 코드가 표시된 뒤 메인 휴대폰에서
-    승인해야 합니다.</li>
-  <li>휴대폰 사이에는 공동 실사에 필요한 데이터만 오갑니다. 예를 들어 읽은
-    코드, 담당자 이름, 구역, 그리고 부여한 권한에 따라 상품과 가격입니다.
-    메인 휴대폰 역할을 넘길 때는 사진이 포함된 백업 패키지가 같은 암호화
-    연결로 전송됩니다.</li>
-  <li>페어링 키는 페어링된 휴대폰에만 저장됩니다. 모든 백업과 휴대폰 간
-    이전에서 제외되며, 페어링이 끝나면 삭제됩니다.</li>
-  <li>iOS에서는 이 기능을 위해 로컬 네트워크 접근 권한을 요청합니다. 어떤
-    휴대폰과 페어링할지는 사용자가 정하며, 사용자가 승인한 사람은 그와
-    공유된 데이터를 볼 수 있습니다.</li>
+  <li>여러 휴대폰이 함께 실사할 수 있습니다. 메인 휴대폰은 자신의 로컬 네트워크 주소, 공개 키, 그리고 짧은 시간만 유효한 일회용
+    초대 키만 담긴 QR 코드를 보여 줍니다.</li>
+  <li>휴대폰끼리는 로컬 네트워크(Wi-Fi 또는 휴대폰 핫스팟) 안에서만 직접 연결됩니다. 인터넷이나 서버를 거치지 않으며, 연결은
+    다른 용도로 쓰이지 않습니다.</li>
+  <li>연결은 종단 간 암호화됩니다(X25519 키 교환, ChaCha20-Poly1305). 새 휴대폰은 두 화면에 같은 6자리 코드가
+    표시된 뒤 메인 휴대폰에서 승인해야 합니다.</li>
+  <li>실사가 끝나도 휴대폰을 제거하거나 페어링을 끝낼 때까지 페어링이 유지됩니다. 휴대폰은 앱이 열려 있을 때만 연결됩니다. 앱이
+    스스로 네트워크를 검색하는 일은 없습니다. "메인 휴대폰 찾기"를 누르면 연결된 Wi-Fi 네트워크의 주소를 한 번만
+    시도합니다.</li>
+  <li>휴대폰 사이에는 함께 작업하는 데 필요한 데이터만 오갑니다. 예를 들어 읽은 코드, 담당자 이름, 구역, 부여한 권한에 따른
+    상품과 가격, 그리고 재고 관리를 쓰는 경우 재고 수량과 입고·출고입니다. 메인 휴대폰 역할을 넘길 때는 사진이 포함된 백업 패키지가
+    같은 암호화 연결로 전송됩니다.</li>
+  <li>페어링 키는 페어링된 휴대폰에만, 휴대폰의 보안 키 저장소(Android Keystore, iOS 키체인)로 암호화되어
+    저장됩니다. 모든 백업과 휴대폰 간 이전에서 제외되며, 페어링이 끝나면 삭제됩니다.</li>
+  <li>iOS에서는 이 기능을 위해 로컬 네트워크 접근 권한을 요청합니다. 어떤 휴대폰과 페어링할지는 사용자가 정하며, 사용자가 승인한
+    사람은 그와 공유된 데이터를 볼 수 있습니다.</li>
 </ul>
 
 <h2>백업</h2>
@@ -2096,6 +2375,11 @@ iOS용 재고 실사 앱 Easy Stocker가 데이터를 어떻게 처리하는지 
 고른 프린터를 통해 인쇄됩니다. 문서는 해당 서비스와 프린터가
 처리합니다.</p>
 
+<h2>알림</h2>
+<p>앱은 실사 일정, 유효기간이 임박한 상품, 재고 부족을 알려 드릴 수 있습니다. 알림은 사용자가 켤 때까지 꺼져 있으며, 켤 때 앱이 알림
+표시 권한을 요청합니다. 알림은 사용자의 기기가 직접 설정하고 표시합니다. 알림 서버를 거치지 않으며 당사에도 전달되지 않습니다. 알림에는
+상품 수만 나오고 상품 이름은 나오지 않습니다.</p>
+
 <h2>핸디 터미널과 스캐너</h2>
 <p>연결된 Bluetooth·USB 스캐너나 핸디 터미널 내장 스캐너에서 들어온 코드는
 기기 안에서만 처리됩니다. 일부 터미널에서는 스캔 화면이 열려 있는 동안 앱이
@@ -2120,6 +2404,14 @@ HTTPS로 암호화되어 전송되며 제3자에게 제공되지 않는다고 �
 있습니다. 이는 당사가 관여할 수 없습니다. 당사는 스토어 관리 화면에서
 스토어가 제공하는 집계 통계와 비정상 종료 보고서만 볼 수 있으며, 여기에는
 사용자의 실사나 파일이 포함되지 않습니다.</p>
+
+<h2>Pro 구매</h2>
+<p>Easy Stocker Pro와 Pro 팀의 구매, 결제, 관리는 App Store 또는 Google Play에서 이루어집니다. 카드나 결제
+정보는 당사에 전달되지 않습니다.</p>
+<p>어떤 기능을 열지 알기 위해 앱은 휴대폰의 스토어에 해당 스토어 계정의 유효한 Pro 구매를 확인합니다. 휴대폰에는 제품, 종료일, 마지막
+확인 시각만 저장되며, 당사나 다른 휴대폰, 앱의 백업으로 전송되지 않습니다.</p>
+<p>스토어 콘솔에서는 제품, 날짜, 국가, 금액, 주문 번호와 같은 판매 기록도 볼 수 있습니다. 이 기록은 스토어가 자체 정책에 따라 보관하며
+앱 안의 내용은 포함하지 않습니다.</p>
 
 <h2>보안</h2>
 <p>앱은 데이터를 기기에 보관하고 페어링된 휴대폰 사이의 연결을 암호화합니다.
@@ -2167,7 +2459,7 @@ Apple 또는 다른 서비스가 처리하는 데이터는 해당 회사에 문�
 
 <section id="zh" lang="zh">
 <h1>Easy Stocker 隐私政策</h1>
-<p class="meta">生效日期：2026年12月8日</p>
+<p class="meta">生效日期：2026年12月23日</p>
 
 <p>本政策说明由 Dimorleskant（以下简称“开发者”或“我们”）开发的 Android 和
 iOS 库存盘点应用 Easy Stocker 如何处理数据。使用本应用即表示您接受本政策。</p>
@@ -2177,6 +2469,7 @@ iOS 库存盘点应用 Easy Stocker 如何处理数据。使用本应用即表�
   <li>应用没有账户、广告、分析工具，也不进行跟踪。</li>
   <li>开发者不运营任何服务器，也不从应用接收任何数据。您的盘点、商品、照片、设置和备份保存在您的设备和您选择的位置，我们无法查看或访问。</li>
   <li>网络仅用于在同一 Wi-Fi 或热点下直接连接您自己的手机。该连接经过加密，不经过任何互联网服务器。</li>
+  <li>Pro 通过 App Store 或 Google Play 购买。应用只向您手机上的商店查询购买是否有效；我们从不会看到您的付款信息。</li>
   <li>在 Android 上，用于识别编码的 Google ML Kit 会向 Google 发送诊断和使用数据。Google、Apple、应用商店以及您选择使用的服务可能按照各自的政策处理数据，这不在我们的控制范围内。</li>
 </ul>
 
@@ -2197,11 +2490,12 @@ DataMatrix）、数量、盘点及其记录、区域和货架、盘点人姓名�
 
 <h2>通过 Wi-Fi 配对手机</h2>
 <ul>
-  <li>多部手机可以一起盘点。主手机会显示一个二维码，其中只包含它的局域网地址和一个短时有效、一次性使用的邀请密钥。</li>
+  <li>多部手机可以一起盘点。主手机会显示一个二维码，其中只包含它的局域网地址、公钥和一个短时有效、一次性使用的邀请密钥。</li>
   <li>手机之间只在局域网（Wi-Fi 或手机热点）内直接连接，不经过互联网或任何服务器，该连接也不用于其他用途。</li>
-  <li>连接采用端到端加密（X25519 密钥交换、ChaCha20-Poly1305）。每部新手机都必须在两个屏幕显示相同的 4 位代码后，在主手机上获得批准。</li>
-  <li>手机之间只传输共同盘点所需的数据，例如扫描结果、盘点人姓名、区域，以及根据您授予的权限传输的商品和价格。移交主手机角色时，包含照片的备份包会通过同一加密连接发送。</li>
-  <li>配对密钥只保存在已配对的手机上，不包含在任何备份和手机间迁移中，并在配对结束时删除。</li>
+  <li>连接采用端到端加密（X25519 密钥交换、ChaCha20-Poly1305）。每部新手机都必须在两个屏幕显示相同的 6 位代码后，在主手机上获得批准。</li>
+  <li>盘点结束后手机仍保持配对，直到您移除手机或结束配对。手机仅在应用打开时连接。应用不会自行搜索网络；点按“查找主手机”时，会对您所在 Wi-Fi 网络中的地址尝试一次。</li>
+  <li>手机之间只传输协同工作所需的数据，例如扫描结果、盘点人姓名、区域，以及根据您授予的权限传输的商品和价格；如果使用库存跟踪，还包括库存数量和出入库记录。移交主手机角色时，包含照片的备份包会通过同一加密连接发送。</li>
+  <li>配对密钥只保存在已配对的手机上，并用手机的安全密钥存储（Android Keystore、iOS 钥匙串）加密，不包含在任何备份和手机间迁移中，并在配对结束时删除。</li>
   <li>在 iOS 上，应用会为此功能请求本地网络权限。与哪些手机配对由您决定；您批准的任何人都可以看到与其共享的数据。</li>
 </ul>
 
@@ -2227,6 +2521,9 @@ XML、PTS 文件或 PDF）只在您的设备上处理。</p>
 <h2>打印</h2>
 <p>标签和文档通过设备的打印服务（Android 打印或 AirPrint）以及您选择的打印机打印。文档由该服务和打印机处理。</p>
 
+<h2>提醒</h2>
+<p>应用可以提醒您盘点、即将到期的商品和库存不足。提醒在您开启之前保持关闭；开启时应用会请求显示通知的权限。提醒由您自己的设备设置并显示：不经过任何通知服务器，也不会发送给我们。通知中只显示商品数量，从不显示商品名称。</p>
+
 <h2>手持终端和扫描器</h2>
 <p>来自已连接的蓝牙或 USB 扫描器、或手持终端内置扫描头的编码只在您的设备上处理。在部分终端上，应用会在扫描界面打开期间调整扫描器设置，并在退出后恢复。</p>
 
@@ -2239,6 +2536,11 @@ XML、PTS 文件或 PDF）只在您的设备上处理。</p>
 
 <h2>应用商店和操作系统</h2>
 <p>Google Play、App Store、Android 和 iOS 可能会按照各自的政策收集有关您的设备及其使用情况的信息（例如下载、崩溃报告或设备数据）。这不在我们的控制范围内。我们在应用商店后台只能看到商店提供的汇总统计和崩溃报告，其中不包含您的盘点或文件。</p>
+
+<h2>Pro 购买</h2>
+<p>Easy Stocker Pro 和 Pro 团队版通过 App Store 或 Google Play 购买、付款和管理。我们从不会收到您的银行卡或付款信息。</p>
+<p>为了确定开放哪些功能，应用会向您手机上的商店查询该商店账号有效的 Pro 购买。手机上只保存产品、结束日期和上次检查的时间；这些信息不会发送给我们、其他手机或写入应用的备份。</p>
+<p>在商店的管理后台，我们还能看到销售记录，例如产品、日期、国家、金额和订单号。这些记录由商店按其自身政策保存，不包含应用内的任何内容。</p>
 
 <h2>安全</h2>
 <p>应用将数据保存在您的设备上，并对已配对手机之间的连接进行加密。没有任何存储或传输方式是绝对安全的。您需要对设备（屏幕锁定、系统更新）、Wi-Fi

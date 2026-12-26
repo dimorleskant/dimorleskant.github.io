@@ -12,7 +12,7 @@
     padding: 32px 20px 64px;
     font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
       "Noto Sans", "Hiragino Sans", "Apple SD Gothic Neo", "PingFang SC",
-      "Microsoft YaHei", sans-serif;
+      "Microsoft YaHei", "Noto Sans Arabic", "Geeza Pro", sans-serif;
   }
   h1 { font-size: 1.7em; line-height: 1.25; margin-bottom: 0.2em; }
   h2 { font-size: 1.2em; margin-top: 2em; }
@@ -27,7 +27,7 @@
   // Bağlantıda dil yoksa tarayıcının dilindeki bölüme gider.
   (function () {
     if (location.hash) return;
-    var supported = ['en', 'tr', 'es', 'pt', 'de', 'fr', 'it', 'ru', 'id', 'ja', 'ko', 'zh'];
+    var supported = ['en', 'tr', 'es', 'pt', 'de', 'fr', 'it', 'pl', 'ru', 'id', 'ja', 'ko', 'zh', 'ar'];
     var languages = navigator.languages || [navigator.language || ''];
     for (var i = 0; i < languages.length; i++) {
       var code = String(languages[i]).slice(0, 2).toLowerCase();
@@ -41,7 +41,7 @@
 </head>
 <body>
 
-<nav class="lang" id="languages"><a href="#en" lang="en">English</a> · <a href="#tr" lang="tr">Türkçe</a> · <a href="#es" lang="es">Español</a> · <a href="#pt" lang="pt">Português</a> · <a href="#de" lang="de">Deutsch</a> · <a href="#fr" lang="fr">Français</a> · <a href="#it" lang="it">Italiano</a> · <a href="#ru" lang="ru">Русский</a> · <a href="#id" lang="id">Bahasa Indonesia</a> · <a href="#ja" lang="ja">日本語</a> · <a href="#ko" lang="ko">한국어</a> · <a href="#zh" lang="zh">简体中文</a></nav>
+<nav class="lang" id="languages"><a href="#en" lang="en">English</a> · <a href="#tr" lang="tr">Türkçe</a> · <a href="#es" lang="es">Español</a> · <a href="#pt" lang="pt">Português</a> · <a href="#de" lang="de">Deutsch</a> · <a href="#fr" lang="fr">Français</a> · <a href="#it" lang="it">Italiano</a> · <a href="#pl" lang="pl">Polski</a> · <a href="#ru" lang="ru">Русский</a> · <a href="#id" lang="id">Bahasa Indonesia</a> · <a href="#ja" lang="ja">日本語</a> · <a href="#ko" lang="ko">한국어</a> · <a href="#zh" lang="zh">简体中文</a> · <a href="#ar" lang="ar">العربية</a></nav>
 
 <section id="en" lang="en">
 <h1>Easy Stocker Privacy Policy</h1>
@@ -1691,6 +1691,233 @@ questa pagina con una nuova data di entrata in vigore.</p>
 
 <hr>
 
+<section id="pl" lang="pl">
+<h1>Polityka prywatności Easy Stocker</h1>
+<p class="meta">Data wejścia w życie: 23 grudnia 2026 r.</p>
+
+<p>Ta polityka wyjaśnia, jak Easy Stocker, aplikacja do spisywania zapasów na
+Androida i iOS opracowana przez Dimorleskant („twórca”, „my”), obchodzi się
+z danymi. Korzystając z aplikacji, akceptujesz tę politykę.</p>
+
+<h2>W skrócie</h2>
+<ul>
+  <li>Aplikacja nie ma kont, reklam, analityki ani śledzenia.</li>
+  <li>Twórca nie prowadzi żadnych serwerów i nie otrzymuje z aplikacji żadnych
+    danych. Twoje spisy, karty produktów, zdjęcia, ustawienia i kopie zapasowe
+    pozostają na Twoich urządzeniach i w wybranych przez Ciebie miejscach; nie
+    widzimy ich i nie mamy do nich dostępu.</li>
+  <li>Sieć służy wyłącznie do bezpośredniego łączenia Twoich własnych telefonów
+    w tej samej sieci Wi-Fi lub przez hotspot. To połączenie jest szyfrowane
+    i nie przechodzi przez żaden serwer internetowy.</li>
+  <li>Pro kupuje się w App Store lub Google Play. Aplikacja tylko pyta sklep na
+    Twoim telefonie, czy zakup jest ważny; nigdy nie widzimy Twoich danych
+    płatniczych.</li>
+  <li>Na Androidzie Google ML Kit, który odczytuje kody, wysyła do Google dane
+    diagnostyczne i dane o użyciu. Google, Apple, sklepy z aplikacjami oraz
+    usługi, z których zdecydujesz się korzystać, mogą przetwarzać dane według
+    własnych zasad; jest to poza naszą kontrolą.</li>
+</ul>
+
+<h2>Dane przechowywane na urządzeniu</h2>
+<p>Następujące dane są przechowywane wyłącznie w aplikacji na Twoim urządzeniu:
+zeskanowane kody kreskowe i kody 2D (QR, DataMatrix), ilości, spisy i ich
+historia, strefy i półki, imiona osób liczących, listy oczekiwane, zapisy
+przyjęć i wydań, nazwy dostawców lub klientów i numery dokumentów pobrane
+z importowanych plików, karty produktów, ceny, zdjęcia produktów, ustawienia
+oraz kopie zapasowe tworzone przez aplikację. Są usuwane, gdy skasujesz je
+w aplikacji lub ją odinstalujesz. Kopie zapisane lub udostępnione gdzie
+indziej nie są usuwane.</p>
+
+<h2>Dane osobowe, które wpisujesz</h2>
+<p>Aplikacja może przechowywać imiona i nazwiska osób (na przykład osób
+liczących lub pracowników) oraz nazwy dostawców lub klientów. To Ty decydujesz,
+co wpisujesz. Jeśli wprowadzasz dane innych osób, odpowiadasz za to, aby robić
+to zgodnie z obowiązującym Cię prawem (na przykład RODO lub turecką ustawą
+KVKK), w tym za poinformowanie tych osób. Twórca nie otrzymuje tych danych
+i nie przetwarza ich w Twoim imieniu.</p>
+
+<h2>Aparat, zdjęcia i galeria</h2>
+<ul>
+  <li>Aparat służy do odczytywania kodów, liczenia kodów ze zdjęcia i robienia
+    zdjęć produktów.</li>
+  <li>Obrazy są przetwarzane na Twoim urządzeniu. W funkcji „Licz ze zdjęcia”
+    tymczasowa kopia odczytywana przez aplikację jest po odczycie usuwana;
+    zdjęcie wybrane z galerii pozostaje w galerii.</li>
+  <li>Zdjęcia produktów są przechowywane w prywatnym folderze aplikacji. Są
+    dołączane do kopii zapasowych w sposób opisany poniżej.</li>
+  <li>Żaden obraz nie jest do nas wysyłany.</li>
+</ul>
+
+<h2>Parowanie telefonów przez Wi-Fi</h2>
+<ul>
+  <li>Kilka telefonów może liczyć wspólnie. Telefon główny wyświetla kod QR,
+    który zawiera tylko jego adresy w sieci lokalnej, klucz publiczny oraz
+    krótkotrwały, jednorazowy klucz zaproszenia.</li>
+  <li>Telefony łączą się ze sobą bezpośrednio i tylko w sieci lokalnej (Wi-Fi
+    lub hotspot telefonu). Nic nie przechodzi przez internet ani żaden serwer,
+    a połączenie nie służy do niczego innego.</li>
+  <li>Połączenie jest szyfrowane end-to-end (wymiana kluczy X25519,
+    ChaCha20-Poly1305). Każdy nowy telefon trzeba zatwierdzić na telefonie
+    głównym po wyświetleniu tego samego 6-cyfrowego kodu na obu ekranach.</li>
+  <li>Telefony pozostają sparowane po zakończeniu spisu, dopóki nie usuniesz
+    telefonu lub nie zakończysz parowania. Łączą się tylko wtedy, gdy aplikacja
+    jest otwarta. Aplikacja nigdy sama nie przeszukuje sieci; jeśli dotkniesz
+    „Znajdź telefon główny”, jednorazowo sprawdza adresy w sieci Wi-Fi,
+    z którą masz połączenie.</li>
+  <li>Między telefonami przesyłane są tylko dane potrzebne do wspólnej pracy: na
+    przykład skany, imiona osób liczących, strefy, karty produktów i ceny, a przy
+    śledzeniu stanów także stany i ruchy magazynowe, zależnie od nadanych przez
+    Ciebie uprawnień. Przy przekazaniu roli telefonu głównego przez to samo
+    szyfrowane połączenie wysyłany jest pakiet kopii zapasowej ze
+    zdjęciami.</li>
+  <li>Klucze parowania są przechowywane tylko na sparowanych telefonach,
+    zaszyfrowane przez bezpieczny magazyn kluczy telefonu (Android Keystore,
+    Pęk kluczy iOS). Nie trafiają do żadnych kopii zapasowych ani transferów
+    między telefonami i są usuwane po zakończeniu parowania.</li>
+  <li>Na iOS aplikacja prosi w tym celu o dostęp do sieci lokalnej. To Ty
+    decydujesz, które telefony sparujesz; każda zatwierdzona osoba widzi
+    udostępnione jej dane.</li>
+</ul>
+
+<h2>Kopie zapasowe</h2>
+<ul>
+  <li>Aplikacja przechowuje kopie zapasowe we własnej pamięci na Twoim
+    urządzeniu.</li>
+  <li>Jeśli wybierzesz folder kopii zapasowych (na przykład kartę SD, Dysk
+    Google, iCloud Drive lub innego dostawcę), kopie zapasowe i zdjęcia
+    produktów są kopiowane także tam. Kopie w tym folderze podlegają regulaminowi
+    i polityce prywatności danego dostawcy.</li>
+  <li>Udostępniona kopia zapasowa zawiera zdjęcia wewnątrz pliku.</li>
+  <li>Kopie zapasowe i wyeksportowane pliki nie są szyfrowane. Przechowuj je
+    w bezpiecznych miejscach i udostępniaj tylko zaufanym osobom.</li>
+</ul>
+
+<h2>Kopie zapasowe systemu operacyjnego</h2>
+<p>Jeśli masz włączoną kopię zapasową Androida na koncie Google, mogą się w niej
+znaleźć dane aplikacji (spisy, karty produktów, ustawienia). Własne pliki kopii
+zapasowych aplikacji, zdjęcia produktów i klucze parowania nie są do niej
+włączane. Transfer z telefonu na telefon przenosi wszystko oprócz kluczy
+parowania. Na iOS kopie w iCloud lub na komputerze mogą zawierać dane aplikacji
+oprócz kluczy parowania. Kopie te tworzą i przechowują Google lub Apple według
+własnych zasad.</p>
+
+<h2>Pliki, które udostępniasz lub otwierasz</h2>
+<p>Pliki spisów, pliki zespołu, eksporty Excel/CSV, pliki PDF, arkusze spisowe,
+etykiety i kopie zapasowe są udostępniane tylko wtedy, gdy tak zdecydujesz, przez
+wybraną przez Ciebie aplikację lub miejsce (na przykład WhatsApp, e-mail, Dysk
+Google, iCloud Drive lub kartę SD). Pliki te nie trafiają do nas i podlegają
+regulaminom tych aplikacji i usług. Pliki otwierane w Easy Stocker (na przykład
+Excel/CSV, XML e-faktury lub dokumentu dostawy, pliki PTS lub PDF) są
+przetwarzane wyłącznie na Twoim urządzeniu.</p>
+
+<p>Gdy ustawienie „Szyfruj pliki spisów” jest włączone (domyślnie jest), pliki
+spisów i pliki startowe przesyłane między telefonami są szyfrowane kodem
+pokazanym w aplikacji; bez kodu nie można ich odczytać ani niepostrzeżenie
+zmienić. Kody są przechowywane tylko na Twoim urządzeniu i nie trafiają do żadnej
+kopii zapasowej. Kod przekazujesz samodzielnie; nie wysyłaj go w tej samej
+rozmowie co plik. Innych plików (Excel/CSV, PDF, etykiet) ani kopii zapasowych to
+ustawienie nie szyfruje.</p>
+
+<h2>Drukowanie</h2>
+<p>Etykiety i dokumenty są drukowane przez usługę drukowania Twojego urządzenia
+(drukowanie w Androidzie lub AirPrint) i wybraną przez Ciebie drukarkę. Dokument
+jest obsługiwany przez tę usługę i drukarkę.</p>
+
+<h2>Przypomnienia</h2>
+<p>Aplikacja może przypominać o spisach, o produktach z bliską datą ważności
+i o niskich stanach. Przypomnienia są wyłączone, dopóki ich nie włączysz; wtedy
+aplikacja prosi o zgodę na wyświetlanie powiadomień. Ustawia je i wyświetla Twoje
+własne urządzenie: nic nie przechodzi przez serwer powiadomień ani nie trafia do
+nas. Powiadomienia podają tylko liczbę produktów, nigdy ich nazwy.</p>
+
+<h2>Terminale i skanery</h2>
+<p>Kody z podłączonego skanera Bluetooth lub USB albo z wbudowanego skanera
+terminala są przetwarzane wyłącznie na Twoim urządzeniu. Na niektórych
+terminalach aplikacja zmienia ustawienia skanera na czas otwarcia ekranu
+skanowania, a potem je przywraca.</p>
+
+<h2>Google ML Kit (tylko Android)</h2>
+<p>Wersja na Androida używa Google ML Kit do odczytywania kodów kreskowych i kodów
+2D, także na zdjęciach. Same kody są odczytywane na Twoim urządzeniu. ML Kit
+wysyła do Google następujące dane diagnostyczne i dane o użyciu: informacje
+o urządzeniu (producent, model, wersja Androida), nazwę pakietu i wersję
+aplikacji, identyfikator instalacji, który nie służy do identyfikacji osoby ani
+urządzenia, dane o wydajności, kody błędów oraz ustawienia takie jak format
+i rozmiar obrazu. Google oświadcza, że dane te są podczas przesyłania szyfrowane
+przez HTTPS i nie są przekazywane osobom trzecim. Szczegóły:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">informacje o danych ML Kit</a> i
+<a href="https://policies.google.com/privacy">Polityka prywatności Google</a>.</p>
+<p>Wersja na iOS odczytuje kody na urządzeniu za pomocą Apple Vision i ZXing i nie
+wysyła żadnych danych.</p>
+
+<h2>Sklepy z aplikacjami i systemy operacyjne</h2>
+<p>Google Play, App Store, Android i iOS mogą zbierać informacje o Twoim
+urządzeniu i sposobie korzystania z niego (na przykład o pobraniach, raporty
+o awariach lub dane urządzenia) według własnych zasad. Nie mamy na to wpływu.
+W konsolach sklepów możemy widzieć zbiorcze statystyki i udostępniane przez sklep
+raporty o awariach, które nie zawierają Twoich spisów ani plików.</p>
+
+<h2>Zakupy Pro</h2>
+<p>Easy Stocker Pro i Pro Zespół kupuje się, opłaca i obsługuje w App Store lub
+Google Play. Nigdy nie otrzymujemy danych Twojej karty ani danych
+płatniczych.</p>
+<p>Aby wiedzieć, które funkcje otworzyć, aplikacja pyta sklep na Twoim telefonie
+o ważne zakupy Pro konta w sklepie. Na telefonie zapisywane są tylko produkt, data
+końca i czas ostatniego sprawdzenia; nie są one wysyłane do nas, na inne telefony
+ani do własnych kopii zapasowych aplikacji.</p>
+<p>W konsolach sklepów widzimy też zapisy sprzedaży, takie jak produkt, data, kraj,
+kwota i numer zamówienia. Przechowuje je sklep według własnych zasad i nie
+zawierają one niczego z wnętrza aplikacji.</p>
+
+<h2>Bezpieczeństwo</h2>
+<p>Aplikacja przechowuje dane na Twoim urządzeniu i szyfruje połączenie między
+sparowanymi telefonami. Żaden sposób przechowywania ani przesyłania danych nie jest
+całkowicie bezpieczny. Odpowiadasz za bezpieczeństwo swoich urządzeń (blokada
+ekranu, aktualizacje), swojej sieci Wi-Fi, parowanych telefonów oraz plików
+i kopii zapasowych, które przechowujesz lub udostępniasz.</p>
+
+<h2>Twoje prawa</h2>
+<p>Ponieważ twórca nie posiada Twoich danych, możesz je samodzielnie przeglądać,
+eksportować, poprawiać i usuwać w aplikacji lub przez jej odinstalowanie. W sprawie
+danych przetwarzanych przez Google, Apple lub inne usługi skontaktuj się z nimi.
+Z każdym pytaniem możesz też zwrócić się do nas.</p>
+
+<h2>Dzieci</h2>
+<p>Aplikacja jest przeznaczona do spisywania zapasów w firmach i nie jest
+skierowana do dzieci.</p>
+
+<h2>Wyłączenie gwarancji i ograniczenie odpowiedzialności</h2>
+<ul>
+  <li>Aplikacja jest dostarczana „tak jak jest” i „w miarę dostępności”, bez
+    jakichkolwiek gwarancji, wyraźnych ani dorozumianych, w tym że jest wolna od
+    błędów, działa bez przerw, nadaje się do określonego celu lub że tworzone przez
+    nią spisy, ceny, raporty i dokumenty są poprawne.</li>
+  <li>Odpowiadasz za sprawdzanie spisów, ilości, cen, etykiet, raportów
+    i dokumentów, za spełnienie wymogów prawnych, podatkowych i regulacyjnych (na
+    przykład dotyczących ewidencji zapasów, etykiet cenowych i zgłoszeń do systemów
+    śledzenia leków) oraz za prowadzenie własnych kopii zapasowych.</li>
+  <li>W maksymalnym zakresie dozwolonym przez obowiązujące prawo twórca nie
+    odpowiada za żadne szkody bezpośrednie, pośrednie, uboczne, szczególne ani
+    wtórne, w tym utratę danych, zysków, przychodów lub zapasów, różnice
+    w stanach, kary lub przerwy w działalności, wynikające z używania lub
+    niemożności używania aplikacji, z urządzeń, sieci, drukarek, skanerów lub usług
+    osób trzecich, z udostępnianych przez Ciebie plików albo z działań osób
+    i telefonów, które sparujesz.</li>
+  <li>Nic w tej polityce nie ogranicza odpowiedzialności, której zgodnie
+    z obowiązującym prawem ograniczyć nie można. Jeśli którakolwiek część tej sekcji
+    okaże się nieważna, pozostałe zachowują moc.</li>
+</ul>
+
+<h2>Zmiany</h2>
+<p>Jeśli ta polityka się zmieni, zaktualizowana wersja zostanie opublikowana na tej
+stronie z nową datą wejścia w życie.</p>
+
+<h2>Kontakt</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
 <section id="ru" lang="ru">
 <h1>Политика конфиденциальности Easy Stocker</h1>
 <p class="meta">Дата вступления в силу: 23 декабря 2026 г.</p>
@@ -2564,6 +2791,192 @@ XML、PTS 文件或 PDF）只在您的设备上处理。</p>
 <p>如本政策发生变更，更新后的版本将连同新的生效日期发布在本页面。</p>
 
 <h2>联系方式</h2>
+<p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="ar" lang="ar" dir="rtl">
+<h1>سياسة خصوصية Easy Stocker</h1>
+<p class="meta">تاريخ السريان: 23 ديسمبر 2026</p>
+
+<p>توضّح هذه السياسة كيف يتعامل Easy Stocker، وهو تطبيق لجرد المخزون على Android
+وiOS طوّره Dimorleskant («المطوّر»، «نحن»)، مع البيانات. باستخدامك التطبيق فإنك
+تقبل هذه السياسة.</p>
+
+<h2>باختصار</h2>
+<ul>
+  <li>لا يحتوي التطبيق على حسابات ولا إعلانات ولا تحليلات ولا تتبّع.</li>
+  <li>لا يشغّل المطوّر أي خوادم ولا يتلقى أي بيانات من التطبيق. تبقى عمليات الجرد
+    وبطاقات المنتجات والصور والإعدادات والنسخ الاحتياطية على أجهزتك وفي الأماكن التي
+    تختارها؛ ولا يمكننا رؤيتها أو الوصول إليها.</li>
+  <li>تُستخدم الشبكة فقط لربط هواتفك الخاصة مباشرة عبر شبكة Wi-Fi نفسها أو نقطة
+    الاتصال. هذا الاتصال مشفّر ولا يمر بأي خادم على الإنترنت.</li>
+  <li>يُشترى Pro من App Store أو Google Play. يسأل التطبيق المتجر على هاتفك فقط عمّا
+    إذا كان الشراء ساريًا؛ ولا نرى بيانات الدفع الخاصة بك أبدًا.</li>
+  <li>على Android، ترسل مكتبة Google ML Kit التي تقرأ الرموز بيانات تشخيصية ومقاييس
+    استخدام إلى Google. قد تعالج Google وApple ومتاجر التطبيقات والخدمات التي تختار
+    استخدامها البيانات وفق سياساتها الخاصة؛ وهذا خارج عن سيطرتنا.</li>
+</ul>
+
+<h2>البيانات المخزّنة على جهازك</h2>
+<p>تُخزَّن البيانات التالية داخل التطبيق على جهازك فقط: الباركودات ورموز 2D الممسوحة
+(QR وDataMatrix)، والكميات، وعمليات الجرد وسجلها، والمناطق والرفوف، وأسماء القائمين
+بالجرد، والقوائم المتوقعة، وسجلات الاستلام والشحن، وأسماء الموردين أو العملاء وأرقام
+المستندات المأخوذة من الملفات التي تستوردها، وبطاقات المنتجات، والأسعار، وصور
+المنتجات، والإعدادات، والنسخ الاحتياطية التي ينشئها التطبيق. تُزال هذه البيانات عندما
+تحذفها في التطبيق أو تلغي تثبيته. أما النسخ التي حفظتها أو شاركتها في مكان آخر فلا
+تُزال.</p>
+
+<h2>البيانات الشخصية التي تُدخلها</h2>
+<p>قد يحتوي التطبيق على أسماء أشخاص (مثل القائمين بالجرد أو الموظفين) وأسماء موردين أو
+عملاء. أنت من يقرر ما يُدخله. إذا أدخلت بيانات أشخاص آخرين، فأنت مسؤول عن القيام بذلك
+بصورة قانونية وفق القوانين السارية عليك (مثل اللائحة العامة لحماية البيانات GDPR أو
+القانون التركي KVKK)، بما في ذلك إبلاغ هؤلاء الأشخاص. لا يتلقى المطوّر هذه البيانات ولا
+يعالجها نيابةً عنك.</p>
+
+<h2>الكاميرا والصور ومكتبة الصور</h2>
+<ul>
+  <li>تُستخدم الكاميرا لقراءة الرموز، ولعدّ الرموز من صورة، ولالتقاط صور
+    المنتجات.</li>
+  <li>تُعالَج الصور على جهازك. في ميزة «الجرد بالصورة» تُحذف النسخة المؤقتة التي يقرؤها
+    التطبيق بعد القراءة؛ أما الصورة التي اخترتها من معرض الصور فتبقى في معرضك.</li>
+  <li>تُخزَّن صور المنتجات في المجلد الخاص بالتطبيق. وتُضمَّن في النسخ الاحتياطية كما هو
+    موضّح أدناه.</li>
+  <li>لا تُرسل إلينا أي صورة.</li>
+</ul>
+
+<h2>ربط الهواتف عبر Wi-Fi</h2>
+<ul>
+  <li>يمكن لعدة هواتف أن تجرد معًا. يعرض الهاتف الرئيسي رمز QR لا يحتوي إلا على عناوينه
+    في الشبكة المحلية ومفتاحه العام ومفتاح دعوة قصير الصلاحية يُستخدم مرة واحدة.</li>
+  <li>تتصل الهواتف ببعضها مباشرة وداخل الشبكة المحلية فقط (Wi-Fi أو نقطة اتصال الهاتف).
+    لا يمر شيء عبر الإنترنت أو أي خادم، ولا يُستخدم الاتصال لأي غرض آخر.</li>
+  <li>الاتصال مشفّر من طرف إلى طرف (تبادل مفاتيح X25519 وتشفير ChaCha20-Poly1305). يجب
+    الموافقة على كل هاتف جديد من الهاتف الرئيسي بعد ظهور الرمز نفسه المكوّن من 6 أرقام
+    على الشاشتين.</li>
+  <li>تبقى الهواتف مرتبطة بعد انتهاء الجرد إلى أن تزيل هاتفًا أو تنهي الربط. ولا تتصل إلا
+    عندما يكون التطبيق مفتوحًا. لا يبحث التطبيق في الشبكة من تلقاء نفسه أبدًا؛ فإذا ضغطت
+    على «البحث عن الهاتف الرئيسي» يجرّب عناوين شبكة Wi-Fi التي تتصل بها مرة واحدة.</li>
+  <li>لا تنتقل بين الهواتف إلا البيانات اللازمة للعمل معًا: مثل عمليات المسح وأسماء
+    القائمين بالجرد والمناطق وبطاقات المنتجات والأسعار، وإذا كنت تستخدم تتبّع المخزون
+    فكميات المخزون وحركاته أيضًا، وذلك بحسب الأذونات التي تمنحها. وعند نقل دور الهاتف
+    الرئيسي تُرسل حزمة نسخة احتياطية مع الصور عبر الاتصال المشفّر نفسه.</li>
+  <li>تُحفظ مفاتيح الربط على الهواتف المرتبطة فقط، مشفّرة بمخزن المفاتيح الآمن في الهاتف
+    (Android Keystore وiOS Keychain). وهي مستثناة من كل النسخ الاحتياطية ومن النقل بين
+    الهواتف، وتُحذف عند انتهاء الربط.</li>
+  <li>على iOS يطلب التطبيق إذن الشبكة المحلية من أجل هذه الميزة. أنت من يقرر الهواتف التي
+    تربطها؛ وكل من توافق عليه يمكنه رؤية البيانات المشتركة معه.</li>
+</ul>
+
+<h2>النسخ الاحتياطية</h2>
+<ul>
+  <li>يحتفظ التطبيق بالنسخ الاحتياطية في مساحته الخاصة على جهازك.</li>
+  <li>إذا اخترت مجلدًا للنسخ الاحتياطي (مثل بطاقة SD أو Google Drive أو iCloud Drive أو
+    مزوّد آخر)، فإن النسخ الاحتياطية وصور المنتجات تُنسخ إليه أيضًا. وتخضع النسخ في ذلك
+    المجلد لشروط ذلك المزوّد وسياسة خصوصيته.</li>
+  <li>النسخة الاحتياطية التي تشاركها تحمل صورها داخل الملف.</li>
+  <li>النسخ الاحتياطية والملفات المُصدَّرة غير مشفّرة. احفظها في أماكن آمنة ولا تشاركها
+    إلا مع من تثق بهم.</li>
+</ul>
+
+<h2>النسخ الاحتياطية لنظام التشغيل</h2>
+<p>إذا كنت قد فعّلت نسخ Android الاحتياطي إلى حسابك في Google، فقد تُضمَّن فيه بيانات
+التطبيق (عمليات الجرد وبطاقات المنتجات والإعدادات). ولا تُضمَّن فيه ملفات النسخ الاحتياطي
+الخاصة بالتطبيق ولا صور المنتجات ولا مفاتيح الربط. أما النقل من هاتف إلى هاتف فينقل كل
+شيء ما عدا مفاتيح الربط. وعلى iOS قد تتضمن نسخ iCloud أو الكمبيوتر بيانات التطبيق ما عدا
+مفاتيح الربط. تُنشئ Google أو Apple هذه النسخ وتحتفظ بها وفق سياساتها الخاصة.</p>
+
+<h2>الملفات التي تشاركها أو تفتحها</h2>
+<p>لا تُشارَك ملفات الجرد وملفات الفريق وملفات Excel/CSV المُصدَّرة وملفات PDF ومحاضر الجرد
+والملصقات والنسخ الاحتياطية إلا عندما تختار ذلك، عبر التطبيق أو المكان الذي تحدده (مثل
+WhatsApp أو البريد الإلكتروني أو Google Drive أو iCloud Drive أو بطاقة SD). لا تصل هذه
+الملفات إلينا، وتخضع لشروط تلك التطبيقات والخدمات. أما الملفات التي تفتحها في Easy Stocker
+(مثل Excel/CSV أو ملف XML لفاتورة إلكترونية أو سند تسليم، أو ملفات PTS أو PDF) فتُعالَج على
+جهازك فقط.</p>
+
+<p>عندما يكون إعداد «تشفير ملفات الجرد» مفعّلًا (وهو مفعّل افتراضيًا)، تُشفَّر ملفات الجرد
+وملفات البدء المرسلة بين الهواتف برمز يظهر في التطبيق؛ وبدون الرمز لا يمكن قراءتها ولا
+تغييرها دون أن يُكتشف ذلك. تُحفظ الرموز على جهازك فقط ولا تُضمَّن في أي نسخة احتياطية. أنت
+من يسلّم الرمز بنفسه؛ فلا ترسله في المحادثة نفسها التي أرسلت فيها الملف. لا يشفّر هذا
+الإعداد الملفات الأخرى (Excel/CSV وPDF والملصقات) ولا النسخ الاحتياطية.</p>
+
+<h2>الطباعة</h2>
+<p>تُطبع الملصقات والمستندات عبر خدمة الطباعة في جهازك (الطباعة في Android أو AirPrint)
+والطابعة التي تختارها. وتتولى تلك الخدمة والطابعة معالجة المستند.</p>
+
+<h2>التذكيرات</h2>
+<p>يمكن للتطبيق أن يذكّرك بعمليات الجرد وبالمنتجات التي تقترب صلاحيتها من الانتهاء
+وبالمخزون المنخفض. تبقى التذكيرات متوقفة إلى أن تفعّلها؛ وعندها يطلب التطبيق إذن عرض
+الإشعارات. جهازك نفسه هو الذي يضبطها ويعرضها: لا يمر شيء عبر خادم إشعارات ولا يصل إلينا.
+ولا تذكر الإشعارات إلا عدد المنتجات، ولا تذكر أسماءها أبدًا.</p>
+
+<h2>الأجهزة الكفّية والماسحات</h2>
+<p>تُعالَج الرموز الواردة من ماسح Bluetooth أو USB متصل، أو من الماسح المدمج في الجهاز
+الكفّي، على جهازك فقط. وفي بعض الأجهزة يضبط التطبيق إعدادات الماسح أثناء فتح شاشة المسح ثم
+يعيدها إلى ما كانت عليه.</p>
+
+<h2>Google ML Kit (على Android فقط)</h2>
+<p>يستخدم إصدار Android مكتبة Google ML Kit لقراءة الباركودات ورموز 2D، بما في ذلك في
+الصور. تُقرأ الرموز نفسها على جهازك. ترسل ML Kit إلى Google المعلومات التشخيصية ومعلومات
+الاستخدام التالية: معلومات الجهاز (الشركة المصنّعة والطراز وإصدار Android)، واسم حزمة
+التطبيق وإصداره، ومعرّفًا لكل تثبيت لا يُقصد به تحديد هوية شخص أو جهاز، ومقاييس الأداء،
+ورموز الأخطاء، وإعدادات مثل تنسيق الصورة وحجمها. تذكر Google أن هذه البيانات تُشفَّر أثناء
+النقل عبر HTTPS ولا تُنقل إلى جهات خارجية. التفاصيل:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">الإفصاح عن بيانات ML Kit</a>
+و<a href="https://policies.google.com/privacy">سياسة خصوصية Google</a>.</p>
+<p>أما إصدار iOS فيقرأ الرموز على الجهاز باستخدام إطار Vision من Apple ومكتبة ZXing ولا
+يرسل أي بيانات.</p>
+
+<h2>متاجر التطبيقات وأنظمة التشغيل</h2>
+<p>قد تجمع Google Play وApp Store وAndroid وiOS معلومات عن جهازك وكيفية استخدامك له (مثل
+التنزيلات أو تقارير الأعطال أو بيانات الجهاز) وفق سياساتها الخاصة. ولا نتحكم في ذلك. يمكننا
+أن نرى في لوحات تحكم المتاجر إحصاءات مجمّعة وتقارير الأعطال التي يوفرها المتجر، وهي لا
+تحتوي على عمليات الجرد أو الملفات الخاصة بك.</p>
+
+<h2>مشتريات Pro</h2>
+<p>يُشترى Easy Stocker Pro و«Pro للفريق» ويُدفع ثمنهما ويُداران عبر App Store أو Google Play.
+ولا نتلقى أبدًا بيانات بطاقتك أو بيانات الدفع.</p>
+<p>لمعرفة الميزات التي يجب فتحها، يسأل التطبيق المتجر على هاتفك عن مشتريات Pro السارية لحساب
+المتجر. ولا يُحفظ على ذلك الهاتف إلا المنتج وتاريخ الانتهاء ووقت آخر تحقق؛ ولا تُرسل هذه
+المعلومات إلينا ولا إلى هواتف أخرى ولا تدخل في النسخ الاحتياطية الخاصة بالتطبيق.</p>
+<p>نرى في لوحات تحكم المتاجر أيضًا سجلات المبيعات، مثل المنتج والتاريخ والبلد والمبلغ ورقم
+الطلب. يحتفظ بها المتجر وفق سياسته الخاصة ولا تحتوي على أي شيء من داخل التطبيق.</p>
+
+<h2>الأمان</h2>
+<p>يحتفظ التطبيق بالبيانات على جهازك ويشفّر الاتصال بين الهواتف المرتبطة. لا توجد طريقة تخزين
+أو نقل آمنة تمامًا. أنت مسؤول عن أمان أجهزتك (قفل الشاشة والتحديثات) وشبكة Wi-Fi والهواتف
+التي تربطها والملفات والنسخ الاحتياطية التي تحتفظ بها أو تشاركها.</p>
+
+<h2>حقوقك</h2>
+<p>بما أن المطوّر لا يحتفظ ببياناتك، يمكنك الاطلاع عليها وتصديرها وتصحيحها وحذفها بنفسك في
+التطبيق أو بإلغاء تثبيته. وبخصوص البيانات التي تعالجها Google أو Apple أو خدمات أخرى، تواصل
+معها. ويمكنك أيضًا التواصل معنا بشأن أي سؤال.</p>
+
+<h2>الأطفال</h2>
+<p>صُمّم التطبيق لجرد مخزون المنشآت التجارية وهو غير موجّه إلى الأطفال.</p>
+
+<h2>إخلاء المسؤولية وحدودها</h2>
+<ul>
+  <li>يُقدَّم التطبيق «كما هو» و«حسب توفره»، دون أي ضمانات من أي نوع، صريحة كانت أو ضمنية،
+    بما في ذلك خلوّه من الأخطاء أو عمله دون انقطاع أو ملاءمته لغرض معيّن أو صحة عمليات الجرد
+    والأسعار والتقارير والمستندات التي ينتجها.</li>
+  <li>أنت مسؤول عن مراجعة عمليات الجرد والكميات والأسعار والملصقات والتقارير والمستندات، وعن
+    استيفاء المتطلبات القانونية والضريبية والتنظيمية (مثل سجلات المخزون وملصقات الأسعار
+    وإشعارات تتبّع الأدوية)، وعن الاحتفاظ بنسخك الاحتياطية الخاصة.</li>
+  <li>إلى أقصى حد يسمح به القانون الساري، لا يتحمل المطوّر المسؤولية عن أي أضرار مباشرة أو غير
+    مباشرة أو عرضية أو خاصة أو تبعية، بما في ذلك فقدان البيانات أو الأرباح أو الإيرادات أو
+    المخزون، أو فروقات المخزون أو الغرامات أو توقف العمل، الناشئة عن استخدام التطبيق أو تعذّر
+    استخدامه، أو عن الأجهزة أو الشبكات أو الطابعات أو الماسحات أو خدمات الجهات الخارجية، أو عن
+    الملفات التي تشاركها، أو عن الأشخاص والهواتف التي تربطها.</li>
+  <li>لا يحدّ أي شيء في هذه السياسة من المسؤولية التي لا يمكن تحديدها بموجب القانون الساري. وإذا
+    تبيّن أن أي جزء من هذا القسم غير صالح، يظل الباقي ساريًا.</li>
+</ul>
+
+<h2>التغييرات</h2>
+<p>إذا تغيّرت هذه السياسة، فستُنشر النسخة المحدّثة في هذه الصفحة مع تاريخ سريان جديد.</p>
+
+<h2>التواصل</h2>
 <p>Dimorleskant – <a href="mailto:dimorleskant@gmail.com">dimorleskant@gmail.com</a></p>
 </section>
 
